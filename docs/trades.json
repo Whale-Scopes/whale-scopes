@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-14T03:52:23.448Z",
+  "lastChecked": "2026-12-14T03:56:05.618Z",
   "investors": [
     {
       "id": "berkshire",
@@ -124,21 +124,21 @@
       "slug": "micron"
     },
     {
-      "investor": "druckenmiller",
       "side": "buy",
       "label": "POSITION INCREASE",
-      "company": "Amazon.com Inc.",
-      "ticker": "AMZN",
-      "value": 239000000,
-      "valueType": "position",
-      "note": "Bestand um mehr als 1.000 % erhöht (Aktien plus Call-Optionen) – jetzt eine Top-10-Position.",
-      "disclosed": "2026-08-14",
-      "asOf": "2026-06-30",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=13F-HR&CIK=0001536411",
-      "addedAt": null,
-      "auto": false,
-      "isin": "US0231351067",
-      "slug": "amazon"
+      "value": 202721373,
+      "valueType": "estimate",
+      "note": "Gemeldeter Bestand um 180 % erhöht (+219.790 Aktien).",
+      "investor": "druckenmiller",
+      "disclosed": "2026-11-16",
+      "asOf": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/",
+      "ticker": "STX",
+      "company": "Seagate Technology Holdings plc",
+      "isin": null,
+      "slug": "seagate",
+      "addedAt": "2026-12-14T03:56:05.618Z",
+      "auto": true
     },
     {
       "side": "buy",
@@ -189,6 +189,23 @@
       "isin": "US45866F1049",
       "slug": "intercontinental-exchange",
       "addedAt": "2026-12-14T03:44:16.775Z",
+      "auto": true
+    },
+    {
+      "side": "sell",
+      "label": "POSITION REDUCTION",
+      "value": 254081672,
+      "valueType": "estimate",
+      "note": "Gemeldeter Bestand um 94 % reduziert (−556.980 Aktien).",
+      "investor": "druckenmiller",
+      "disclosed": "2026-11-16",
+      "asOf": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/",
+      "ticker": "TSM",
+      "company": "Taiwan Semiconductor Manufacturing (TSMC)",
+      "isin": "US8740391003",
+      "slug": "tsmc",
+      "addedAt": "2026-12-14T03:56:05.618Z",
       "auto": true
     }
   ]

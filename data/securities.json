@@ -674,14 +674,16 @@
     "881624": {
       "secRaw": "Teva Pharmaceutical Inds Ltd",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "TEVA",
       "isin": "US8816242098",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "Teva Pharmaceutical Inds Ltd.",
-      "short": "Teva Pharmaceutical Inds",
-      "slug": "teva-pharmaceutical-inds"
+      "name": "Teva Pharmaceutical Industries Ltd.",
+      "short": "Teva",
+      "slug": "teva-pharmaceutical-inds",
+      "cik": "818686",
+      "sic": "2834",
+      "sector": "Gesundheit"
     },
     "883556": {
       "secRaw": "Thermo Fisher Scientific Inc",
@@ -966,26 +968,30 @@
     "H1467J": {
       "secRaw": "CHUBB LIMITED",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "CB",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "Chubb Limited",
+      "name": "Chubb Ltd.",
       "short": "Chubb",
-      "slug": "chubb"
+      "slug": "chubb",
+      "cik": "896159",
+      "sic": "6331",
+      "sector": "Finanzen"
     },
     "T19377": {
       "secRaw": "BENDING SPOONS SPA",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "BSP",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "Bending Spoons Spa",
       "short": "Bending Spoons Spa",
-      "slug": "bending-spoons-spa"
+      "slug": "bending-spoons-spa",
+      "cik": "2004711",
+      "sic": "7370",
+      "sector": "Technologie"
     },
     "023135": {
       "secRaw": "AMAZON COM INC",
@@ -1004,14 +1010,16 @@
     "11271J": {
       "secRaw": "BROOKFIELD CORP",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "BN",
       "isin": "US11271J1079",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "Brookfield Corp.",
       "short": "Brookfield",
-      "slug": "brookfield"
+      "slug": "brookfield",
+      "cik": "2161815",
+      "sic": "6512",
+      "sector": "Immobilien"
     },
     "30303M": {
       "secRaw": "META PLATFORMS INC",
@@ -1156,14 +1164,16 @@
     "H01301": {
       "secRaw": "ALCON AG",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "ALC",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "Alcon AG",
       "short": "Alcon",
-      "slug": "alcon"
+      "slug": "alcon",
+      "cik": "1167379",
+      "sic": "3851",
+      "sector": "Gesundheit"
     },
     "007903": {
       "secRaw": "ADVANCED MICRO DEVICES INC",
@@ -1378,14 +1388,16 @@
     "N07059": {
       "secRaw": "ASML HLDG NV",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "ASML",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "ASML Holding NV",
+      "name": "ASML Holding N.V.",
       "short": "ASML",
-      "slug": "asml"
+      "slug": "asml",
+      "cik": "937966",
+      "sic": "3559",
+      "sector": "Technologie"
     },
     "000899": {
       "secRaw": "Adma Biologics Inc",
@@ -1586,14 +1598,16 @@
     "23255M": {
       "secRaw": "Korsana Biosciences Inc",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "KRSA",
       "isin": "US23255M3034",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "Korsana Biosciences Inc.",
       "short": "Korsana Biosciences",
-      "slug": "korsana-biosciences"
+      "slug": "korsana-biosciences",
+      "cik": "1755237",
+      "sic": "2834",
+      "sector": "Gesundheit"
     },
     "23306J": {
       "secRaw": "Dbv Technologies S A",
@@ -1944,14 +1958,14 @@
     "77543R": {
       "secRaw": "Roku Inc",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "ROKU",
       "isin": "US77543R1023",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "Roku Inc.",
       "short": "Roku",
-      "slug": "roku"
+      "slug": "roku",
+      "sector": "Sonstige"
     },
     "80004C": {
       "secRaw": "Sandisk Corp",
@@ -2152,122 +2166,142 @@
     "G0896C": {
       "secRaw": "Bbb Foods Inc",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "TBBB",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "BBB Foods Inc.",
       "short": "BBB Foods",
-      "slug": "bbb-foods"
+      "slug": "bbb-foods",
+      "cik": "1978954",
+      "sic": "5411",
+      "sector": "Basiskonsum"
     },
     "G11448": {
       "secRaw": "Bitdeer Technologies Group",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "BTDR",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "Bitdeer Technologies Group",
-      "short": "Bitdeer Technologies",
-      "slug": "bitdeer-technologies"
+      "short": "Bitdeer",
+      "slug": "bitdeer-technologies",
+      "cik": "1899123",
+      "sic": "6199",
+      "sector": "Finanzen"
     },
     "G25508": {
       "secRaw": "Crh Plc",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "CRH",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "CRH plc",
       "short": "CRH",
-      "slug": "crh"
+      "slug": "crh",
+      "cik": "849395",
+      "sic": "3241",
+      "sector": "Rohstoffe & Chemie"
     },
     "G3730V": {
       "secRaw": "Ftai Aviation Ltd",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "FTAI",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "Ftai Aviation Ltd.",
-      "short": "Ftai Aviation",
-      "slug": "ftai-aviation"
+      "name": "FTAI Aviation Ltd.",
+      "short": "FTAI Aviation",
+      "slug": "ftai-aviation",
+      "cik": "1590364",
+      "sic": "7350",
+      "sector": "Dienstleistungen"
     },
     "G54950": {
       "secRaw": "Linde Plc",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "LIN",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "Linde plc",
       "short": "Linde",
-      "slug": "linde"
+      "slug": "linde",
+      "cik": "1707925",
+      "sic": "2810",
+      "sector": "Rohstoffe & Chemie"
     },
     "G7997R": {
       "secRaw": "Seagate Technology Hldngs Pl",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "STX",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "Seagate Technology Hldngs PL",
-      "short": "Seagate Technology Hldngs PL",
-      "slug": "seagate-technology-hldngs-pl"
+      "name": "Seagate Technology Holdings plc",
+      "short": "Seagate",
+      "slug": "seagate-technology-hldngs-pl",
+      "cik": "1137789",
+      "sic": "3572",
+      "sector": "Technologie"
     },
     "N4732M": {
       "secRaw": "Jbs N.V.",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "JBS",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "JBS NV",
+      "name": "JBS N.V.",
       "short": "JBS",
-      "slug": "jbs"
+      "slug": "jbs",
+      "cik": "1791942",
+      "sic": "2011",
+      "sector": "Basiskonsum"
     },
     "N62509": {
       "secRaw": "Newamsterdam Pharma Company",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "NAMS",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "Newamsterdam Pharma Company",
-      "short": "Newamsterdam Pharma",
-      "slug": "newamsterdam-pharma"
+      "name": "NewAmsterdam Pharma Co.",
+      "short": "NewAmsterdam Pharma",
+      "slug": "newamsterdam-pharma",
+      "cik": "1936258",
+      "sic": "2834",
+      "sector": "Gesundheit"
     },
     "Q4982L": {
       "secRaw": "Iren Limited",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "IREN",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "Iren Limited",
-      "short": "Iren",
-      "slug": "iren"
+      "name": "IREN Ltd.",
+      "short": "IREN",
+      "slug": "iren",
+      "cik": "1878848",
+      "sic": "6199",
+      "sector": "Finanzen"
     },
     "Y95308": {
       "secRaw": "Wave Life Sciences Ltd",
       "figiRaw": "",
-      "ticker": "",
+      "ticker": "WVE",
       "isin": null,
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
       "name": "Wave Life Sciences Ltd.",
       "short": "Wave Life Sciences",
-      "slug": "wave-life-sciences-y95308"
+      "slug": "wave-life-sciences-y95308",
+      "cik": "1631574",
+      "sic": "2834",
+      "sector": "Gesundheit"
     },
     "47215P": {
       "secRaw": "JD.COM INC",

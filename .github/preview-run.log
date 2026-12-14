@@ -8,11 +8,13 @@ Stanley Druckenmiller: quarter 2026-09-30 vs 2026-06-30 → buy –, sell –
 Stanley Druckenmiller: 102 positions saved for Deep Scope / Wal-Radar
 Michael Burry: quarter 2025-09-30 vs 2025-06-30 → buy PFIZER INC, sell PALANTIR TECHNOLOGIES INC
 Michael Burry: 21 positions saved for Deep Scope / Wal-Radar
-Ticker by name: Bending Spoons Spa -> BSP
-Ticker by name: Korsana Biosciences Inc. -> KRSA
-No data changes – trades.json stays as it is.
+Looking up 172 new companies (177 CUSIPs) at OpenFIGI …
+Ticker by name: undefined -> BSP
+Ticker by name: undefined -> KRSA
+data/portfolios.json: updated
 data/securities.json: updated
 Done. 0 new big move(s). 
-index.html: unverändert
+index.html: aktualisiert
 politiker.html: unverändert
-Deep Scope / Wal-Radar: 171 Aktien, 130 Seite(n) neu geschrieben.
+Deep Scope / Wal-Radar: 172 Aktien, 174 Seite(n) neu geschrieben.
+sitemap.xml: aktualisiert

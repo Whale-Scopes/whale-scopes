@@ -1,4 +1,371 @@
 {
-  "_info": "Feste Anzeigenamen für Aktien, deren Name in den Meldungen abgeschnitten oder unschön ist. Schlüssel = Ticker. 'short' = Kurzname für Überschriften und Adresse.",
-  "SPCX": { "name": "SpaceX (Space Exploration Technologies Corp.)", "short": "SpaceX" }
+  "_info": "Feste Anzeigenamen für Aktien, deren Name in den Meldungen abgeschnitten oder unschön ist. Schlüssel = erster Ticker. 'short' = Kurzname für Überschriften und Adresse (die Adresse wird nur beim ersten Mal festgelegt).",
+  "SPCX": {
+    "name": "SpaceX (Space Exploration Technologies Corp.)",
+    "short": "SpaceX"
+  },
+  "AMZN": {
+    "name": "Amazon.com Inc.",
+    "short": "Amazon"
+  },
+  "TSM": {
+    "name": "Taiwan Semiconductor Manufacturing (TSMC)",
+    "short": "TSMC"
+  },
+  "ICE": {
+    "name": "Intercontinental Exchange Inc.",
+    "short": "Intercontinental Exchange"
+  },
+  "JEF": {
+    "name": "Jefferies Financial Group Inc.",
+    "short": "Jefferies"
+  },
+  "EL": {
+    "name": "Estée Lauder Companies Inc.",
+    "short": "Estée Lauder"
+  },
+  "SPGI": {
+    "name": "S&P Global Inc.",
+    "short": "S&P Global"
+  },
+  "PCG": {
+    "name": "PG&E Corp.",
+    "short": "PG&E"
+  },
+  "VFC": {
+    "name": "VF Corp.",
+    "short": "VF Corp"
+  },
+  "DHI": {
+    "name": "D.R. Horton Inc.",
+    "short": "D.R. Horton"
+  },
+  "ET": {
+    "name": "Energy Transfer LP",
+    "short": "Energy Transfer"
+  },
+  "UAL": {
+    "name": "United Airlines Holdings Inc.",
+    "short": "United Airlines"
+  },
+  "TEVA": {
+    "name": "Teva Pharmaceutical Industries Ltd.",
+    "short": "Teva"
+  },
+  "STX": {
+    "name": "Seagate Technology Holdings plc",
+    "short": "Seagate"
+  },
+  "CCC": {
+    "name": "CCC Intelligent Solutions Holdings Inc.",
+    "short": "CCC Intelligent Solutions"
+  },
+  "SOLS": {
+    "name": "Solstice Advanced Materials Inc.",
+    "short": "Solstice Advanced Materials"
+  },
+  "BIDU": {
+    "name": "Baidu Inc. (ADR)",
+    "short": "Baidu"
+  },
+  "ARM": {
+    "name": "Arm Holdings plc (ADR)",
+    "short": "Arm Holdings"
+  },
+  "STM": {
+    "name": "STMicroelectronics N.V.",
+    "short": "STMicroelectronics"
+  },
+  "JD": {
+    "name": "JD.com Inc. (ADR)",
+    "short": "JD.com"
+  },
+  "SE": {
+    "name": "Sea Ltd. (ADR)",
+    "short": "Sea Limited"
+  },
+  "BLTE": {
+    "name": "Belite Bio Inc. (ADR)",
+    "short": "Belite Bio"
+  },
+  "DBVT": {
+    "name": "DBV Technologies S.A. (ADR)",
+    "short": "DBV Technologies"
+  },
+  "GGAL": {
+    "name": "Grupo Financiero Galicia (ADR)",
+    "short": "Grupo Financiero Galicia"
+  },
+  "NYT": {
+    "name": "New York Times Co.",
+    "short": "New York Times"
+  },
+  "KO": {
+    "name": "Coca-Cola Co.",
+    "short": "Coca-Cola"
+  },
+  "KHC": {
+    "name": "Kraft Heinz Co.",
+    "short": "Kraft Heinz"
+  },
+  "BA": {
+    "name": "Boeing Co.",
+    "short": "Boeing"
+  },
+  "CDW": {
+    "name": "CDW Corp.",
+    "short": "CDW"
+  },
+  "WAB": {
+    "name": "Westinghouse Air Brake Technologies (Wabtec)",
+    "short": "Wabtec"
+  },
+  "UNH": {
+    "name": "UnitedHealth Group Inc.",
+    "short": "UnitedHealth"
+  },
+  "MPLX": {
+    "name": "MPLX LP",
+    "short": "MPLX"
+  },
+  "RSP": {
+    "name": "Invesco S&P 500 Equal Weight ETF",
+    "short": "Invesco S&P 500 Equal Weight ETF"
+  },
+  "EWY": {
+    "name": "iShares MSCI South Korea ETF",
+    "short": "iShares MSCI South Korea ETF"
+  },
+  "ARGT": {
+    "name": "Global X MSCI Argentina ETF",
+    "short": "Global X MSCI Argentina ETF"
+  },
+  "UWMC": {
+    "name": "UWM Holdings Corp.",
+    "short": "UWM Holdings"
+  },
+  "FTAI": {
+    "name": "FTAI Aviation Ltd.",
+    "short": "FTAI Aviation"
+  },
+  "MELI": {
+    "name": "MercadoLibre Inc.",
+    "short": "MercadoLibre"
+  },
+  "APP": {
+    "name": "AppLovin Corp.",
+    "short": "AppLovin"
+  },
+  "CRWV": {
+    "name": "CoreWeave Inc.",
+    "short": "CoreWeave"
+  },
+  "DVA": {
+    "name": "DaVita Inc.",
+    "short": "DaVita"
+  },
+  "LLY": {
+    "name": "Eli Lilly & Co.",
+    "short": "Eli Lilly"
+  },
+  "BABA": {
+    "name": "Alibaba Group Holding Ltd. (ADR)",
+    "short": "Alibaba"
+  },
+  "META": {
+    "name": "Meta Platforms Inc.",
+    "short": "Meta"
+  },
+  "NVDA": {
+    "name": "Nvidia Corp.",
+    "short": "Nvidia"
+  },
+  "BRK/B": {
+    "name": "Berkshire Hathaway Inc.",
+    "short": "Berkshire Hathaway"
+  },
+  "V": {
+    "name": "Visa Inc.",
+    "short": "Visa"
+  },
+  "MA": {
+    "name": "Mastercard Inc.",
+    "short": "Mastercard"
+  },
+  "GOOG": {
+    "name": "Alphabet Inc.",
+    "short": "Alphabet"
+  },
+  "FOXA": {
+    "name": "Fox Corp.",
+    "short": "Fox"
+  },
+  "MCO": {
+    "name": "Moody's Corp.",
+    "short": "Moody's"
+  },
+  "TMO": {
+    "name": "Thermo Fisher Scientific Inc.",
+    "short": "Thermo Fisher"
+  },
+  "LULU": {
+    "name": "Lululemon Athletica Inc.",
+    "short": "Lululemon"
+  },
+  "PLTR": {
+    "name": "Palantir Technologies Inc.",
+    "short": "Palantir"
+  },
+  "MU": {
+    "name": "Micron Technology Inc.",
+    "short": "Micron"
+  },
+  "AMD": {
+    "name": "Advanced Micro Devices Inc.",
+    "short": "AMD"
+  },
+  "AVGO": {
+    "name": "Broadcom Inc.",
+    "short": "Broadcom"
+  },
+  "HHH": {
+    "name": "Howard Hughes Holdings Inc.",
+    "short": "Howard Hughes"
+  },
+  "QSR": {
+    "name": "Restaurant Brands International Inc.",
+    "short": "Restaurant Brands International"
+  },
+  "CPNG": {
+    "name": "Coupang Inc.",
+    "short": "Coupang"
+  },
+  "RDDT": {
+    "name": "Reddit Inc.",
+    "short": "Reddit"
+  },
+  "UBER": {
+    "name": "Uber Technologies Inc.",
+    "short": "Uber"
+  },
+  "COF": {
+    "name": "Capital One Financial Corp.",
+    "short": "Capital One"
+  },
+  "OXY": {
+    "name": "Occidental Petroleum Corp.",
+    "short": "Occidental Petroleum"
+  },
+  "CVX": {
+    "name": "Chevron Corp.",
+    "short": "Chevron"
+  },
+  "AXP": {
+    "name": "American Express Co.",
+    "short": "American Express"
+  },
+  "LEN": {
+    "name": "Lennar Corp.",
+    "short": "Lennar"
+  },
+  "HTZ": {
+    "name": "Hertz Global Holdings Inc.",
+    "short": "Hertz"
+  },
+  "YPF": {
+    "name": "YPF S.A. (ADR)",
+    "short": "YPF"
+  },
+  "SNX": {
+    "name": "TD Synnex Corp.",
+    "short": "TD Synnex"
+  },
+  "NSIT": {
+    "name": "Insight Enterprises Inc.",
+    "short": "Insight Enterprises"
+  },
+  "VST": {
+    "name": "Vistra Corp.",
+    "short": "Vistra"
+  },
+  "NRG": {
+    "name": "NRG Energy Inc.",
+    "short": "NRG Energy"
+  },
+  "ORCL": {
+    "name": "Oracle Corp.",
+    "short": "Oracle"
+  },
+  "PANW": {
+    "name": "Palo Alto Networks Inc.",
+    "short": "Palo Alto Networks"
+  },
+  "SNDK": {
+    "name": "Sandisk Corp.",
+    "short": "Sandisk"
+  },
+  "WDC": {
+    "name": "Western Digital Corp.",
+    "short": "Western Digital"
+  },
+  "TTMI": {
+    "name": "TTM Technologies Inc.",
+    "short": "TTM Technologies"
+  },
+  "Q": {
+    "name": "Qnity Electronics Inc.",
+    "short": "Qnity Electronics"
+  },
+  "PURR": {
+    "name": "Hyperliquid Strategies Inc.",
+    "short": "Hyperliquid Strategies"
+  },
+  "B": {
+    "name": "Barrick Mining Corp.",
+    "short": "Barrick"
+  },
+  "AEM": {
+    "name": "Agnico Eagle Mines Ltd.",
+    "short": "Agnico Eagle"
+  },
+  "NEM": {
+    "name": "Newmont Corp.",
+    "short": "Newmont"
+  },
+  "SCCO": {
+    "name": "Southern Copper Corp.",
+    "short": "Southern Copper"
+  },
+  "AA": {
+    "name": "Alcoa Corp.",
+    "short": "Alcoa"
+  },
+  "M": {
+    "name": "Macy's Inc.",
+    "short": "Macy's"
+  },
+  "NVR": {
+    "name": "NVR Inc.",
+    "short": "NVR"
+  },
+  "SKY": {
+    "name": "Champion Homes Inc.",
+    "short": "Champion Homes"
+  },
+  "KR": {
+    "name": "Kroger Co.",
+    "short": "Kroger"
+  },
+  "VRSN": {
+    "name": "VeriSign Inc.",
+    "short": "VeriSign"
+  },
+  "GT": {
+    "name": "Goodyear Tire & Rubber Co.",
+    "short": "Goodyear"
+  },
+  "REGN": {
+    "name": "Regeneron Pharmaceuticals Inc.",
+    "short": "Regeneron"
+  }
 }

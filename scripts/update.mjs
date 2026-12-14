@@ -25,7 +25,7 @@ const PORTFOLIOS = new URL('data/portfolios.json', ROOT);
 const SECURITIES = new URL('data/securities.json', ROOT);
 const UA = process.env.SEC_USER_AGENT;
 const BIG_MULTIPLE = 5;      // an increase/reduction this many times the threshold is labelled BIG BUY / BIG SELL
-const RETRY_DAYS = 30;       // failed ticker/sector lookups are retried after this many days
+const RETRY_DAYS = 1;        // failed ticker/sector lookups are retried after this many days
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const pad = cik => String(cik).replace(/^0+/, '').padStart(10, '0');
@@ -217,8 +217,22 @@ export function prettyName(s) {
   }).join(' ').replace(/\s*&\s*/g, ' & ');
 }
 
+// Remove listing suffixes from names: "Coca-Cola Co/the", "Baidu Inc - Spon", "Arm Holdings Plc-Adr", "CDW Corp/de"
+export function cleanName(s) {
+  s = String(s || '').trim();
+  for (let i = 0; i < 4; i++) {
+    const t = s
+      .replace(/\s*\/\s*(the|de|md|nv|ny|new)\s*\/?$/i, '')
+      .replace(/[\s-]+(sponsored|spon|adr|ads|ny|nv-ny|reg|registered)$/i, '')
+      .replace(/\s+-\s*$/, '').trim();
+    if (t === s) break;
+    s = t;
+  }
+  return s.replace(/-(plc|inc|ltd)$/i, (m, x) => ' ' + (x.toLowerCase() === 'plc' ? 'plc' : x.charAt(0).toUpperCase() + x.slice(1).toLowerCase() + '.'));
+}
+
 // Short name for headlines and page addresses: "Bank of America Corp." -> "Bank of America"
-const LEGAL = /[\s,]+(inc\.?|incorporated|corp\.?|corporation|co\.?|company|ltd\.?|limited|plc|holdings?|group|n\.?v\.?|s\.?a\.?|ag|se|l\.?p\.?|llc|the|del|\/de\/?|new)$/i;
+const LEGAL = /[\s,]+(inc\.?|incorporated|corp\.?|corporation|co\.?|company|ltd\.?|limited|plc|holdings?|group|n\.?v\.?|s\.?a\.?|ag|se|l\.?\s?p\.?|llc|the|del|cos\.?|\/de\/?|new|&)$/i;
 export function shortName(name) {
   let s = String(name || '').replace(/\s*\((Put|Call)-Optionen\)$/, '').trim();
   for (let i = 0; i < 4; i++) { const t = s.replace(LEGAL, '').trim(); if (t === s || !t) break; s = t; }
@@ -241,13 +255,13 @@ export function sicToSector(sic, name = '') {
   if ((n >= 1300 && n <= 1399) || n === 2911 || (n >= 2990 && n <= 2999) || (n >= 4610 && n <= 4619) || (n >= 4920 && n <= 4925) || n === 5171 || n === 5172) return 'Energie';
   if (n >= 4900 && n <= 4999) return 'Versorger';
   if ((n >= 2830 && n <= 2836) || (n >= 3841 && n <= 3851) || (n >= 8000 && n <= 8099) || n === 8731 || n === 5122 || n === 6324) return 'Gesundheit';
-  if ((n >= 3570 && n <= 3579) || (n >= 3600 && n <= 3699 && !(n >= 3630 && n <= 3639)) || (n >= 7370 && n <= 7379) || (n >= 3820 && n <= 3829)) return 'Technologie';
-  if ((n >= 4800 && n <= 4899) || (n >= 2710 && n <= 2741) || (n >= 7810 && n <= 7841) || n === 7990) return 'Kommunikation & Medien';
+  if (n === 3559 || (n >= 3570 && n <= 3579) || (n >= 3600 && n <= 3699 && !(n >= 3630 && n <= 3639)) || (n >= 7370 && n <= 7379) || (n >= 3820 && n <= 3829)) return 'Technologie';
+  if ((n >= 4800 && n <= 4899) || (n >= 2710 && n <= 2741) || (n >= 7810 && n <= 7841) || (n >= 7900 && n <= 7999)) return 'Kommunikation & Medien';
   if (n === 6798 || (n >= 6500 && n <= 6553)) return 'Immobilien';
   if (n >= 6000 && n <= 6799) return 'Finanzen';
   if ((n >= 2000 && n <= 2199) || (n >= 5140 && n <= 5149) || (n >= 5400 && n <= 5499) || n === 5912 || n === 2844) return 'Basiskonsum';
-  if ((n >= 3710 && n <= 3716) || (n >= 5000 && n <= 5999) || (n >= 7000 && n <= 7099) || (n >= 2300 && n <= 2399) || (n >= 3630 && n <= 3639) || (n >= 3940 && n <= 3949) || (n >= 1520 && n <= 1531)) return 'Zyklischer Konsum';
-  if ((n >= 1000 && n <= 1499) || (n >= 2600 && n <= 2699) || (n >= 2800 && n <= 2899) || (n >= 3300 && n <= 3399) || (n >= 2400 && n <= 2499) || (n >= 3200 && n <= 3299)) return 'Rohstoffe & Chemie';
+  if ((n >= 3710 && n <= 3716) || (n >= 5000 && n <= 5999) || (n >= 7000 && n <= 7099) || (n >= 2300 && n <= 2399) || (n >= 3630 && n <= 3639) || (n >= 3940 && n <= 3949) || (n >= 1520 && n <= 1531) || n === 2451 || n === 2452 || n === 3011 || (n >= 7500 && n <= 7599)) return 'Zyklischer Konsum';
+  if ((n >= 1000 && n <= 1499) || (n >= 2600 && n <= 2699) || (n >= 2800 && n <= 2899) || (n >= 3080 && n <= 3089) || (n >= 3300 && n <= 3399) || (n >= 2400 && n <= 2499) || (n >= 3200 && n <= 3299)) return 'Rohstoffe & Chemie';
   if ((n >= 7300 && n <= 7399) || (n >= 8700 && n <= 8799) || (n >= 8100 && n <= 8399)) return 'Dienstleistungen';
   if ((n >= 1500 && n <= 1799) || (n >= 3400 && n <= 3599) || (n >= 3700 && n <= 3799) || (n >= 4000 && n <= 4799) || (n >= 3800 && n <= 3899)) return 'Industrie';
   return 'Sonstige';
@@ -269,6 +283,7 @@ export function cusipToIsin(cusip) {
 
 async function lookupTickers(cusips) {
   const out = {};
+  let waits = 0;
   for (let i = 0; i < cusips.length; i += 10) {
     const batch = cusips.slice(i, i + 10);
     try {
@@ -278,6 +293,7 @@ async function lookupTickers(cusips) {
         method: 'POST', headers,
         body: JSON.stringify(batch.map(c => ({ idType: 'ID_CUSIP', idValue: c, exchCode: 'US' })))
       });
+      if (res.status === 429 && waits < 6) { waits++; console.warn('OpenFIGI rate limit – waiting 60 s'); await sleep(60000); i -= 10; continue; }
       if (!res.ok) throw new Error('OpenFIGI ' + res.status);
       const data = await res.json();
       data.forEach((d, j) => { const x = d.data && d.data[0]; if (x && x.ticker) out[batch[j]] = { ticker: x.ticker, name: x.name || '' }; });
@@ -301,10 +317,9 @@ async function updateSecurities(cache, issuers, overrides) {
     for (const [k, v] of need) {
       const hits = [...v.cusips].map(c => found[c]).filter(Boolean);
       const tickers = [...new Set(hits.map(h => h.ticker))];
-      const figi = hits[0] && hits[0].name ? prettyName(hits[0].name) : '';
-      const secName = prettyName(v.issuer);
       const e = by[k] || {};
-      e.name = secName.length >= figi.length ? secName : figi;
+      e.secRaw = v.issuer || e.secRaw || '';
+      e.figiRaw = (hits[0] && hits[0].name) || e.figiRaw || '';
       e.ticker = tickers.join(' · ') || e.ticker || '';
       if (v.cusips.size) e.isin = cusipToIsin([...v.cusips].sort()[0]);
       e.checked = today();
@@ -337,6 +352,10 @@ async function updateSecurities(cache, issuers, overrides) {
   // 3. fixed names and permanent page addresses
   const used = new Set(Object.values(by).map(e => e.slug).filter(Boolean));
   for (const [k, e] of Object.entries(by)) {
+    if (e.secRaw || e.figiRaw) {
+      const a = cleanName(prettyName(e.secRaw || '')), b = cleanName(prettyName(e.figiRaw || ''));
+      e.name = a.length >= b.length ? a : b;
+    }
     const ov = overrides[(e.ticker || '').split(' · ')[0]];
     if (ov) { e.name = ov.name || e.name; e.short = ov.short || shortName(e.name); }
     else e.short = shortName(e.name);
@@ -452,10 +471,11 @@ async function main() {
   // older cards that stay: add their page address if the company is known (by ISIN or name)
   const byIsin = new Map(Object.values(by).filter(e => e.slug && e.isin).map(e => [e.isin, e.slug]));
   const byName = new Map(Object.values(by).filter(e => e.slug).map(e => [normName(e.name), e.slug]));
+  const known = new Set(Object.values(by).map(e => e.slug));
   for (const t of cards.values()) {
-    if (t.slug) continue;
+    if (t.slug && known.has(t.slug)) continue;
     const s = (t.isin && byIsin.get(t.isin)) || byName.get(normName(String(t.company).replace(/\s*\((Put|Call)-Optionen\)$/, '')));
-    if (s) t.slug = s;
+    if (s) t.slug = s; else delete t.slug;
   }
 
   const content = {

@@ -1,5 +1,5 @@
 {
-  "_info": "Feste Anzeigenamen für Aktien, deren Name in den Meldungen abgeschnitten oder unschön ist. Schlüssel = erster Ticker. 'short' = Kurzname für Überschriften und Adresse (die Adresse wird nur beim ersten Mal festgelegt).",
+  "_info": "Feste Anzeigenamen für Aktien, deren Name in den Meldungen abgeschnitten oder unschön ist. Schlüssel = erster Ticker. 'short' = Kurzname für Überschriften und Adresse (die Adresse wird nur beim ersten Mal festgelegt). Schlüssel kann auch die 6-stellige CUSIP-Kennung sein, z. B. mit 'ticker', wenn der Ticker nicht automatisch gefunden wird.",
   "SPCX": {
     "name": "SpaceX (Space Exploration Technologies Corp.)",
     "short": "SpaceX"
@@ -367,5 +367,85 @@
   "REGN": {
     "name": "Regeneron Pharmaceuticals Inc.",
     "short": "Regeneron"
+  },
+  "G25508": {
+    "ticker": "CRH",
+    "name": "CRH plc",
+    "short": "CRH"
+  },
+  "G0896C": {
+    "ticker": "TBBB",
+    "name": "BBB Foods Inc.",
+    "short": "BBB Foods"
+  },
+  "G11448": {
+    "ticker": "BTDR",
+    "name": "Bitdeer Technologies Group",
+    "short": "Bitdeer"
+  },
+  "G3730V": {
+    "ticker": "FTAI",
+    "name": "FTAI Aviation Ltd.",
+    "short": "FTAI Aviation"
+  },
+  "N4732M": {
+    "ticker": "JBS",
+    "name": "JBS N.V.",
+    "short": "JBS"
+  },
+  "N62509": {
+    "ticker": "NAMS",
+    "name": "NewAmsterdam Pharma Co.",
+    "short": "NewAmsterdam Pharma"
+  },
+  "Q4982L": {
+    "ticker": "IREN",
+    "name": "IREN Ltd.",
+    "short": "IREN"
+  },
+  "Y95308": {
+    "ticker": "WVE",
+    "name": "Wave Life Sciences Ltd.",
+    "short": "Wave Life Sciences"
+  },
+  "H01301": {
+    "ticker": "ALC",
+    "name": "Alcon AG",
+    "short": "Alcon"
+  },
+  "H1467J": {
+    "ticker": "CB",
+    "name": "Chubb Ltd.",
+    "short": "Chubb"
+  },
+  "N07059": {
+    "ticker": "ASML",
+    "name": "ASML Holding N.V.",
+    "short": "ASML"
+  },
+  "G54950": {
+    "ticker": "LIN",
+    "name": "Linde plc",
+    "short": "Linde"
+  },
+  "881624": {
+    "ticker": "TEVA",
+    "name": "Teva Pharmaceutical Industries Ltd.",
+    "short": "Teva"
+  },
+  "11271J": {
+    "ticker": "BN",
+    "name": "Brookfield Corp.",
+    "short": "Brookfield"
+  },
+  "77543R": {
+    "ticker": "ROKU",
+    "name": "Roku Inc.",
+    "short": "Roku"
+  },
+  "G7997R": {
+    "ticker": "STX",
+    "name": "Seagate Technology Holdings plc",
+    "short": "Seagate"
   }
 }

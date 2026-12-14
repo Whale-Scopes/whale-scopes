@@ -222,7 +222,7 @@ export function cleanName(s) {
   s = String(s || '').trim();
   for (let i = 0; i < 4; i++) {
     const t = s
-      .replace(/\s*\/\s*(the|de|md|nv|ny|new)\s*\/?$/i, '')
+      .replace(/\s*\/\s*(the|new|[a-z]{2,3})\s*\/?$/i, '')
       .replace(/[\s-]+(sponsored|spon|adr|ads|ny|nv-ny|reg|registered)$/i, '')
       .replace(/\s+-\s*$/, '').trim();
     if (t === s) break;
@@ -281,7 +281,8 @@ export function cusipToIsin(cusip) {
   return body + ((10 - (sum % 10)) % 10);
 }
 
-async function lookupTickers(cusips) {
+const US_EXCH = new Set(['US', 'UN', 'UW', 'UQ', 'UA', 'UP', 'UR', 'UV', 'UF']);
+async function lookupTickers(cusips, anyExchange = false) {
   const out = {};
   let waits = 0;
   for (let i = 0; i < cusips.length; i += 10) {
@@ -291,12 +292,16 @@ async function lookupTickers(cusips) {
       if (process.env.OPENFIGI_KEY) headers['X-OPENFIGI-APIKEY'] = process.env.OPENFIGI_KEY;
       const res = await fetch('https://api.openfigi.com/v3/mapping', {
         method: 'POST', headers,
-        body: JSON.stringify(batch.map(c => ({ idType: 'ID_CUSIP', idValue: c, exchCode: 'US' })))
+        body: JSON.stringify(batch.map(c => anyExchange ? { idType: 'ID_CUSIP', idValue: c } : { idType: 'ID_CUSIP', idValue: c, exchCode: 'US' }))
       });
       if (res.status === 429 && waits < 6) { waits++; console.warn('OpenFIGI rate limit – waiting 60 s'); await sleep(60000); i -= 10; continue; }
       if (!res.ok) throw new Error('OpenFIGI ' + res.status);
       const data = await res.json();
-      data.forEach((d, j) => { const x = d.data && d.data[0]; if (x && x.ticker) out[batch[j]] = { ticker: x.ticker, name: x.name || '' }; });
+      data.forEach((d, j) => {
+        const list = (d.data || []).filter(x => x.ticker);
+        const x = list.find(y => US_EXCH.has(y.exchCode)) || (anyExchange ? null : list[0]);
+        if (x) out[batch[j]] = { ticker: x.ticker, name: x.name || '' };
+      });
     } catch (e) { console.warn('Ticker lookup failed (names are still shown):', e.message); }
     await sleep(process.env.OPENFIGI_KEY ? 300 : 2600);
   }
@@ -314,6 +319,8 @@ async function updateSecurities(cache, issuers, overrides) {
     const cusips = [...new Set(need.flatMap(([, v]) => [...v.cusips]))];
     console.log(`Looking up ${need.length} new companies (${cusips.length} CUSIPs) at OpenFIGI …`);
     const found = await lookupTickers(cusips);
+    const missing = cusips.filter(c => !found[c]);
+    if (missing.length) Object.assign(found, await lookupTickers(missing, true));
     for (const [k, v] of need) {
       const hits = [...v.cusips].map(c => found[c]).filter(Boolean);
       const tickers = [...new Set(hits.map(h => h.ticker))];
@@ -328,13 +335,32 @@ async function updateSecurities(cache, issuers, overrides) {
   }
 
   // 2. sector via SEC company data (ticker -> CIK -> industry code)
+  const nameKey = s => shortName(cleanName(prettyName(String(s || '')))).toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const noTicker = Object.entries(by).filter(([k, e]) => issuers.has(k) && !e.ticker);
   const noSector = Object.entries(by).filter(([k, e]) => issuers.has(k) && !e.sector && (e.ticker ? true : retry(e.sectorChecked)));
-  if (noSector.length) {
-    let map = null;
+  if (noSector.length || noTicker.length) {
+    let map = null, names = null;
     try {
-      const all = await sec('https://www.sec.gov/files/company_tickers.json');
-      map = new Map(Object.values(all).map(x => [String(x.ticker).toUpperCase(), x.cik_str]));
+      const all = Object.values(await sec('https://www.sec.gov/files/company_tickers.json'));
+      map = new Map(all.map(x => [String(x.ticker).toUpperCase(), x.cik_str]));
+      names = new Map();
+      for (const x of all) { const key = nameKey(x.title); if (key.length >= 3 && !names.has(key)) names.set(key, x); }
     } catch (e) { console.warn('SEC company list not available:', e.message); }
+    // companies OpenFIGI did not know: find them by name in the SEC list
+    const fuzzy = key => {
+      if (!names || key.length < 5) return null;
+      for (const [n, x] of names) if (n.length >= 5 && (n.startsWith(key) || key.startsWith(n))) return x;
+      let best = null, bestLen = 0;
+      for (const [n, x] of names) { let i = 0; while (i < n.length && i < key.length && n[i] === key[i]) i++; if (i > bestLen) { bestLen = i; best = x; } }
+      return bestLen >= 12 ? best : null;
+    };
+    for (const [k, e] of noTicker) {
+      const fixed = overrides[k] && overrides[k].ticker;
+      if (fixed) { e.ticker = fixed; delete e.sector; continue; }
+      const hit = names && (names.get(nameKey(e.secRaw)) || names.get(nameKey(e.name)) || fuzzy(nameKey(e.secRaw)));
+      if (hit) { e.ticker = String(hit.ticker).toUpperCase(); e.cik = String(hit.cik_str); delete e.sector; console.log(`Ticker by name: ${e.name} -> ${e.ticker}`); }
+    }
+    for (const [k, e] of Object.entries(by)) if (issuers.has(k) && !e.sector && e.ticker && !noSector.find(([kk]) => kk === k)) noSector.push([k, e]);
     for (const [, e] of noSector) {
       e.sectorChecked = today();
       const first = (e.ticker || '').split(' · ')[0].toUpperCase().replace(/[\/.]/g, '-');
@@ -356,7 +382,7 @@ async function updateSecurities(cache, issuers, overrides) {
       const a = cleanName(prettyName(e.secRaw || '')), b = cleanName(prettyName(e.figiRaw || ''));
       e.name = a.length >= b.length ? a : b;
     }
-    const ov = overrides[(e.ticker || '').split(' · ')[0]];
+    const ov = overrides[k] || overrides[(e.ticker || '').split(' · ')[0]];
     if (ov) { e.name = ov.name || e.name; e.short = ov.short || shortName(e.name); }
     else e.short = shortName(e.name);
     if (!e.slug && issuers.has(k)) {

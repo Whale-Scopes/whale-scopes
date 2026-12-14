@@ -107,10 +107,13 @@ async function holdings(f) {
 
 // Combine all share classes of one company (e.g. Alphabet A + C); options stay separate.
 const normName = s => s.toUpperCase().replace(/[^A-Z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+// ETFs of one fund family share the first 6 CUSIP characters (e.g. all "iShares Inc." ETFs) – keep them apart
+const isFund = s => /\b(ISHARES|SPDR|SELECT SECTOR|INVESCO|VANGUARD|PROSHARES|DIREXION|GLOBAL X|ETF|TRUST)\b/i.test(s || '');
+export const secKey = r => isFund(r.issuer) ? r.cusip : r.cusip.slice(0, 6);
 function aggregate(rows) {
   const g = new Map();
   for (const r of rows) {
-    const k = r.cusip.slice(0, 6) + '|' + (r.putCall || 'sh');
+    const k = secKey(r) + '|' + (r.putCall || 'sh');
     const x = g.get(k) || { issuer: r.issuer, putCall: r.putCall, cusips: new Set(), value: 0, shares: 0 };
     x.cusips.add(r.cusip); x.value += r.value; x.shares += r.shares;
     g.set(k, x);
@@ -260,7 +263,7 @@ export function sicToSector(sic, name = '') {
   if (n === 6798 || (n >= 6500 && n <= 6553)) return 'Immobilien';
   if (n >= 6000 && n <= 6799) return 'Finanzen';
   if ((n >= 2000 && n <= 2199) || (n >= 5140 && n <= 5149) || (n >= 5400 && n <= 5499) || n === 5912 || n === 2844) return 'Basiskonsum';
-  if ((n >= 3710 && n <= 3716) || (n >= 5000 && n <= 5999) || (n >= 7000 && n <= 7099) || (n >= 2300 && n <= 2399) || (n >= 3630 && n <= 3639) || (n >= 3940 && n <= 3949) || (n >= 1520 && n <= 1531) || n === 2451 || n === 2452 || n === 3011 || (n >= 7500 && n <= 7599)) return 'Zyklischer Konsum';
+  if ((n >= 3710 && n <= 3716) || (n >= 5000 && n <= 5999) || (n >= 7000 && n <= 7099) || (n >= 2300 && n <= 2399) || (n >= 3630 && n <= 3639) || (n >= 3940 && n <= 3949) || (n >= 1520 && n <= 1531) || n === 2451 || n === 2452 || n === 3011 || (n >= 2500 && n <= 2599) || (n >= 7500 && n <= 7599)) return 'Zyklischer Konsum';
   if ((n >= 1000 && n <= 1499) || (n >= 2600 && n <= 2699) || (n >= 2800 && n <= 2899) || (n >= 3080 && n <= 3089) || (n >= 3300 && n <= 3399) || (n >= 2400 && n <= 2499) || (n >= 3200 && n <= 3299)) return 'Rohstoffe & Chemie';
   if ((n >= 7300 && n <= 7399) || (n >= 8700 && n <= 8799) || (n >= 8100 && n <= 8399)) return 'Dienstleistungen';
   if ((n >= 1500 && n <= 1799) || (n >= 3400 && n <= 3599) || (n >= 3700 && n <= 3799) || (n >= 4000 && n <= 4799) || (n >= 3800 && n <= 3899)) return 'Industrie';
@@ -364,7 +367,8 @@ async function updateSecurities(cache, issuers, overrides) {
     for (const [, e] of noSector) {
       e.sectorChecked = today();
       const first = (e.ticker || '').split(' · ')[0].toUpperCase().replace(/[\/.]/g, '-');
-      const cik = map && (map.get(first) || map.get(first.replace(/-.*$/, '')));
+      const byNm = names && (names.get(nameKey(e.secRaw)) || names.get(nameKey(e.name)));
+      const cik = (map && (map.get(first) || map.get(first.replace(/-.*$/, '')))) || (byNm && byNm.cik_str);
       if (!cik) { e.sector = sicToSector(0, e.name); continue; }
       try {
         const s = await sec(`https://data.sec.gov/submissions/CIK${pad(cik)}.json`);
@@ -466,12 +470,12 @@ async function main() {
   }
 
   // names, tickers, sectors and page addresses (cached; only new companies are looked up)
-  for (const c of candidates) for (const x of c.cusips) note(x.slice(0, 6), { issuer: c.issuer, cusips: [x] });
+  for (const c of candidates) for (const x of c.cusips) note(secKey({ issuer: c.issuer, cusip: x }), { issuer: c.issuer, cusips: [x] });
   await updateSecurities(cache, issuers, overrides);
   const by = cache.bySecurity;
 
   for (const c of candidates) {
-    const e = by[c.cusips[0].slice(0, 6)] || {};
+    const e = by[secKey({ issuer: c.issuer, cusip: c.cusips[0] })] || {};
     const optWord = c.putCall === 'put' ? 'Put-Optionen' : 'Call-Optionen';
     c.ticker = e.ticker || '';
     c.company = (e.name || prettyName(c.issuer)) + (c.putCall ? ` (${optWord})` : '');

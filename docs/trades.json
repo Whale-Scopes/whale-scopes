@@ -51,7 +51,6 @@
       "ticker": "LEN · LEN/B",
       "company": "Lennar Corp.",
       "isin": "US5260571048",
-      "slug": "lennar",
       "addedAt": "2026-11-17T16:12:29.256Z",
       "auto": true
     },
@@ -68,7 +67,6 @@
       "ticker": "BAC",
       "company": "Bank of America Corp.",
       "isin": "US0605051046",
-      "slug": "bank-of-america",
       "addedAt": "2026-11-17T16:12:29.256Z",
       "auto": true
     },
@@ -86,8 +84,7 @@
       "company": "Microsoft Corp.",
       "isin": "US5949181045",
       "addedAt": "2026-11-17T16:12:29.256Z",
-      "auto": true,
-      "slug": "microsoft"
+      "auto": true
     },
     {
       "side": "buy",
@@ -102,7 +99,6 @@
       "ticker": "SPCX",
       "company": "SpaceX (Space Exploration Technologies Corp.)",
       "isin": "US84615Q1031",
-      "slug": "spacex",
       "addedAt": "2026-11-17T16:12:29.256Z",
       "auto": true
     },
@@ -120,8 +116,7 @@
       "company": "Micron Technology Inc.",
       "isin": "US5951121038",
       "addedAt": null,
-      "auto": true,
-      "slug": "micron"
+      "auto": true
     },
     {
       "investor": "druckenmiller",
@@ -137,8 +132,7 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=13F-HR&CIK=0001536411",
       "addedAt": null,
       "auto": false,
-      "isin": "US0231351067",
-      "slug": "amazon"
+      "isin": "US0231351067"
     },
     {
       "side": "buy",
@@ -153,7 +147,6 @@
       "ticker": "PFE",
       "company": "Pfizer Inc. (Call-Optionen)",
       "isin": "US7170811035",
-      "slug": "pfizer",
       "addedAt": null,
       "auto": true
     },
@@ -170,7 +163,6 @@
       "ticker": "PLTR",
       "company": "Palantir Technologies Inc. (Put-Optionen)",
       "isin": "US69608A1088",
-      "slug": "palantir",
       "addedAt": null,
       "auto": true
     },
@@ -187,7 +179,6 @@
       "ticker": "ICE",
       "company": "Intercontinental Exchange Inc.",
       "isin": "US45866F1049",
-      "slug": "intercontinental-exchange",
       "addedAt": "2026-12-14T03:44:16.775Z",
       "auto": true
     }

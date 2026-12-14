@@ -447,5 +447,13 @@
     "ticker": "STX",
     "name": "Seagate Technology Holdings plc",
     "short": "Seagate"
+  },
+  "T19377": {
+    "name": "Bending Spoons S.p.A.",
+    "short": "Bending Spoons"
+  },
+  "KRSA": {
+    "name": "Korsana Biosciences Inc.",
+    "short": "Korsana Biosciences"
   }
 }

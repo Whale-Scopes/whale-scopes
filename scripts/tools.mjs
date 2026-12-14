@@ -123,7 +123,7 @@ export function analyze({ portfolios, securities, config, politicians }) {
     x.value += r.v;
     sectors.set(st.sector, x);
   }
-  const flows = [...sectors.values()].map(x => ({ ...x, net: x.buy - x.sell })).filter(x => x.buy + x.sell > 0)
+  const flows = [...sectors.values()].map(x => ({ ...x, net: x.buy - x.sell })).filter(x => x.buy + x.sell >= 1e6)
     .sort((a, b) => b.net - a.net);
   const mostHeld = list.filter(st => st.holders.length >= 2)
     .sort((a, b) => (b.holders.length - a.holders.length) || (b.combined - a.combined)).slice(0, 12);
@@ -444,7 +444,7 @@ function scopeIndex(WS, m) {
   const rows = list.map(st => `
       <li data-q="${esc((st.short + ' ' + st.name + ' ' + st.ticker + ' ' + (st.isin || '')).toLowerCase())}"><a class="stock-row" href="${h.stockHref(st)}">
         <span class="sr-name"><strong>${esc(st.short)}</strong><small>${esc(st.ticker)}${st.ticker ? ' · ' : ''}${esc(st.sector)}</small></span>
-        <span class="mini-avatars">${avatars(st)}</span>
+        ${st.holders.length ? `<span class="mini-avatars">${avatars(st)}</span>` : '<span class="sold">zuletzt verkauft</span>'}
         <span class="score-pill s${Math.floor(st.score / 25)}" title="Wal-Score">${st.score}</span>
       </a></li>`).join('');
 

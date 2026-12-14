@@ -792,10 +792,10 @@
       "isin": "US4642864007",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
-      "name": "Ofi Inv Act Aute-Iea",
-      "short": "Ofi Inv Act Aute-Iea",
-      "slug": "ofi-inv-act-aute-iea"
+      "sector": "ETFs & Fonds",
+      "name": "iShares MSCI Brazil ETF",
+      "short": "iShares MSCI Brazil ETF",
+      "slug": "ishares-msci-brazil-etf"
     },
     "464286772": {
       "secRaw": "ISHARES INC",
@@ -804,7 +804,7 @@
       "isin": "US4642867729",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
+      "sector": "ETFs & Fonds",
       "name": "iShares MSCI South Korea ETF",
       "short": "iShares MSCI South Korea ETF",
       "slug": "ishares-msci-south-korea-etf"
@@ -1698,7 +1698,7 @@
       "isin": "US37950E2596",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
+      "sector": "ETFs & Fonds",
       "name": "Global X MSCI Argentina ETF",
       "short": "Global X MSCI Argentina ETF",
       "slug": "global-x-msci-argentina-etf"
@@ -1752,7 +1752,7 @@
       "isin": "US46137V3574",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
+      "sector": "ETFs & Fonds",
       "name": "Invesco S&P 500 Equal Weight ETF",
       "short": "Invesco S&P 500 Equal Weight ETF",
       "slug": "invesco-s-p-500-equal-weight-etf"
@@ -1974,7 +1974,7 @@
       "isin": "US77543R1023",
       "checked": "2026-12-14",
       "sectorChecked": "2026-12-14",
-      "sector": "Sonstige",
+      "sector": "Kommunikation & Medien",
       "name": "Roku Inc.",
       "short": "Roku",
       "slug": "roku"

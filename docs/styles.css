@@ -491,3 +491,4 @@ footer { border-top: 1px solid var(--line); background: var(--surface); }
   .stock-card .note { font-size: 12px; }
   .stock-card .go { display: none; }
 }
+.stock-row .sold { font-size: 12px; color: var(--sell-ink); background: var(--sell-soft); border-radius: 999px; padding: 3px 9px; white-space: nowrap; }

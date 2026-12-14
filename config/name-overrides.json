@@ -1,5 +1,5 @@
 {
-  "_info": "Feste Anzeigenamen für Aktien, deren Name in den Meldungen abgeschnitten oder unschön ist. Schlüssel = erster Ticker. 'short' = Kurzname für Überschriften und Adresse (die Adresse wird nur beim ersten Mal festgelegt). Schlüssel kann auch die 6-stellige CUSIP-Kennung sein, z. B. mit 'ticker', wenn der Ticker nicht automatisch gefunden wird.",
+  "_info": "Feste Anzeigenamen für Aktien, deren Name in den Meldungen abgeschnitten oder unschön ist. Schlüssel = erster Ticker. 'short' = Kurzname für Überschriften und Adresse (die Adresse wird nur beim ersten Mal festgelegt). Schlüssel kann auch die 6-stellige CUSIP-Kennung sein, z. B. mit 'ticker', wenn der Ticker nicht automatisch gefunden wird. Optional 'sector', falls die Branche nicht automatisch erkannt wird.",
   "SPCX": {
     "name": "SpaceX (Space Exploration Technologies Corp.)",
     "short": "SpaceX"
@@ -441,7 +441,8 @@
   "77543R": {
     "ticker": "ROKU",
     "name": "Roku Inc.",
-    "short": "Roku"
+    "short": "Roku",
+    "sector": "Kommunikation & Medien"
   },
   "G7997R": {
     "ticker": "STX",
@@ -455,5 +456,15 @@
   "KRSA": {
     "name": "Korsana Biosciences Inc.",
     "short": "Korsana Biosciences"
+  },
+  "EWZ": {
+    "name": "iShares MSCI Brazil ETF",
+    "short": "iShares MSCI Brazil ETF",
+    "sector": "ETFs & Fonds"
+  },
+  "ROKU": {
+    "name": "Roku Inc.",
+    "short": "Roku",
+    "sector": "Kommunikation & Medien"
   }
 }

@@ -105,6 +105,17 @@ async function holdings(f) {
   return [];
 }
 
+// Since 2023 values must be reported in whole dollars, but some filers still report in thousands.
+// Then the price per share comes out far below $1 for most positions – multiply by 1,000.
+export function fixThousands(rows) {
+  const prices = rows.filter(r => r.shares > 0 && r.value > 0 && !r.putCall).map(r => r.value / r.shares).sort((a, b) => a - b);
+  if (prices.length >= 3 && prices[Math.floor(prices.length / 2)] < 0.5) {
+    for (const r of rows) r.value *= 1000;
+    console.log('  (values reported in thousands – converted to dollars)');
+  }
+  return rows;
+}
+
 // Combine all share classes of one company (e.g. Alphabet A + C); options stay separate.
 const normName = s => s.toUpperCase().replace(/[^A-Z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 // ETFs of one fund family share the first 6 CUSIP characters (e.g. all "iShares Inc." ETFs) – keep them apart
@@ -129,7 +140,7 @@ async function portfolioFor(inv, filings, period) {
     if (!cur || f.filed > cur.filed) latest.set(f.cik, f);
   }
   const rows = [];
-  for (const f of latest.values()) rows.push(...await holdings(f));
+  for (const f of latest.values()) rows.push(...fixThousands(await holdings(f)));
   const filedList = [...latest.values()];
   return { groups: aggregate(rows), filing: filedList.sort((a, b) => b.filed.localeCompare(a.filed))[0] };
 }
@@ -311,8 +322,15 @@ async function lookupTickers(cusips, anyExchange = false) {
   return out;
 }
 
+// Name from SEC and OpenFIGI: the longer one after cleaning (for funds the OpenFIGI name, e.g. "iShares MSCI Brazil ETF")
+function bestName(e) {
+  const a = cleanName(prettyName(e.secRaw || '')), b = cleanName(prettyName(e.figiRaw || ''));
+  if (b && isFund(e.secRaw)) return b;
+  return a.length >= b.length ? a : b;
+}
+
 // Fill the securities cache (one entry per company = first 6 CUSIP characters)
-async function updateSecurities(cache, issuers, overrides) {
+export async function updateSecurities(cache, issuers, overrides) {
   const by = cache.bySecurity || (cache.bySecurity = {});
   const retry = d => !d || (Date.now() - new Date(d).getTime()) / 864e5 >= RETRY_DAYS;
   const need = [...issuers.entries()].filter(([k]) => !by[k] || (!by[k].ticker && retry(by[k].checked)));
@@ -330,6 +348,7 @@ async function updateSecurities(cache, issuers, overrides) {
       const e = by[k] || {};
       e.secRaw = v.issuer || e.secRaw || '';
       e.figiRaw = (hits[0] && hits[0].name) || e.figiRaw || '';
+      e.name = e.name || bestName(e);
       e.ticker = tickers.join(' · ') || e.ticker || '';
       if (v.cusips.size) e.isin = cusipToIsin([...v.cusips].sort()[0]);
       e.checked = today();
@@ -382,13 +401,11 @@ async function updateSecurities(cache, issuers, overrides) {
   // 3. fixed names and permanent page addresses
   const used = new Set(Object.values(by).map(e => e.slug).filter(Boolean));
   for (const [k, e] of Object.entries(by)) {
-    if (e.secRaw || e.figiRaw) {
-      const a = cleanName(prettyName(e.secRaw || '')), b = cleanName(prettyName(e.figiRaw || ''));
-      e.name = a.length >= b.length ? a : b;
-    }
+    if (e.secRaw || e.figiRaw) e.name = bestName(e);
     const ov = overrides[k] || overrides[(e.ticker || '').split(' · ')[0]];
-    if (ov) { e.name = ov.name || e.name; e.short = ov.short || shortName(e.name); }
+    if (ov) { e.name = ov.name || e.name; e.short = ov.short || shortName(e.name); if (ov.sector) e.sector = ov.sector; }
     else e.short = shortName(e.name);
+    if ((!e.sector || e.sector === 'Sonstige') && isFund(e.secRaw || e.name)) e.sector = 'ETFs & Fonds';
     if (!e.slug && issuers.has(k)) {
       let s = slugify(e.short) || slugify((e.ticker || k).split(' · ')[0]);
       if (used.has(s)) s = s + '-' + slugify((e.ticker || k).split(' · ')[0]);

@@ -51,7 +51,7 @@ const WSCards = {
       <div class="row">
         <span class="label ${side}">${esc(this.LABELS[t.label] || t.label)}</span>${thr}${isNew ? '<span class="new">NEU</span>' : ''}
       </div>
-      <div><div class="company">${esc(t.company)}</div><div class="ticker">${esc(t.ticker)}</div></div>
+      <div><div class="company">${t.slug ? `<a href="/aktie/${encodeURIComponent(t.slug)}/" title="Welche Wale halten ${esc(t.company)}? Zum Deep Scope">${esc(t.company)}</a>` : esc(t.company)}</div><div class="ticker">${esc(t.ticker)}</div></div>
       <div><div class="amount">${approx}${WS.money(t.value)}</div><div class="amount-note">${(this.VALUE_NOTE[t.valueType] || this.VALUE_NOTE.estimate)[side]}</div></div>
       <p class="note">${esc(t.note)}</p>
       ${t.label === 'BET AGAINST' ? '' : WS.brokerBox(brokers, t.isin)}
@@ -74,6 +74,20 @@ const WSCards = {
     </a>`;
   },
 
+  scopeGate(i) {
+    return `
+    <a class="gate reveal" href="/deep-scope/" ${this.delay(i)}>
+      <div>
+        <div class="gate-kicker">DEEP SCOPE</div>
+        <div class="gate-title" style="margin-top:10px">Hält ein Wal deine Aktie?</div>
+      </div>
+      <div class="gate-avatars" aria-hidden="true"><span>BH</span><span>BA</span><span>DT</span><span>SD</span></div>
+      <div class="gate-text">Aktie eintippen und sehen, welche großen Investoren sie halten, wer zuletzt gekauft oder verkauft hat – mit Wal-Score.</div>
+      <div class="gate-cta">Zum Deep Scope
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    </a>`;
+  },
+
   investorSide(data, brokers, side) {
     const shown = {};
     for (const t of data.trades || []) shown[t.investor + ':' + t.side] = t;
@@ -81,12 +95,13 @@ const WSCards = {
       .sort((a, b) => (b.t ? b.t.value : -1) - (a.t ? a.t.value : -1));
     let html = rows.map((r, i) => this.investorCard(r.inv, r.t, side, i === 0 && r.t, i, brokers)).join('');
     if (side === 'buy') html += this.investorGate(rows.length);
+    else html += this.scopeGate(rows.length);
     return html;
   },
 
   investorStatus(data) {
     return data.lastChecked
-      ? 'Zuletzt geprüft: ' + new Date(data.lastChecked).toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' })
+      ? 'Datenstand: ' + new Date(data.lastChecked).toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' })
       : 'Eingebaute Daten';
   },
 

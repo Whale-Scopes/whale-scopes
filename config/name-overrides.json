@@ -1,0 +1,4 @@
+{
+  "_info": "Feste Anzeigenamen für Aktien, deren Name in den Meldungen abgeschnitten oder unschön ist. Schlüssel = Ticker. 'short' = Kurzname für Überschriften und Adresse.",
+  "SPCX": { "name": "SpaceX (Space Exploration Technologies Corp.)", "short": "SpaceX" }
+}

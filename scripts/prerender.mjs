@@ -1,21 +1,24 @@
-// Whale Scopes – schreibt die Karten fertig ins HTML (für Google & Co.)
-// und aktualisiert die Sitemap. Läuft täglich nach update.mjs.
+// Whale Scopes – schreibt die Karten fertig ins HTML (für Google & Co.),
+// baut Deep Scope und Wal-Radar (scripts/tools.mjs) und aktualisiert die Sitemap.
+// Läuft täglich nach update.mjs. Schreibt Dateien nur, wenn sich der Inhalt ändert.
 // Nutzt dieselben Karten-Funktionen wie der Browser (docs/common.js, docs/cards.js).
 // Keine Pakete nötig, Node 18+.
 
 import { readFile, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
+import { analyze, buildTools } from './tools.mjs';
 
 const ROOT = process.env.WS_ROOT ? new URL('file://' + process.env.WS_ROOT.replace(/\/?$/, '/')) : new URL('..', import.meta.url);
 const docs = name => new URL('docs/' + name, ROOT);
-const SITE = 'https://whale-scopes.com/';
+const SITE = 'https://whale-scopes.com';
 
 // Browser-Skripte in einer abgeschotteten Umgebung laden
 const ctx = vm.createContext({ console });
 for (const f of ['common.js', 'cards.js']) vm.runInContext(await readFile(docs(f), 'utf8'), ctx, { filename: f });
-const { WSCards } = vm.runInContext('({ WSCards })', ctx);
+const { WS, WSCards } = vm.runInContext('({ WS, WSCards })', ctx);
 
 const json = async f => JSON.parse(await readFile(docs(f), 'utf8'));
+const optional = async url => { try { return JSON.parse(await readFile(url, 'utf8')); } catch { return null; } };
 const trades = await json('trades.json');
 const brokers = await json('brokers.json');
 const politicians = await json('politicians.json');
@@ -46,16 +49,27 @@ await update('politiker.html', {
   buys: WSCards.politicianGrid(politicians, brokers)
 });
 
+// Deep Scope + Wal-Radar
+const portfolios = await optional(new URL('data/portfolios.json', ROOT));
+const securities = await optional(new URL('data/securities.json', ROOT));
+const config = await optional(new URL('config/investors.json', ROOT));
+const model = portfolios && securities && config ? analyze({ portfolios, securities, config, politicians }) : null;
+const toolUrls = await buildTools({ docs, WS, brokers, model, securities });
+
 // Sitemap: "zuletzt geändert" = neueste Datenänderung
 const day = d => (d || '').slice(0, 10);
 const newestTrade = (trades.trades || []).map(t => day(t.addedAt)).filter(Boolean).sort().pop();
 const indexMod = newestTrade || day(trades.lastChecked) || new Date().toISOString().slice(0, 10);
 const polMod = day(politicians.lastUpdated) || indexMod;
+const entry = (loc, lastmod, changefreq, priority) => `  <url><loc>${SITE}${loc}</loc><lastmod>${lastmod}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`;
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>${SITE}</loc><lastmod>${indexMod}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>${SITE}politiker.html</loc><lastmod>${polMod}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>${SITE}faq.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+${[
+  entry('/', indexMod, 'daily', '1.0'),
+  entry('/politiker.html', polMod, 'weekly', '0.8'),
+  ...toolUrls.map(u => entry(u.loc, day(u.lastmod) || indexMod, u.changefreq, u.priority)),
+  entry('/faq.html', '2026-12-14', 'monthly', '0.6')
+].join('\n')}
 </urlset>
 `;
 let old = '';

@@ -85,3 +85,10 @@ Quellen: Abgeordnete → disclosures-clerk.house.gov, Präsident → Ethikbehör
 - **Sitemap:** `docs/sitemap.xml` (automatisch), **Robots:** `docs/robots.txt`.
 - **Hauptadresse:** https://whale-scopes.com (Canonical-Tags).
 - **Vorschaubilder beim Teilen:** `docs/og-image.png` und `docs/og-image-politiker.png`.
+
+## Deep Scope und Wal-Radar
+
+- Der Bot speichert jeden Tag die kompletten Depots (zwei Quartale) in `data/portfolios.json` und merkt sich Namen, Ticker und Branchen in `data/securities.json`.
+- Daraus entstehen automatisch `docs/deep-scope/` (Suche), `docs/aktie/<name>/` (eine Seite pro Aktie mit Wal-Score) und `docs/wal-radar/`.
+- Steht ein Firmenname unschön oder abgeschnitten da, trägst du in `config/name-overrides.json` einen festen Namen ein (Schlüssel = Ticker, z. B. `"AMZN": { "name": "Amazon.com Inc.", "short": "Amazon" }`).
+- Veröffentlicht wird nur, wenn sich wirklich etwas an den Daten ändert. Das spart Netlify-Credits.

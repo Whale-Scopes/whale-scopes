@@ -518,3 +518,19 @@ footer { border-top: 1px solid var(--line); background: var(--surface); }
   .logo { font-size: 16px; }
   .status { font-size: 7.5px; letter-spacing: -0.02em; padding: 3px 5px; }
 }
+
+/* Handy: Tools hinter einem weichen Pfeil (Laptop unverändert, dort ist der Pfeil ausgeblendet) */
+.menu-toggle { display: none; }
+@media (max-width: 640px) {
+  .menu-toggle { display: inline-flex; align-items: center; justify-content: center; order: 2; width: 34px; height: 34px; margin-left: auto; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.5); color: #06304F; cursor: pointer; flex: none; transition: background .2s ease; }
+  .menu-toggle svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .3s cubic-bezier(.2,.7,.2,1); }
+  .menu-toggle:active { background: rgba(255,255,255,.8); }
+  header.menu-open .menu-toggle svg { transform: rotate(90deg); }
+  .logo { margin-right: auto; }
+  .menu-toggle { margin-left: 8px; }
+  html.js .tools-nav, html.js .bar .status { display: none; }
+  html.js header.menu-open .tools-nav { display: grid; animation: ws-menu-in .28s cubic-bezier(.2,.7,.2,1); }
+  html.js header.menu-open .bar .status { display: block; order: 4; flex-basis: 100%; margin: 0; padding: 0; background: none; text-align: center; font-size: 10px; color: #06304F; opacity: .75; animation: ws-menu-in .28s cubic-bezier(.2,.7,.2,1); }
+}
+@keyframes ws-menu-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .menu-toggle svg { transition: none; } html.js header.menu-open .tools-nav { animation: none; } }

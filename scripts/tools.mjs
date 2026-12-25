@@ -162,7 +162,8 @@ const ARROW = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
 // Kopfzeile mit den zwei Tools (auch für die von Hand gepflegten Seiten in derselben Form)
 export function toolsNav(current) {
   const a = (href, label, key, icon) => `<a class="tool-link" href="${href}"${current === key ? ' aria-current="page"' : ''}>${icon}<span>${label}</span></a>`;
-  return `<nav class="tools-nav" aria-label="Tools">
+  return `<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="tools-menu" aria-label="Tools öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></button>
+    <nav class="tools-nav" id="tools-menu" aria-label="Tools">
       ${a('/deep-scope/', 'Deep Scope', 'scope', '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>')}
       ${a('/wal-radar/', 'Wal-Radar', 'radar', '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l5-5"/></svg>')}
     </nav>`;
@@ -202,6 +203,7 @@ ${o.noindex ? '<meta name="robots" content="noindex, follow">\n' : ''}<meta name
 <!-- Besucherstatistik ohne Cookies (Umami, siehe Datenschutzerklärung) -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="475a2504-5ea3-425f-859b-b7cc82db88a3"></script>
 <script src="/common.js"></script>
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 ${JSON.stringify(ld.length === 1 ? ld[0] : ld, null, 2).replace(/</g, '\\u003c')}
 </script>
@@ -252,7 +254,8 @@ ${o.main}
     </div>
   </div>
 </footer>
-${o.script || ''}<script src="/pin.js" defer></script>
+${o.script || ''}<script src="/menu.js" defer></script>
+<script src="/pin.js" defer></script>
 </body>
 </html>
 `;

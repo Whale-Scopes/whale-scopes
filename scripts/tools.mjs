@@ -327,7 +327,7 @@ function stockPage(WS, m, st, brokers, related) {
     <div class="sec-head reveal"><h2 id="pol-title">Auch Politiker haben gekauft</h2><p><a href="/politiker.html">Alle Politiker-Trades</a></p></div>
     <div class="grid">${st.politicians.map((x, i) => `
       <article class="card reveal" style="--delay:${(i % 3) * 90}ms">
-        <div class="who"><div class="avatar" aria-hidden="true">${esc(x.person.initials)}</div><div><h3 class="name">${esc(x.person.name)}</h3><div class="sub">${esc(x.person.sub)}</div></div></div>
+        <div class="who">${x.person.photo ? `<div class="avatar photo" aria-hidden="true"><img src="${esc(x.person.photo)}" alt="" width="52" height="52" loading="lazy"></div>` : `<div class="avatar" aria-hidden="true">${esc(x.person.initials)}</div>`}<div><h3 class="name">${esc(x.person.name)}</h3><div class="sub">${esc(x.person.sub)}</div></div></div>
         <div class="row"><span class="label buy">${esc(x.trade.label || 'KAUF')}</span></div>
         <div><div class="amount range">${WS.range(x.trade.rangeLow, x.trade.rangeHigh)}</div><div class="amount-note">gemeldete Spanne</div></div>
         <p class="note">${esc(x.trade.note || '')}</p>

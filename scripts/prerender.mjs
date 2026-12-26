@@ -68,7 +68,8 @@ ${[
   entry('/', indexMod, 'daily', '1.0'),
   entry('/politiker.html', polMod, 'weekly', '0.8'),
   ...toolUrls.map(u => entry(u.loc, day(u.lastmod) || indexMod, u.changefreq, u.priority)),
-  entry('/faq.html', '2026-12-14', 'monthly', '0.6')
+  entry('/faq.html', '2026-12-14', 'monthly', '0.6'),
+  entry('/ueber-uns/', '2026-12-26', 'monthly', '0.5')
 ].join('\n')}
 </urlset>
 `;

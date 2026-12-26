@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-14T03:56:05.618Z",
+  "lastChecked": "2026-12-26T10:34:17.665Z",
   "investors": [
     {
       "id": "berkshire",
@@ -34,6 +34,27 @@
       "name": "Michael Burry",
       "sub": "Früher Scion Asset Management",
       "initials": "MB",
+      "threshold": 100000000
+    },
+    {
+      "id": "ark",
+      "name": "Cathie Wood",
+      "sub": "ARK Invest",
+      "initials": "CW",
+      "threshold": 100000000
+    },
+    {
+      "id": "gates",
+      "name": "Bill Gates",
+      "sub": "Gates Foundation Trust (Stiftungsvermögen)",
+      "initials": "BG",
+      "threshold": 50000000
+    },
+    {
+      "id": "bridgewater",
+      "name": "Bridgewater Associates",
+      "sub": "Gegründet von Ray Dalio",
+      "initials": "BW",
       "threshold": 100000000
     }
   ],
@@ -206,6 +227,108 @@
       "isin": "US8740391003",
       "slug": "tsmc",
       "addedAt": "2026-12-14T03:56:05.618Z",
+      "auto": true
+    },
+    {
+      "side": "buy",
+      "label": "POSITION INCREASE",
+      "value": 269482922,
+      "valueType": "estimate",
+      "note": "Gemeldeter Bestand um 85 % erhöht (+1,2 Mio. Aktien).",
+      "investor": "ark",
+      "disclosed": "2026-11-13",
+      "asOf": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/",
+      "ticker": "NVDA",
+      "company": "Nvidia Corp.",
+      "isin": "US67066G1040",
+      "slug": "nvidia",
+      "addedAt": "2026-12-26T10:20:55.544Z",
+      "auto": true
+    },
+    {
+      "side": "sell",
+      "label": "POSITION REDUCTION",
+      "value": 453176205,
+      "valueType": "estimate",
+      "note": "Gemeldeter Bestand um 52 % reduziert (−740.775 Aktien).",
+      "investor": "ark",
+      "disclosed": "2026-11-13",
+      "asOf": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/",
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices Inc.",
+      "isin": "US0079031078",
+      "slug": "amd",
+      "addedAt": "2026-12-26T10:20:55.544Z",
+      "auto": true
+    },
+    {
+      "side": "sell",
+      "label": "BIG SELL",
+      "value": 1265869698,
+      "valueType": "estimate",
+      "note": "Gemeldeter Bestand um 23 % reduziert (−6,2 Mio. Aktien).",
+      "investor": "gates",
+      "disclosed": "2026-11-16",
+      "asOf": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/",
+      "ticker": "WM",
+      "company": "Waste Management Inc.",
+      "isin": "US94106L1098",
+      "slug": "waste-management",
+      "addedAt": "2026-12-26T10:20:55.544Z",
+      "auto": true
+    },
+    {
+      "side": "sell",
+      "label": "BIG SELL",
+      "value": 1461954846,
+      "valueType": "estimate",
+      "note": "Gemeldeter Bestand um 36 % reduziert (−1,9 Mio. Aktien).",
+      "investor": "bridgewater",
+      "disclosed": "2026-11-16",
+      "asOf": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1350694/000135069426000004/",
+      "ticker": "SPY",
+      "company": "SPDR S&P 500 ETF Trust",
+      "isin": "US78462F1030",
+      "slug": "spdr-s-p-500-etf",
+      "addedAt": "2026-12-26T10:20:55.544Z",
+      "auto": true
+    },
+    {
+      "side": "buy",
+      "label": "NEW POSITION",
+      "value": 155183728,
+      "valueType": "position",
+      "note": "Komplett neue Position mit 1,4 Mio. Aktien.",
+      "investor": "gates",
+      "disclosed": "2026-11-16",
+      "asOf": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/",
+      "ticker": "DLTR",
+      "company": "Dollar Tree Inc.",
+      "isin": "US2567461080",
+      "slug": "dollar-tree",
+      "addedAt": "2026-12-26T10:34:17.665Z",
+      "auto": true
+    },
+    {
+      "side": "buy",
+      "label": "POSITION INCREASE",
+      "value": 155797688,
+      "valueType": "estimate",
+      "note": "Gemeldeter Bestand um 366 % erhöht (+536.438 Aktien).",
+      "investor": "bridgewater",
+      "disclosed": "2026-11-16",
+      "asOf": "2026-09-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1350694/000135069426000004/",
+      "ticker": "APP",
+      "company": "AppLovin Corp.",
+      "isin": "US03831W1080",
+      "slug": "applovin",
+      "addedAt": "2026-12-26T10:34:17.665Z",
       "auto": true
     }
   ]

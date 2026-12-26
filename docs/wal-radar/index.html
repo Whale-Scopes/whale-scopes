@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wal-Radar: Was große Investoren gemeinsam kaufen | Whale Scopes</title>
-<meta name="description" content="Welche Aktien kaufen mehrere große Investoren gleichzeitig? Konsens-Käufe, Gegenwetten, Überzeugungs-Trades und Geldströme nach Branchen aus den 13F-Meldungen – aktuell u. a. SpaceX.">
+<meta name="description" content="Welche Aktien kaufen mehrere große Investoren gleichzeitig? Konsens-Käufe, Gegenwetten, Überzeugungs-Trades und Geldströme nach Branchen aus den 13F-Meldungen – aktuell u. a. SpaceX, Micron, Nvidia.">
 <meta name="theme-color" content="#F4F9FE">
 <link rel="canonical" href="https://whale-scopes.com/wal-radar/">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://whale-scopes.com/wal-radar/">
 <meta property="og:title" content="Wal-Radar: Was große Investoren gemeinsam kaufen | Whale Scopes">
-<meta property="og:description" content="Welche Aktien kaufen mehrere große Investoren gleichzeitig? Konsens-Käufe, Gegenwetten, Überzeugungs-Trades und Geldströme nach Branchen aus den 13F-Meldungen – aktuell u. a. SpaceX.">
+<meta property="og:description" content="Welche Aktien kaufen mehrere große Investoren gleichzeitig? Konsens-Käufe, Gegenwetten, Überzeugungs-Trades und Geldströme nach Branchen aus den 13F-Meldungen – aktuell u. a. SpaceX, Micron, Nvidia.">
 <meta property="og:image" content="https://whale-scopes.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,6 +26,7 @@
 <!-- Besucherstatistik ohne Cookies (Umami, siehe Datenschutzerklärung) -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="475a2504-5ea3-425f-859b-b7cc82db88a3"></script>
 <script src="/common.js"></script>
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 [
   {
@@ -66,7 +67,8 @@
       <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke-width="2.2" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="3.5"/><path d="M16 1v6M16 25v6M1 16h6M25 16h6"/></svg>
       WHALE SCOPES
     </a>
-    <nav class="tools-nav" aria-label="Tools">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="tools-menu" aria-label="Tools öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></button>
+    <nav class="tools-nav" id="tools-menu" aria-label="Tools">
       <a class="tool-link" href="/deep-scope/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Deep Scope</span></a>
       <a class="tool-link" href="/wal-radar/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l5-5"/></svg><span>Wal-Radar</span></a>
     </nav>
@@ -81,7 +83,7 @@
     <div class="eyebrow reveal">WAL-RADAR</div>
     <h1 class="reveal" style="--delay:80ms">Wo die Wale gerade gemeinsam aktiv sind.</h1>
     <p class="lead reveal" style="--delay:160ms">Ein einzelner Trade sagt wenig. Spannend wird es, wenn mehrere große Investoren dasselbe tun – oder sich klar widersprechen. Das Wal-Radar zeigt die Überschneidungen aus den neuesten SEC-Meldungen.</p>
-    <div class="inv-chips reveal" style="--delay:220ms"><span class="inv-chip current"><b>BH</b>Berkshire Hathaway · Q3 2026</span><span class="inv-chip current"><b>BA</b>Bill Ackman · Q3 2026</span><span class="inv-chip current"><b>DT</b>David Tepper · Q3 2026</span><span class="inv-chip current"><b>SD</b>Stanley Druckenmiller · Q3 2026</span><span class="inv-chip stale"><b>MB</b>Michael Burry · keine aktuellen Meldungen</span></div>
+    <div class="inv-chips reveal" style="--delay:220ms"><span class="inv-chip current"><b>BH</b>Berkshire Hathaway · Q3 2026</span><span class="inv-chip current"><b>BA</b>Bill Ackman · Q3 2026</span><span class="inv-chip current"><b>DT</b>David Tepper · Q3 2026</span><span class="inv-chip current"><b>SD</b>Stanley Druckenmiller · Q3 2026</span><span class="inv-chip stale"><b>MB</b>Michael Burry · keine aktuellen Meldungen</span><span class="inv-chip current"><b>CW</b>Cathie Wood · Q3 2026</span><span class="inv-chip current"><b>BG</b>Bill Gates · Q3 2026</span><span class="inv-chip current"><b>BW</b>Bridgewater Associates · Q3 2026</span></div>
   </section>
 
   <section class="moves" aria-labelledby="r-buy">
@@ -94,6 +96,62 @@
         <div><div class="amount small">≈ 555 Mio. $</div><div class="amount-note">zusammen gekauft (Schätzung)</div></div>
         <p class="note">David Tepper aufgestockt und Stanley Druckenmiller neu gekauft.</p>
         <a class="go" href="/aktie/spacex/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:90ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/micron/">Micron</a></div><div class="ticker">MU · Technologie</div></div>
+          <span class="label buy">2 WALE</span></div>
+        <div class="who-chips"><span class="who-chip buy" title="David Tepper"><b>DT</b>+28 %</span><span class="who-chip buy" title="Bridgewater Associates"><b>BW</b>+103 %</span></div>
+        <div><div class="amount small">≈ 421 Mio. $</div><div class="amount-note">zusammen gekauft (Schätzung)</div></div>
+        <p class="note">David Tepper aufgestockt und Bridgewater Associates aufgestockt.</p>
+        <a class="go" href="/aktie/micron/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:180ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/nvidia/">Nvidia</a></div><div class="ticker">NVDA · Technologie</div></div>
+          <span class="label buy">2 WALE</span></div>
+        <div class="who-chips"><span class="who-chip buy" title="David Tepper"><b>DT</b>+31 %</span><span class="who-chip buy" title="Cathie Wood"><b>CW</b>+85 %</span></div>
+        <div><div class="amount small">≈ 378 Mio. $</div><div class="amount-note">zusammen gekauft (Schätzung)</div></div>
+        <p class="note">David Tepper aufgestockt und Cathie Wood aufgestockt.</p>
+        <a class="go" href="/aktie/nvidia/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:0ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/meta/">Meta</a></div><div class="ticker">META · Technologie</div></div>
+          <span class="label buy">2 WALE</span></div>
+        <div class="who-chips"><span class="who-chip buy" title="Cathie Wood"><b>CW</b>+105 %</span><span class="who-chip buy" title="Bridgewater Associates"><b>BW</b>+100 %</span></div>
+        <div><div class="amount small">≈ 262 Mio. $</div><div class="amount-note">zusammen gekauft (Schätzung)</div></div>
+        <p class="note">Cathie Wood aufgestockt und Bridgewater Associates aufgestockt.</p>
+        <a class="go" href="/aktie/meta/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:90ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/applied-materials/">Applied Materials</a></div><div class="ticker">AMAT · Technologie</div></div>
+          <span class="label buy">2 WALE</span></div>
+        <div class="who-chips"><span class="who-chip buy" title="David Tepper"><b>DT</b>neu</span><span class="who-chip buy" title="Bridgewater Associates"><b>BW</b>+93 %</span></div>
+        <div><div class="amount small">≈ 254 Mio. $</div><div class="amount-note">zusammen gekauft (Schätzung)</div></div>
+        <p class="note">David Tepper neu gekauft und Bridgewater Associates aufgestockt.</p>
+        <a class="go" href="/aktie/applied-materials/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:180ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/applovin/">AppLovin</a></div><div class="ticker">APP · Technologie</div></div>
+          <span class="label buy">2 WALE</span></div>
+        <div class="who-chips"><span class="who-chip buy" title="Stanley Druckenmiller"><b>SD</b>neu</span><span class="who-chip buy" title="Bridgewater Associates"><b>BW</b>+366 %</span></div>
+        <div><div class="amount small">≈ 188 Mio. $</div><div class="amount-note">zusammen gekauft (Schätzung)</div></div>
+        <p class="note">Stanley Druckenmiller neu gekauft und Bridgewater Associates aufgestockt.</p>
+        <a class="go" href="/aktie/applovin/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:0ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/pg-e/">PG&amp;E</a></div><div class="ticker">PCG · Versorger</div></div>
+          <span class="label buy">2 WALE</span></div>
+        <div class="who-chips"><span class="who-chip buy" title="David Tepper"><b>DT</b>neu</span><span class="who-chip buy" title="Bridgewater Associates"><b>BW</b>+74 %</span></div>
+        <div><div class="amount small">≈ 84 Mio. $</div><div class="amount-note">zusammen gekauft (Schätzung)</div></div>
+        <p class="note">David Tepper neu gekauft und Bridgewater Associates aufgestockt.</p>
+        <a class="go" href="/aktie/pg-e/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:90ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/beam-therapeutics/">Beam Therapeutics</a></div><div class="ticker">BEAM · Gesundheit</div></div>
+          <span class="label buy">2 WALE</span></div>
+        <div class="who-chips"><span class="who-chip buy" title="Stanley Druckenmiller"><b>SD</b>+356 %</span><span class="who-chip buy" title="Cathie Wood"><b>CW</b>+15 %</span></div>
+        <div><div class="amount small">≈ 52 Mio. $</div><div class="amount-note">zusammen gekauft (Schätzung)</div></div>
+        <p class="note">Stanley Druckenmiller aufgestockt und Cathie Wood aufgestockt.</p>
+        <a class="go" href="/aktie/beam-therapeutics/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article></div>
   </section>
 
@@ -102,13 +160,29 @@
     <div class="radar-grid">
       <article class="radar-card reveal" style="--delay:0ms">
         <div class="rc-head"><div><div class="company"><a href="/aktie/alphabet/">Alphabet</a></div><div class="ticker">GOOG · GOOGL · Technologie</div></div>
-          <span class="label sell">2 WALE</span></div>
-        <div class="who-chips"><span class="who-chip sell" title="David Tepper"><b>DT</b>−46 %</span><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>raus</span></div>
-        <div><div class="amount small">≈ 410 Mio. $</div><div class="amount-note">zusammen verkauft (Schätzung)</div></div>
-        <p class="note">David Tepper reduziert und Stanley Druckenmiller komplett verkauft.</p>
+          <span class="label sell">4 WALE</span></div>
+        <div class="who-chips"><span class="who-chip sell" title="David Tepper"><b>DT</b>−46 %</span><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>raus</span><span class="who-chip sell" title="Cathie Wood"><b>CW</b>−14 %</span><span class="who-chip sell" title="Bridgewater Associates"><b>BW</b>−65 %</span></div>
+        <div><div class="amount small">≈ 779 Mio. $</div><div class="amount-note">zusammen verkauft (Schätzung)</div></div>
+        <p class="note">David Tepper reduziert, Stanley Druckenmiller komplett verkauft, Cathie Wood reduziert und Bridgewater Associates reduziert.</p>
         <a class="go" href="/aktie/alphabet/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
       <article class="radar-card reveal" style="--delay:90ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/amd/">AMD</a></div><div class="ticker">AMD · Technologie</div></div>
+          <span class="label sell">3 WALE</span></div>
+        <div class="who-chips"><span class="who-chip sell" title="David Tepper"><b>DT</b>raus</span><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>raus</span><span class="who-chip sell" title="Cathie Wood"><b>CW</b>−52 %</span></div>
+        <div><div class="amount small">≈ 610 Mio. $</div><div class="amount-note">zusammen verkauft (Schätzung)</div></div>
+        <p class="note">David Tepper komplett verkauft, Stanley Druckenmiller komplett verkauft und Cathie Wood reduziert.</p>
+        <a class="go" href="/aktie/amd/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:180ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/amazon/">Amazon</a></div><div class="ticker">AMZN · Zyklischer Konsum</div></div>
+          <span class="label sell">2 WALE</span></div>
+        <div class="who-chips"><span class="who-chip sell" title="David Tepper"><b>DT</b>−11 %</span><span class="who-chip sell" title="Bridgewater Associates"><b>BW</b>−52 %</span></div>
+        <div><div class="amount small">≈ 394 Mio. $</div><div class="amount-note">zusammen verkauft (Schätzung)</div></div>
+        <p class="note">David Tepper reduziert und Bridgewater Associates reduziert.</p>
+        <a class="go" href="/aktie/amazon/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:0ms">
         <div class="rc-head"><div><div class="company"><a href="/aktie/meta/">Meta</a></div><div class="ticker">META · Technologie</div></div>
           <span class="label sell">2 WALE</span></div>
         <div class="who-chips"><span class="who-chip sell" title="Bill Ackman"><b>BA</b>−11 %</span><span class="who-chip sell" title="David Tepper"><b>DT</b>−22 %</span></div>
@@ -116,7 +190,7 @@
         <p class="note">Bill Ackman reduziert und David Tepper reduziert.</p>
         <a class="go" href="/aktie/meta/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
-      <article class="radar-card reveal" style="--delay:180ms">
+      <article class="radar-card reveal" style="--delay:90ms">
         <div class="rc-head"><div><div class="company"><a href="/aktie/tsmc/">TSMC</a></div><div class="ticker">TSM · Technologie</div></div>
           <span class="label sell">2 WALE</span></div>
         <div class="who-chips"><span class="who-chip sell" title="David Tepper"><b>DT</b>−5 %</span><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>−94 %</span></div>
@@ -124,15 +198,15 @@
         <p class="note">David Tepper reduziert und Stanley Druckenmiller reduziert.</p>
         <a class="go" href="/aktie/tsmc/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
-      <article class="radar-card reveal" style="--delay:0ms">
-        <div class="rc-head"><div><div class="company"><a href="/aktie/amd/">AMD</a></div><div class="ticker">AMD · Technologie</div></div>
+      <article class="radar-card reveal" style="--delay:180ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/natera/">Natera</a></div><div class="ticker">NTRA · Gesundheit</div></div>
           <span class="label sell">2 WALE</span></div>
-        <div class="who-chips"><span class="who-chip sell" title="David Tepper"><b>DT</b>raus</span><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>raus</span></div>
-        <div><div class="amount small">≈ 157 Mio. $</div><div class="amount-note">zusammen verkauft (Schätzung)</div></div>
-        <p class="note">David Tepper komplett verkauft und Stanley Druckenmiller komplett verkauft.</p>
-        <a class="go" href="/aktie/amd/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="who-chips"><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>−1 %</span><span class="who-chip sell" title="Cathie Wood"><b>CW</b>−21 %</span></div>
+        <div><div class="amount small">≈ 70 Mio. $</div><div class="amount-note">zusammen verkauft (Schätzung)</div></div>
+        <p class="note">Stanley Druckenmiller reduziert und Cathie Wood reduziert.</p>
+        <a class="go" href="/aktie/natera/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
-      <article class="radar-card reveal" style="--delay:90ms">
+      <article class="radar-card reveal" style="--delay:0ms">
         <div class="rc-head"><div><div class="company"><a href="/aktie/baidu/">Baidu</a></div><div class="ticker">BIDU · Technologie</div></div>
           <span class="label sell">2 WALE</span></div>
         <div class="who-chips"><span class="who-chip sell" title="David Tepper"><b>DT</b>−15 %</span><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>raus</span></div>
@@ -146,16 +220,40 @@
     <div class="sec-head reveal"><h2 id="r-opp">Gegenwetten</h2><p>Einer kauft, was ein anderer verkauft</p></div>
     <div class="radar-grid">
       <article class="radar-card reveal" style="--delay:0ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/microsoft/">Microsoft</a></div><div class="ticker">MSFT · Technologie</div></div><span class="label hold">GEGENWETTE</span></div>
+        <div class="versus"><div><span class="vs-head buy">Kaufen</span><span class="who-chip buy" title="Bill Ackman"><b>BA</b>+31 %</span></div><div><span class="vs-head sell">Verkaufen</span><span class="who-chip sell" title="Bridgewater Associates"><b>BW</b>−69 %</span></div></div>
+        <p class="note">Bill Ackman kauft, Bridgewater Associates verkauft.</p>
+        <a class="go" href="/aktie/microsoft/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:90ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/nvidia/">Nvidia</a></div><div class="ticker">NVDA · Technologie</div></div><span class="label hold">GEGENWETTE</span></div>
+        <div class="versus"><div><span class="vs-head buy">Kaufen</span><span class="who-chip buy" title="David Tepper"><b>DT</b>+31 %</span><span class="who-chip buy" title="Cathie Wood"><b>CW</b>+85 %</span></div><div><span class="vs-head sell">Verkaufen</span><span class="who-chip sell" title="Bridgewater Associates"><b>BW</b>−30 %</span></div></div>
+        <p class="note">David Tepper und Cathie Wood kaufen, Bridgewater Associates verkauft.</p>
+        <a class="go" href="/aktie/nvidia/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:180ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/meta/">Meta</a></div><div class="ticker">META · Technologie</div></div><span class="label hold">GEGENWETTE</span></div>
+        <div class="versus"><div><span class="vs-head buy">Kaufen</span><span class="who-chip buy" title="Cathie Wood"><b>CW</b>+105 %</span><span class="who-chip buy" title="Bridgewater Associates"><b>BW</b>+100 %</span></div><div><span class="vs-head sell">Verkaufen</span><span class="who-chip sell" title="Bill Ackman"><b>BA</b>−11 %</span><span class="who-chip sell" title="David Tepper"><b>DT</b>−22 %</span></div></div>
+        <p class="note">Cathie Wood und Bridgewater Associates kaufen, Bill Ackman und David Tepper verkaufen.</p>
+        <a class="go" href="/aktie/meta/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:0ms">
         <div class="rc-head"><div><div class="company"><a href="/aktie/amazon/">Amazon</a></div><div class="ticker">AMZN · Zyklischer Konsum</div></div><span class="label hold">GEGENWETTE</span></div>
-        <div class="versus"><div><span class="vs-head buy">Kaufen</span><span class="who-chip buy" title="Stanley Druckenmiller"><b>SD</b>+43 %</span></div><div><span class="vs-head sell">Verkaufen</span><span class="who-chip sell" title="David Tepper"><b>DT</b>−11 %</span></div></div>
-        <p class="note">Stanley Druckenmiller kauft, David Tepper verkauft.</p>
+        <div class="versus"><div><span class="vs-head buy">Kaufen</span><span class="who-chip buy" title="Stanley Druckenmiller"><b>SD</b>+43 %</span></div><div><span class="vs-head sell">Verkaufen</span><span class="who-chip sell" title="David Tepper"><b>DT</b>−11 %</span><span class="who-chip sell" title="Bridgewater Associates"><b>BW</b>−52 %</span></div></div>
+        <p class="note">Stanley Druckenmiller kauft, David Tepper und Bridgewater Associates verkaufen.</p>
         <a class="go" href="/aktie/amazon/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
       <article class="radar-card reveal" style="--delay:90ms">
-        <div class="rc-head"><div><div class="company"><a href="/aktie/lam-research/">Lam Research</a></div><div class="ticker">LRCX · Technologie</div></div><span class="label hold">GEGENWETTE</span></div>
-        <div class="versus"><div><span class="vs-head buy">Kaufen</span><span class="who-chip buy" title="David Tepper"><b>DT</b>+9 %</span></div><div><span class="vs-head sell">Verkaufen</span><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>raus</span></div></div>
-        <p class="note">David Tepper kauft, Stanley Druckenmiller verkauft.</p>
-        <a class="go" href="/aktie/lam-research/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="rc-head"><div><div class="company"><a href="/aktie/visa/">Visa</a></div><div class="ticker">V · Dienstleistungen</div></div><span class="label hold">GEGENWETTE</span></div>
+        <div class="versus"><div><span class="vs-head buy">Kaufen</span><span class="who-chip buy" title="Bridgewater Associates"><b>BW</b>+339 %</span></div><div><span class="vs-head sell">Verkaufen</span><span class="who-chip sell" title="Bill Ackman"><b>BA</b>−12 %</span></div></div>
+        <p class="note">Bridgewater Associates kauft, Bill Ackman verkauft.</p>
+        <a class="go" href="/aktie/visa/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="radar-card reveal" style="--delay:180ms">
+        <div class="rc-head"><div><div class="company"><a href="/aktie/sandisk/">Sandisk</a></div><div class="ticker">SNDK · Technologie</div></div><span class="label hold">GEGENWETTE</span></div>
+        <div class="versus"><div><span class="vs-head buy">Kaufen</span><span class="who-chip buy" title="Bridgewater Associates"><b>BW</b>+20959 %</span></div><div><span class="vs-head sell">Verkaufen</span><span class="who-chip sell" title="Stanley Druckenmiller"><b>SD</b>raus</span></div></div>
+        <p class="note">Bridgewater Associates kauft, Stanley Druckenmiller verkauft.</p>
+        <a class="go" href="/aktie/sandisk/">Deep Scope <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article></div>
   </section>
 
@@ -219,29 +317,29 @@
         <span class="conv-num sell"><strong>−6,1 Pp.</strong><small>jetzt 0,4 %</small></span>
       </li>
       <li class="conv-row reveal" style="--delay:60ms">
+        <span class="avatar sm" aria-hidden="true">BW</span>
+        <span class="conv-main"><strong><a href="/aktie/spdr-s-p-500-etf/">SPDR S&amp;P 500 ETF</a></strong><small>Bridgewater Associates · Reduziert</small></span>
+        <span class="conv-num sell"><strong>−5 Pp.</strong><small>jetzt 11,3 %</small></span>
+      </li>
+      <li class="conv-row reveal" style="--delay:120ms">
         <span class="avatar sm" aria-hidden="true">DT</span>
         <span class="conv-main"><strong><a href="/aktie/alphabet/">Alphabet</a></strong><small>David Tepper · Reduziert</small></span>
         <span class="conv-num sell"><strong>−4,2 Pp.</strong><small>jetzt 4,5 %</small></span>
       </li>
-      <li class="conv-row reveal" style="--delay:120ms">
+      <li class="conv-row reveal" style="--delay:180ms">
+        <span class="avatar sm" aria-hidden="true">BW</span>
+        <span class="conv-main"><strong><a href="/aktie/ishares-core-s-p-500-etf/">iShares Core S&amp;P 500 ETF</a></strong><small>Bridgewater Associates · Reduziert</small></span>
+        <span class="conv-num sell"><strong>−4,2 Pp.</strong><small>jetzt 5 %</small></span>
+      </li>
+      <li class="conv-row reveal" style="--delay:240ms">
         <span class="avatar sm" aria-hidden="true">BA</span>
         <span class="conv-main"><strong><a href="/aktie/brookfield/">Brookfield</a></strong><small>Bill Ackman · Reduziert</small></span>
         <span class="conv-num sell"><strong>−3,5 Pp.</strong><small>jetzt 9,2 %</small></span>
       </li>
-      <li class="conv-row reveal" style="--delay:180ms">
-        <span class="avatar sm" aria-hidden="true">SD</span>
-        <span class="conv-main"><strong><a href="/aktie/stmicroelectronics/">STMicroelectronics</a></strong><small>Stanley Druckenmiller · Reduziert</small></span>
-        <span class="conv-num sell"><strong>−3,3 Pp.</strong><small>jetzt 2,1 %</small></span>
-      </li>
-      <li class="conv-row reveal" style="--delay:240ms">
-        <span class="avatar sm" aria-hidden="true">SD</span>
-        <span class="conv-main"><strong><a href="/aktie/alphabet/">Alphabet</a></strong><small>Stanley Druckenmiller · Komplett verkauft</small></span>
-        <span class="conv-num sell"><strong>−2,8 Pp.</strong><small>vorher 2,8 %</small></span>
-      </li>
       <li class="conv-row reveal" style="--delay:0ms">
-        <span class="avatar sm" aria-hidden="true">SD</span>
-        <span class="conv-main"><strong><a href="/aktie/united-airlines/">United Airlines</a></strong><small>Stanley Druckenmiller · Komplett verkauft</small></span>
-        <span class="conv-num sell"><strong>−2,5 Pp.</strong><small>vorher 2,5 %</small></span>
+        <span class="avatar sm" aria-hidden="true">BG</span>
+        <span class="conv-main"><strong><a href="/aktie/waste-management/">Waste Management</a></strong><small>Bill Gates · Reduziert</small></span>
+        <span class="conv-num sell"><strong>−3,3 Pp.</strong><small>jetzt 14 %</small></span>
       </li></ol>
   </section>
 
@@ -250,73 +348,73 @@
     <ul class="flow-list">
       <li class="flow-row reveal" style="--delay:0ms">
         <span class="flow-name">Gesundheit</span>
-        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:91%"></i></span></span>
-        <span class="flow-num buy">+813 Mio. $</span>
+        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:47%"></i></span></span>
+        <span class="flow-num buy">+1,4 Mrd. $</span>
       </li>
       <li class="flow-row reveal" style="--delay:60ms">
-        <span class="flow-name">Zyklischer Konsum</span>
-        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:73%"></i></span></span>
-        <span class="flow-num buy">+654 Mio. $</span>
+        <span class="flow-name">Technologie</span>
+        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:30%"></i></span></span>
+        <span class="flow-num buy">+886 Mio. $</span>
       </li>
       <li class="flow-row reveal" style="--delay:120ms">
-        <span class="flow-name">Industrie</span>
-        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:45%"></i></span></span>
-        <span class="flow-num buy">+401 Mio. $</span>
+        <span class="flow-name">Zyklischer Konsum</span>
+        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:25%"></i></span></span>
+        <span class="flow-num buy">+755 Mio. $</span>
       </li>
       <li class="flow-row reveal" style="--delay:180ms">
-        <span class="flow-name">Technologie</span>
-        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:40%"></i></span></span>
-        <span class="flow-num buy">+354 Mio. $</span>
+        <span class="flow-name">Energie</span>
+        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:11%"></i></span></span>
+        <span class="flow-num buy">+312 Mio. $</span>
       </li>
       <li class="flow-row reveal" style="--delay:240ms">
         <span class="flow-name">Kommunikation &amp; Medien</span>
-        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:24%"></i></span></span>
-        <span class="flow-num buy">+214 Mio. $</span>
+        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:9%"></i></span></span>
+        <span class="flow-num buy">+276 Mio. $</span>
       </li>
       <li class="flow-row reveal" style="--delay:0ms">
-        <span class="flow-name">Energie</span>
-        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:2%"></i></span></span>
-        <span class="flow-num buy">+9 Mio. $</span>
-      </li>
-      <li class="flow-row reveal" style="--delay:60ms">
         <span class="flow-name">Sonstige</span>
-        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:2%"></i></span></span>
-        <span class="flow-num buy">+2 Mio. $</span>
-      </li>
-      <li class="flow-row reveal" style="--delay:120ms">
-        <span class="flow-name">Versorger</span>
-        <span class="flow-track"><span class="flow-neg"><i style="width:2%"></i></span><span class="flow-pos"></span></span>
-        <span class="flow-num sell">−15 Mio. $</span>
-      </li>
-      <li class="flow-row reveal" style="--delay:180ms">
-        <span class="flow-name">Rohstoffe &amp; Chemie</span>
-        <span class="flow-track"><span class="flow-neg"><i style="width:10%"></i></span><span class="flow-pos"></span></span>
-        <span class="flow-num sell">−87 Mio. $</span>
-      </li>
-      <li class="flow-row reveal" style="--delay:240ms">
-        <span class="flow-name">ETFs &amp; Fonds</span>
-        <span class="flow-track"><span class="flow-neg"><i style="width:10%"></i></span><span class="flow-pos"></span></span>
-        <span class="flow-num sell">−90 Mio. $</span>
-      </li>
-      <li class="flow-row reveal" style="--delay:0ms">
-        <span class="flow-name">Basiskonsum</span>
-        <span class="flow-track"><span class="flow-neg"><i style="width:24%"></i></span><span class="flow-pos"></span></span>
-        <span class="flow-num sell">−216 Mio. $</span>
+        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:8%"></i></span></span>
+        <span class="flow-num buy">+231 Mio. $</span>
       </li>
       <li class="flow-row reveal" style="--delay:60ms">
-        <span class="flow-name">Immobilien</span>
-        <span class="flow-track"><span class="flow-neg"><i style="width:27%"></i></span><span class="flow-pos"></span></span>
-        <span class="flow-num sell">−243 Mio. $</span>
+        <span class="flow-name">Industrie</span>
+        <span class="flow-track"><span class="flow-neg"></span><span class="flow-pos"><i style="width:2%"></i></span></span>
+        <span class="flow-num buy">+12 Mio. $</span>
       </li>
       <li class="flow-row reveal" style="--delay:120ms">
         <span class="flow-name">Dienstleistungen</span>
-        <span class="flow-track"><span class="flow-neg"><i style="width:31%"></i></span><span class="flow-pos"></span></span>
-        <span class="flow-num sell">−273 Mio. $</span>
+        <span class="flow-track"><span class="flow-neg"><i style="width:5%"></i></span><span class="flow-pos"></span></span>
+        <span class="flow-num sell">−163 Mio. $</span>
       </li>
       <li class="flow-row reveal" style="--delay:180ms">
+        <span class="flow-name">Basiskonsum</span>
+        <span class="flow-track"><span class="flow-neg"><i style="width:6%"></i></span><span class="flow-pos"></span></span>
+        <span class="flow-num sell">−165 Mio. $</span>
+      </li>
+      <li class="flow-row reveal" style="--delay:240ms">
+        <span class="flow-name">Immobilien</span>
+        <span class="flow-track"><span class="flow-neg"><i style="width:8%"></i></span><span class="flow-pos"></span></span>
+        <span class="flow-num sell">−251 Mio. $</span>
+      </li>
+      <li class="flow-row reveal" style="--delay:0ms">
+        <span class="flow-name">Rohstoffe &amp; Chemie</span>
+        <span class="flow-track"><span class="flow-neg"><i style="width:15%"></i></span><span class="flow-pos"></span></span>
+        <span class="flow-num sell">−443 Mio. $</span>
+      </li>
+      <li class="flow-row reveal" style="--delay:60ms">
+        <span class="flow-name">Versorger</span>
+        <span class="flow-track"><span class="flow-neg"><i style="width:30%"></i></span><span class="flow-pos"></span></span>
+        <span class="flow-num sell">−898 Mio. $</span>
+      </li>
+      <li class="flow-row reveal" style="--delay:120ms">
         <span class="flow-name">Finanzen</span>
+        <span class="flow-track"><span class="flow-neg"><i style="width:60%"></i></span><span class="flow-pos"></span></span>
+        <span class="flow-num sell">−1,78 Mrd. $</span>
+      </li>
+      <li class="flow-row reveal" style="--delay:180ms">
+        <span class="flow-name">ETFs &amp; Fonds</span>
         <span class="flow-track"><span class="flow-neg"><i style="width:100%"></i></span><span class="flow-pos"></span></span>
-        <span class="flow-num sell">−896 Mio. $</span>
+        <span class="flow-num sell">−2,96 Mrd. $</span>
       </li></ul><p class="q-hint reveal">Branchen laut SEC-Branchencode des Unternehmens. Beträge sind aus gemeldeten Stückzahlen und Kursen am Quartalsende geschätzt.</p>
   </section>
 
@@ -324,34 +422,64 @@
     <div class="sec-head reveal"><h2 id="r-held">Von mehreren Walen gehalten</h2><p>Die größten gemeinsamen Positionen</p></div>
     <ul class="stock-list">
       <li><a class="stock-row" href="/aktie/amazon/">
-        <span class="sr-name"><strong>Amazon</strong><small>AMZN · zusammen 3,43 Mrd. $</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span></span>
+        <span class="sr-name"><strong>Amazon</strong><small>AMZN · zusammen 4,09 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
         <span class="score-pill s2" title="Wal-Score">73</span>
       </a></li>
       <li><a class="stock-row" href="/aktie/alphabet/">
-        <span class="sr-name"><strong>Alphabet</strong><small>GOOG · GOOGL · zusammen 36,7 Mrd. $</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="David Tepper">DT</span></span>
-        <span class="score-pill s2" title="Wal-Score">52</span>
-      </a></li>
-      <li><a class="stock-row" href="/aktie/uber/">
-        <span class="sr-name"><strong>Uber</strong><small>UBER · zusammen 2,85 Mrd. $</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span></span>
+        <span class="sr-name"><strong>Alphabet</strong><small>GOOG · GOOGL · zusammen 37,2 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
         <span class="score-pill s2" title="Wal-Score">53</span>
       </a></li>
       <li><a class="stock-row" href="/aktie/meta/">
-        <span class="sr-name"><strong>Meta</strong><small>META · zusammen 2,44 Mrd. $</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">44</span>
-      </a></li>
-      <li><a class="stock-row" href="/aktie/tsmc/">
-        <span class="sr-name"><strong>TSMC</strong><small>TSM · zusammen 733 Mio. $</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">42</span>
+        <span class="sr-name"><strong>Meta</strong><small>META · zusammen 2,95 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">59</span>
       </a></li>
       <li><a class="stock-row" href="/aktie/spacex/">
-        <span class="sr-name"><strong>SpaceX</strong><small>SPCX · zusammen 587 Mio. $</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s2" title="Wal-Score">62</span>
+        <span class="sr-name"><strong>SpaceX</strong><small>SPCX · zusammen 1,61 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">56</span>
+      </a></li>
+      <li><a class="stock-row" href="/aktie/tsmc/">
+        <span class="sr-name"><strong>TSMC</strong><small>TSM · zusammen 1,01 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">58</span>
+      </a></li>
+      <li><a class="stock-row" href="/aktie/caterpillar/">
+        <span class="sr-name"><strong>Caterpillar</strong><small>CAT · zusammen 5,21 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">65</span>
+      </a></li>
+      <li><a class="stock-row" href="/aktie/uber/">
+        <span class="sr-name"><strong>Uber</strong><small>UBER · zusammen 2,86 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">57</span>
+      </a></li>
+      <li><a class="stock-row" href="/aktie/microsoft/">
+        <span class="sr-name"><strong>Microsoft</strong><small>MSFT · zusammen 2,2 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">49</span>
+      </a></li>
+      <li><a class="stock-row" href="/aktie/nvidia/">
+        <span class="sr-name"><strong>Nvidia</strong><small>NVDA · zusammen 1,66 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">48</span>
+      </a></li>
+      <li><a class="stock-row" href="/aktie/natera/">
+        <span class="sr-name"><strong>Natera</strong><small>NTRA · zusammen 1,54 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">60</span>
+      </a></li>
+      <li><a class="stock-row" href="/aktie/netflix/">
+        <span class="sr-name"><strong>Netflix</strong><small>NFLX · zusammen 1,11 Mrd. $</small></span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">54</span>
+      </a></li>
+      <li><a class="stock-row" href="/aktie/schrodinger-inc-united-states/">
+        <span class="sr-name"><strong>Schrodinger Inc/united States</strong><small>SDGR · zusammen 291 Mio. $</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">40</span>
       </a></li></ul>
   </section>
 
@@ -393,6 +521,7 @@
     </div>
   </div>
 </footer>
+<script src="/menu.js" defer></script>
 <script src="/pin.js" defer></script>
 </body>
 </html>

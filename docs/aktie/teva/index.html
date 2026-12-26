@@ -26,6 +26,7 @@
 <!-- Besucherstatistik ohne Cookies (Umami, siehe Datenschutzerklärung) -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="475a2504-5ea3-425f-859b-b7cc82db88a3"></script>
 <script src="/common.js"></script>
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 [
   {
@@ -61,7 +62,7 @@
         "name": "Welche großen Investoren halten Teva?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Derzeit hält keiner der von Whale Scopes beobachteten Investoren (Berkshire Hathaway, Bill Ackman, David Tepper und Stanley Druckenmiller) Teva."
+          "text": "Derzeit hält keiner der von Whale Scopes beobachteten Investoren (Berkshire Hathaway, Bill Ackman, David Tepper, Stanley Druckenmiller, Cathie Wood, Bill Gates und Bridgewater Associates) Teva."
         }
       },
       {
@@ -69,7 +70,7 @@
         "name": "Wer hat Teva zuletzt gekauft oder verkauft?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Stanley Druckenmiller hat komplett verkauft (≈ 21 Mio. $) – laut den Meldungen für Q3 2026."
+          "text": "Stanley Druckenmiller hat komplett verkauft (≈ 21 Mio. $), Cathie Wood hat komplett verkauft (≈ 2 Mio. $) und Bridgewater Associates hat komplett verkauft (≈ 45 Mio. $) – laut den Meldungen für Q3 2026."
         }
       },
       {
@@ -112,7 +113,8 @@
       <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke-width="2.2" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="3.5"/><path d="M16 1v6M16 25v6M1 16h6M25 16h6"/></svg>
       WHALE SCOPES
     </a>
-    <nav class="tools-nav" aria-label="Tools">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="tools-menu" aria-label="Tools öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></button>
+    <nav class="tools-nav" id="tools-menu" aria-label="Tools">
       <a class="tool-link" href="/deep-scope/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Deep Scope</span></a>
       <a class="tool-link" href="/wal-radar/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l5-5"/></svg><span>Wal-Radar</span></a>
     </nav>
@@ -126,7 +128,7 @@
   <section class="hero scope-hero">
     <div class="eyebrow reveal">DEEP SCOPE · TEVA</div>
     <h1 class="reveal" style="--delay:80ms">Teva</h1>
-    <p class="lead reveal" style="--delay:160ms">Derzeit hält keiner der 4 beobachteten Wale Teva – zuletzt komplett verkauft von Stanley Druckenmiller. Zuletzt: Stanley Druckenmiller hat komplett verkauft.</p>
+    <p class="lead reveal" style="--delay:160ms">Derzeit hält keiner der 7 beobachteten Wale Teva – zuletzt komplett verkauft von Stanley Druckenmiller, Cathie Wood und Bridgewater Associates. Zuletzt: Stanley Druckenmiller hat komplett verkauft, Cathie Wood hat komplett verkauft und Bridgewater Associates hat komplett verkauft.</p>
     <div class="facts reveal" style="--delay:220ms"><span>Gesundheit</span><span>ISIN US8816242098</span><span>Datenstand Q3 2026</span></div>
   </section>
 
@@ -140,7 +142,7 @@
     </div>
     <div class="score-side reveal" style="--delay:90ms">
       <div class="kpis">
-        <div><strong>0 von 4</strong><span>Walen halten Teva</span></div>
+        <div><strong>0 von 7</strong><span>Walen halten Teva</span></div>
         <div><strong>–</strong><span>gemeldete Positionen zusammen</span></div>
         <div><strong>–</strong><span>größter Depotanteil</span></div>
       </div>
@@ -166,17 +168,39 @@
       <p class="note">Position komplett verkauft (vorher 624.999 Aktien, ≈ 21 Mio. $).</p>
       <div class="meta">Bestände vom 30. Sept. 2026 · gemeldet 16. Nov. 2026<br>
         <a href="https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/" target="_blank" rel="noopener">Original-Meldung bei der SEC</a></div>
+    </article>
+    <article class="card reveal" style="--delay:90ms">
+      <div class="who"><div class="avatar" aria-hidden="true">CW</div>
+        <div><h3 class="name">Cathie Wood</h3><div class="sub">ARK Invest</div></div></div>
+      <div class="row"><span class="label sell">KOMPLETT VERKAUFT</span></div>
+      <div><div class="amount">2 Mio. $</div><div class="amount-note">Wert vor dem Verkauf</div></div>
+      <div class="weight"><div class="weight-bar"><span style="width:2%"></span></div>
+        <div class="weight-text"><strong>0 %</strong> des Depots (vor dem Verkauf)</div></div>
+      <p class="note">Position komplett verkauft (vorher 68.653 Aktien, ≈ 2 Mio. $).</p>
+      <div class="meta">Bestände vom 30. Sept. 2026 · gemeldet 13. Nov. 2026<br>
+        <a href="https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/" target="_blank" rel="noopener">Original-Meldung bei der SEC</a></div>
+    </article>
+    <article class="card reveal" style="--delay:180ms">
+      <div class="who"><div class="avatar" aria-hidden="true">BW</div>
+        <div><h3 class="name">Bridgewater Associates</h3><div class="sub">Gegründet von Ray Dalio</div></div></div>
+      <div class="row"><span class="label sell">KOMPLETT VERKAUFT</span></div>
+      <div><div class="amount">45 Mio. $</div><div class="amount-note">Wert vor dem Verkauf</div></div>
+      <div class="weight"><div class="weight-bar"><span style="width:2%"></span></div>
+        <div class="weight-text"><strong>0,2 %</strong> des Depots (vor dem Verkauf)</div></div>
+      <p class="note">Position komplett verkauft (vorher 1,3 Mio. Aktien, ≈ 45 Mio. $).</p>
+      <div class="meta">Bestände vom 30. Sept. 2026 · gemeldet 16. Nov. 2026<br>
+        <a href="https://www.sec.gov/Archives/edgar/data/1350694/000135069426000004/" target="_blank" rel="noopener">Original-Meldung bei der SEC</a></div>
     </article></div>
   </section>
 
   <section class="qa" aria-labelledby="qa-title">
     <h2 id="qa-title" class="reveal">Kurz gefragt</h2>
-    <div class="qa-item reveal"><h3>Welche großen Investoren halten Teva?</h3><p>Derzeit hält keiner der von Whale Scopes beobachteten Investoren (Berkshire Hathaway, Bill Ackman, David Tepper und Stanley Druckenmiller) Teva.</p></div><div class="qa-item reveal"><h3>Wer hat Teva zuletzt gekauft oder verkauft?</h3><p>Stanley Druckenmiller hat komplett verkauft (≈ 21 Mio. $) – laut den Meldungen für Q3 2026.</p></div><div class="qa-item reveal"><h3>Hält Berkshire Hathaway (Warren Buffett) Teva?</h3><p>Nein. In der neuesten 13F-Meldung von Berkshire Hathaway taucht Teva nicht auf.</p></div>
+    <div class="qa-item reveal"><h3>Welche großen Investoren halten Teva?</h3><p>Derzeit hält keiner der von Whale Scopes beobachteten Investoren (Berkshire Hathaway, Bill Ackman, David Tepper, Stanley Druckenmiller, Cathie Wood, Bill Gates und Bridgewater Associates) Teva.</p></div><div class="qa-item reveal"><h3>Wer hat Teva zuletzt gekauft oder verkauft?</h3><p>Stanley Druckenmiller hat komplett verkauft (≈ 21 Mio. $), Cathie Wood hat komplett verkauft (≈ 2 Mio. $) und Bridgewater Associates hat komplett verkauft (≈ 45 Mio. $) – laut den Meldungen für Q3 2026.</p></div><div class="qa-item reveal"><h3>Hält Berkshire Hathaway (Warren Buffett) Teva?</h3><p>Nein. In der neuesten 13F-Meldung von Berkshire Hathaway taucht Teva nicht auf.</p></div>
   </section>
 
   <section class="moves" aria-labelledby="rel-title">
     <div class="sec-head reveal"><h2 id="rel-title">Mehr aus Gesundheit</h2><p><a href="/deep-scope/">Alle Aktien im Deep Scope</a></p></div>
-    <div class="chips reveal"><a class="chip" href="/aktie/alcon/"><strong>Alcon</strong><span class="score-pill s1">46</span></a><a class="chip" href="/aktie/natera/"><strong>Natera</strong><span class="score-pill s1">45</span></a><a class="chip" href="/aktie/revolution-medicines/"><strong>Revolution Medicines</strong><span class="score-pill s1">40</span></a><a class="chip" href="/aktie/newamsterdam-pharma/"><strong>NewAmsterdam Pharma</strong><span class="score-pill s1">40</span></a><a class="chip" href="/aktie/rhythm-pharmaceuticals/"><strong>Rhythm Pharmaceuticals</strong><span class="score-pill s1">36</span></a><a class="chip" href="/aktie/humana/"><strong>Humana</strong><span class="score-pill s1">36</span></a><a class="chip" href="/aktie/beam-therapeutics/"><strong>Beam Therapeutics</strong><span class="score-pill s1">36</span></a><a class="chip" href="/aktie/relay-therapeutics/"><strong>Relay Therapeutics</strong><span class="score-pill s1">36</span></a></div>
+    <div class="chips reveal"><a class="chip" href="/aktie/natera/"><strong>Natera</strong><span class="score-pill s2">60</span></a><a class="chip" href="/aktie/alcon/"><strong>Alcon</strong><span class="score-pill s1">42</span></a><a class="chip" href="/aktie/beam-therapeutics/"><strong>Beam Therapeutics</strong><span class="score-pill s1">40</span></a><a class="chip" href="/aktie/schrodinger-inc-united-states/"><strong>Schrodinger Inc/united States</strong><span class="score-pill s1">40</span></a><a class="chip" href="/aktie/recursion-pharmaceuticals/"><strong>Recursion Pharmaceuticals</strong><span class="score-pill s1">39</span></a><a class="chip" href="/aktie/crispr-therapeutics/"><strong>Crispr Therapeutics</strong><span class="score-pill s1">38</span></a><a class="chip" href="/aktie/rhythm-pharmaceuticals/"><strong>Rhythm Pharmaceuticals</strong><span class="score-pill s1">38</span></a><a class="chip" href="/aktie/humana/"><strong>Humana</strong><span class="score-pill s1">38</span></a></div>
   </section>
   <section class="how" id="wal-score" aria-labelledby="score-title">
     <h2 id="score-title" class="reveal" style="margin-bottom:22px">So entsteht der Wal-Score</h2>
@@ -217,6 +241,7 @@
     </div>
   </div>
 </footer>
+<script src="/menu.js" defer></script>
 <script src="/pin.js" defer></script>
 </body>
 </html>

@@ -1,10 +1,56 @@
 {
   "_info": "Von Hand gepflegt. Beträge sind die gemeldeten Spannen (rangeLow/rangeHigh in US-Dollar). Eine Karte nur ersetzen, wenn ein neuerer Kauf mit rangeLow >= threshold gemeldet wurde.",
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-12-26",
   "politicians": [
-    { "id": "trump", "name": "Donald Trump", "sub": "US-Präsident", "initials": "DT", "threshold": 1000000 },
-    { "id": "pelosi", "name": "Nancy & Paul Pelosi", "sub": "Abgeordnete (Kalifornien) · Trades von Ehemann Paul", "initials": "NP", "threshold": 250000 },
-    { "id": "khanna", "name": "Ro Khanna", "sub": "Abgeordneter (Kalifornien)", "initials": "RK", "threshold": 100000 }
+    {
+      "id": "trump",
+      "name": "Donald Trump",
+      "sub": "US-Präsident",
+      "initials": "DT",
+      "threshold": 1000000,
+      "photo": "/img/people/trump.jpg"
+    },
+    {
+      "id": "pelosi",
+      "name": "Nancy & Paul Pelosi",
+      "sub": "Abgeordnete (Kalifornien) · Trades von Ehemann Paul",
+      "initials": "NP",
+      "threshold": 250000,
+      "photo": "/img/people/pelosi.jpg"
+    },
+    {
+      "id": "khanna",
+      "name": "Ro Khanna",
+      "sub": "Abgeordneter (Kalifornien)",
+      "initials": "RK",
+      "threshold": 100000,
+      "photo": "/img/people/khanna.jpg"
+    },
+    {
+      "id": "evans",
+      "name": "Dwight Evans",
+      "sub": "Abgeordneter (Pennsylvania)",
+      "initials": "DE",
+      "threshold": 1000,
+      "photo": "/img/people/evans.jpg"
+    },
+    {
+      "id": "davidson",
+      "name": "Warren Davidson",
+      "sub": "Abgeordneter (Ohio)",
+      "initials": "WD",
+      "threshold": 15000,
+      "photo": "/img/people/davidson.jpg"
+    },
+    {
+      "id": "norcross",
+      "name": "Donald Norcross",
+      "sub": "Abgeordneter (New Jersey)",
+      "initials": "DN",
+      "threshold": 1000,
+      "photo": "/img/people/norcross.jpg",
+      "emptyNote": "Bisher kein Aktienkauf gemeldet. Die einzige gemeldete Transaktion ist ein Verkauf von Aktien der Toronto-Dominion Bank (bis 50.000 $) aus seinem Altersvorsorgekonto, gemeldet erst über ein Jahr später. Norcross unterstützt selbst ein Verbot des Aktienhandels für Kongressmitglieder."
+    }
   ],
   "trades": [
     {
@@ -46,6 +92,35 @@
       "tradeDate": "2026-05-15",
       "disclosed": "2026-06-09",
       "note": "Khanna meldet sehr viele Trades, meist in kleinen Spannen. Dieser Kauf liegt deutlich darüber.",
+      "source": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+      "sourceLabel": "Meldung beim US-Repräsentantenhaus"
+    },
+    {
+      "politician": "evans",
+      "label": "KAUF",
+      "company": "Amazon.com Inc.",
+      "ticker": "AMZN",
+      "isin": "US0231351067",
+      "slug": "amazon",
+      "rangeLow": 1001,
+      "rangeHigh": 15000,
+      "tradeDate": "2025-04-03",
+      "disclosed": "2025-04-17",
+      "note": "Letzter gemeldeter Kauf. Am selben Tag kaufte er auch Alphabet und Intel, jeweils in derselben Spanne. Seitdem hat Evans vor allem verkauft, zuletzt im Juni 2026.",
+      "source": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+      "sourceLabel": "Meldung beim US-Repräsentantenhaus"
+    },
+    {
+      "politician": "davidson",
+      "label": "KAUF",
+      "company": "Workhorse Group Inc.",
+      "ticker": "WKHS",
+      "isin": null,
+      "rangeLow": 15001,
+      "rangeHigh": 50000,
+      "tradeDate": "2020-09-21",
+      "disclosed": "2021-03-25",
+      "note": "Sein bislang letzter gemeldeter Kauf, erst rund ein halbes Jahr später offengelegt. Davidson handelt sehr selten; zuletzt meldete er im März 2026 einen kleinen Verkauf (GE HealthCare).",
       "source": "https://disclosures-clerk.house.gov/FinancialDisclosure",
       "sourceLabel": "Meldung beim US-Repräsentantenhaus"
     }

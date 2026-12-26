@@ -28,7 +28,7 @@ const WSCards = {
     const esc = WS.esc;
     return `
     <div class="who">
-      <div class="avatar" aria-hidden="true">${esc(person.initials)}</div>
+      ${person.photo ? `<div class="avatar photo" aria-hidden="true"><img src="${esc(person.photo)}" alt="" width="52" height="52" loading="lazy" decoding="async"></div>` : `<div class="avatar" aria-hidden="true">${esc(person.initials)}</div>`}
       <div><h3 class="name">${esc(person.name)}</h3><div class="sub">${esc(person.sub)}</div></div>
     </div>`;
   },
@@ -67,8 +67,8 @@ const WSCards = {
         <div class="gate-kicker">POLITIKER-TRADES</div>
         <div class="gate-title" style="margin-top:10px">Was kaufen Politiker?</div>
       </div>
-      <div class="gate-avatars" aria-hidden="true"><span>DT</span><span>NP</span><span>RK</span></div>
-      <div class="gate-text">Trump, Pelosi und Khanna – ihre größten gemeldeten Käufe, auf einer eigenen Seite.</div>
+      <div class="gate-avatars" aria-hidden="true"><span>DT</span><span>NP</span><span>RK</span><span>+3</span></div>
+      <div class="gate-text">Trump, Pelosi, Khanna & Co. – ihre größten gemeldeten Käufe, auf einer eigenen Seite.</div>
       <div class="gate-cta">Zu den Politikern
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
     </a>`;
@@ -108,20 +108,20 @@ const WSCards = {
   /* ---------- Politiker ---------- */
   politicianCard(p, t, isTop, i, brokers) {
     const esc = WS.esc;
-    const thr = `<span class="threshold" title="Nur Käufe, deren gemeldete Spanne bei mindestens diesem Betrag beginnt">Schwelle ≥ ${WS.short(p.threshold)}</span>`;
+    const thr = p.threshold > 1000 ? `<span class="threshold" title="Nur Käufe, deren gemeldete Spanne bei mindestens diesem Betrag beginnt">Schwelle ≥ ${WS.short(p.threshold)}</span>` : '';
     if (!t) {
       return `<article class="card empty reveal" ${this.delay(i)}>${this.head(p)}<div class="row">${thr}</div>
-      <p class="note">Noch kein Kauf über dieser Schwelle in den ausgewerteten Meldungen.</p></article>`;
+      <p class="note">${esc(p.emptyNote || 'Noch kein Kauf über dieser Schwelle in den ausgewerteten Meldungen.')}</p></article>`;
     }
     return `
-    <article class="card reveal${isTop ? ' top' : ''}" ${this.delay(i)} aria-label="${esc(p.name)} kauft ${esc(t.company)}">
+    <article class="card reveal${isTop ? ' top' : ''}" ${this.delay(i)} aria-label="${esc(p.name)} ${t.side === 'sell' ? 'verkauft' : 'kauft'} ${esc(t.company)}">
       ${this.head(p)}
-      <div class="row"><span class="label buy">${esc(t.label || 'KAUF')}</span>${thr}</div>
+      <div class="row"><span class="label ${t.side === 'sell' ? 'sell' : 'buy'}">${esc(t.label || (t.side === 'sell' ? 'VERKAUF' : 'KAUF'))}</span>${thr}</div>
       <div><div class="company">${esc(t.company)}</div><div class="ticker">${esc(t.ticker)}</div></div>
       <div><div class="amount range">${WS.range(t.rangeLow, t.rangeHigh)}</div><div class="amount-note">gemeldete Spanne</div></div>
       <p class="note">${esc(t.note)}</p>
       ${WS.brokerBox(brokers, t.isin)}
-      <div class="meta">Gekauft: ${WS.date(t.tradeDate)} · Gemeldet: ${WS.date(t.disclosed)}<br>
+      <div class="meta">${t.side === 'sell' ? 'Verkauft' : 'Gekauft'}: ${WS.date(t.tradeDate)} · Gemeldet: ${WS.date(t.disclosed)}<br>
         <a href="${esc(t.source)}" target="_blank" rel="noopener">${esc(t.sourceLabel || 'Original-Meldung')}</a></div>
     </article>`;
   },
@@ -133,8 +133,8 @@ const WSCards = {
         <div class="gate-kicker">INVESTOREN-TRADES</div>
         <div class="gate-title" style="margin-top:10px">Was kaufen die Investoren?</div>
       </div>
-      <div class="gate-avatars" aria-hidden="true"><span>BH</span><span>BA</span><span>SD</span><span>MB</span><span>+1</span></div>
-      <div class="gate-text">Berkshire, Ackman, Tepper, Druckenmiller und Burry – Käufe und Verkäufe aus den SEC-Meldungen.</div>
+      <div class="gate-avatars" aria-hidden="true"><span>BH</span><span>BA</span><span>CW</span><span>BG</span><span>+4</span></div>
+      <div class="gate-text">Berkshire, Ackman, Cathie Wood, Bill Gates & Co. – Käufe und Verkäufe aus den SEC-Meldungen.</div>
       <div class="gate-cta">Zu den Investoren
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
     </a>`;

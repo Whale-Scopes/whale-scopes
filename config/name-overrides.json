@@ -466,5 +466,10 @@
     "name": "Roku Inc.",
     "short": "Roku",
     "sector": "Kommunikation & Medien"
+  },
+  "SPY": {
+    "name": "SPDR S&P 500 ETF Trust",
+    "short": "SPDR S&P 500 ETF",
+    "sector": "ETFs & Fonds"
   }
 }

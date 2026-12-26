@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deep Scope: Welche Investoren halten deine Aktie? | Whale Scopes</title>
-<meta name="description" content="Aktie suchen und sehen, welche großen Investoren sie halten: Depotanteile, Käufe und Verkäufe von Berkshire Hathaway, Ackman &amp; Co. – mit Wal-Score. 160 Aktien, aus SEC-Meldungen.">
+<meta name="description" content="Aktie suchen und sehen, welche großen Investoren sie halten: Depotanteile, Käufe und Verkäufe von Berkshire Hathaway, Ackman &amp; Co. – mit Wal-Score. 386 Aktien, aus SEC-Meldungen.">
 <meta name="theme-color" content="#F4F9FE">
 <link rel="canonical" href="https://whale-scopes.com/deep-scope/">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://whale-scopes.com/deep-scope/">
 <meta property="og:title" content="Deep Scope: Welche Investoren halten deine Aktie? | Whale Scopes">
-<meta property="og:description" content="Aktie suchen und sehen, welche großen Investoren sie halten: Depotanteile, Käufe und Verkäufe von Berkshire Hathaway, Ackman &amp; Co. – mit Wal-Score. 160 Aktien, aus SEC-Meldungen.">
+<meta property="og:description" content="Aktie suchen und sehen, welche großen Investoren sie halten: Depotanteile, Käufe und Verkäufe von Berkshire Hathaway, Ackman &amp; Co. – mit Wal-Score. 386 Aktien, aus SEC-Meldungen.">
 <meta property="og:image" content="https://whale-scopes.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,6 +26,7 @@
 <!-- Besucherstatistik ohne Cookies (Umami, siehe Datenschutzerklärung) -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="475a2504-5ea3-425f-859b-b7cc82db88a3"></script>
 <script src="/common.js"></script>
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 [
   {
@@ -68,7 +69,8 @@
       <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke-width="2.2" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="3.5"/><path d="M16 1v6M16 25v6M1 16h6M25 16h6"/></svg>
       WHALE SCOPES
     </a>
-    <nav class="tools-nav" aria-label="Tools">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="tools-menu" aria-label="Tools öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></button>
+    <nav class="tools-nav" id="tools-menu" aria-label="Tools">
       <a class="tool-link" href="/deep-scope/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Deep Scope</span></a>
       <a class="tool-link" href="/wal-radar/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l5-5"/></svg><span>Wal-Radar</span></a>
     </nav>
@@ -87,7 +89,7 @@
       <label for="q">Aktie, Ticker oder ISIN</label>
       <div class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
         <input id="q" type="search" placeholder="z. B. Apple, NVDA, Bank of America" autocomplete="off" spellcheck="false" aria-describedby="q-hint"></div>
-      <p id="q-hint" class="q-hint">160 Aktien aus den Depots von Berkshire Hathaway, Bill Ackman, David Tepper und Stanley Druckenmiller.</p>
+      <p id="q-hint" class="q-hint">386 Aktien aus den Depots von Berkshire Hathaway, Bill Ackman, David Tepper, Stanley Druckenmiller, Cathie Wood, Bill Gates und Bridgewater Associates.</p>
     </div>
   </section>
 
@@ -97,379 +99,934 @@
       <a class="stock-card reveal" href="/aktie/amazon/" style="--delay:0ms">
         <div class="stock-card-head"><div><div class="company">Amazon</div><div class="ticker">AMZN</div></div>
           <div class="score-badge s2"><strong>73</strong><span>Wal-Score</span></div></div>
-        <div class="mini-avatars" aria-label="Gehalten von Bill Ackman, David Tepper, Stanley Druckenmiller"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span></div>
-        <p class="note">3 von 4 Walen · zusammen 3,43 Mrd. $</p>
+        <div class="mini-avatars" aria-label="Gehalten von Bill Ackman, David Tepper, Stanley Druckenmiller, Cathie Wood, Bridgewater Associates"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></div>
+        <p class="note">5 von 7 Walen · zusammen 4,09 Mrd. $</p>
         <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="stock-card reveal" href="/aktie/micron/" style="--delay:90ms">
         <div class="stock-card-head"><div><div class="company">Micron</div><div class="ticker">MU</div></div>
-          <div class="score-badge s2"><strong>70</strong><span>Wal-Score</span></div></div>
-        <div class="mini-avatars" aria-label="Gehalten von David Tepper"><span title="David Tepper">DT</span></div>
-        <p class="note">1 von 4 Walen · zusammen 1,33 Mrd. $</p>
-        <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="stock-card reveal" href="/aktie/spacex/" style="--delay:180ms">
-        <div class="stock-card-head"><div><div class="company">SpaceX</div><div class="ticker">SPCX</div></div>
-          <div class="score-badge s2"><strong>62</strong><span>Wal-Score</span></div></div>
-        <div class="mini-avatars" aria-label="Gehalten von David Tepper, Stanley Druckenmiller"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span></div>
-        <p class="note">2 von 4 Walen · zusammen 587 Mio. $</p>
-        <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="stock-card reveal" href="/aktie/microsoft/" style="--delay:0ms">
-        <div class="stock-card-head"><div><div class="company">Microsoft</div><div class="ticker">MSFT</div></div>
-          <div class="score-badge s2"><strong>59</strong><span>Wal-Score</span></div></div>
-        <div class="mini-avatars" aria-label="Gehalten von Bill Ackman"><span title="Bill Ackman">BA</span></div>
-        <p class="note">1 von 4 Walen · zusammen 2,08 Mrd. $</p>
-        <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="stock-card reveal" href="/aktie/apple/" style="--delay:90ms">
-        <div class="stock-card-head"><div><div class="company">Apple</div><div class="ticker">AAPL</div></div>
-          <div class="score-badge s2"><strong>57</strong><span>Wal-Score</span></div></div>
-        <div class="mini-avatars" aria-label="Gehalten von Berkshire Hathaway"><span title="Berkshire Hathaway">BH</span></div>
-        <p class="note">1 von 4 Walen · zusammen 75,9 Mrd. $</p>
+          <div class="score-badge s2"><strong>71</strong><span>Wal-Score</span></div></div>
+        <div class="mini-avatars" aria-label="Gehalten von David Tepper, Bridgewater Associates"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></div>
+        <p class="note">2 von 7 Walen · zusammen 1,58 Mrd. $</p>
         <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="stock-card reveal" href="/aktie/american-express/" style="--delay:180ms">
         <div class="stock-card-head"><div><div class="company">American Express</div><div class="ticker">AXP</div></div>
-          <div class="score-badge s2"><strong>57</strong><span>Wal-Score</span></div></div>
-        <div class="mini-avatars" aria-label="Gehalten von Berkshire Hathaway"><span title="Berkshire Hathaway">BH</span></div>
-        <p class="note">1 von 4 Walen · zusammen 46,1 Mrd. $</p>
+          <div class="score-badge s2"><strong>65</strong><span>Wal-Score</span></div></div>
+        <div class="mini-avatars" aria-label="Gehalten von Berkshire Hathaway, Bridgewater Associates"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></div>
+        <p class="note">2 von 7 Walen · zusammen 46,1 Mrd. $</p>
+        <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="stock-card reveal" href="/aktie/canadian-natl-railway/" style="--delay:0ms">
+        <div class="stock-card-head"><div><div class="company">Canadian Natl Railway</div><div class="ticker">CNI</div></div>
+          <div class="score-badge s2"><strong>65</strong><span>Wal-Score</span></div></div>
+        <div class="mini-avatars" aria-label="Gehalten von Bill Gates, Bridgewater Associates"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></div>
+        <p class="note">2 von 7 Walen · zusammen 6,16 Mrd. $</p>
+        <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="stock-card reveal" href="/aktie/caterpillar/" style="--delay:90ms">
+        <div class="stock-card-head"><div><div class="company">Caterpillar</div><div class="ticker">CAT</div></div>
+          <div class="score-badge s2"><strong>65</strong><span>Wal-Score</span></div></div>
+        <div class="mini-avatars" aria-label="Gehalten von Cathie Wood, Bill Gates, Bridgewater Associates"><span title="Cathie Wood">CW</span><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></div>
+        <p class="note">3 von 7 Walen · zusammen 5,21 Mrd. $</p>
+        <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="stock-card reveal" href="/aktie/natera/" style="--delay:180ms">
+        <div class="stock-card-head"><div><div class="company">Natera</div><div class="ticker">NTRA</div></div>
+          <div class="score-badge s2"><strong>60</strong><span>Wal-Score</span></div></div>
+        <div class="mini-avatars" aria-label="Gehalten von Stanley Druckenmiller, Cathie Wood, Bridgewater Associates"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></div>
+        <p class="note">3 von 7 Walen · zusammen 1,54 Mrd. $</p>
         <span class="go">Analyse ansehen <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a></div>
   </section>
 
   <section class="moves" aria-labelledby="all-title">
-    <div class="sec-head reveal"><h2 id="all-title">Alle Aktien von A bis Z</h2><p id="count">160 Aktien</p></div>
+    <div class="sec-head reveal"><h2 id="all-title">Alle Aktien von A bis Z</h2><p id="count">386 Aktien</p></div>
     <ul class="stock-list" id="stock-list">
       <li data-q="10x genomics 10x genomics inc. txg us88025u1097"><a class="stock-row" href="/aktie/10x-genomics/">
         <span class="sr-name"><strong>10x Genomics</strong><small>TXG · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">36</span>
+      </a></li>
+      <li data-q="21shares bitcoin etf-usd 21shares bitcoin etf-usd inc. tbit us0409191022"><a class="stock-row" href="/aktie/21shares-bitcoin-etf-usd/">
+        <span class="sr-name"><strong>21shares Bitcoin ETF-Usd</strong><small>TBIT · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">8</span>
+      </a></li>
+      <li data-q="3m 3m co. mmm us88579y1010"><a class="stock-row" href="/aktie/3m/">
+        <span class="sr-name"><strong>3m</strong><small>MMM · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="908 devices 908 devices inc. mass us65443p1021"><a class="stock-row" href="/aktie/908-devices/">
+        <span class="sr-name"><strong>908 Devices</strong><small>MASS · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="absci absci corp. absi us00091e1091"><a class="stock-row" href="/aktie/absci/">
+        <span class="sr-name"><strong>Absci</strong><small>ABSI · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="adaptive biotechnologies adaptive biotechnologies corp. adpt us00650f1093"><a class="stock-row" href="/aktie/adaptive-biotechnologies/">
+        <span class="sr-name"><strong>Adaptive Biotechnologies</strong><small>ADPT · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
       </a></li>
       <li data-q="adma biologics adma biologics inc. adma us0008991046"><a class="stock-row" href="/aktie/adma-biologics/">
         <span class="sr-name"><strong>Adma Biologics</strong><small>ADMA · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">11</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
       </a></li>
-      <li data-q="aeva technologies aeva technologies inc. aeva us00835q2021"><a class="stock-row" href="/aktie/aeva-technologies/">
-        <span class="sr-name"><strong>Aeva Technologies</strong><small>AEVA · Zyklischer Konsum</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="aerovironment aerovironment inc. avav us0080731088"><a class="stock-row" href="/aktie/aerovironment/">
+        <span class="sr-name"><strong>Aerovironment</strong><small>AVAV · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="agilent technologies agilent technologies inc. a us00846u1016"><a class="stock-row" href="/aktie/agilent-technologies/">
+        <span class="sr-name"><strong>Agilent Technologies</strong><small>A · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="agnico eagle agnico eagle mines ltd. aem us0084741083"><a class="stock-row" href="/aktie/agnico-eagle/">
         <span class="sr-name"><strong>Agnico Eagle</strong><small>AEM · Rohstoffe &amp; Chemie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">26</span>
       </a></li>
-      <li data-q="alcoa alcoa corp. aa us0138721065"><a class="stock-row" href="/aktie/alcoa/">
-        <span class="sr-name"><strong>Alcoa</strong><small>AA · Rohstoffe &amp; Chemie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="airbnb airbnb inc. abnb us0090661010"><a class="stock-row" href="/aktie/airbnb/">
+        <span class="sr-name"><strong>Airbnb</strong><small>ABNB · Dienstleistungen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="alamar biosciences alamar biosciences inc. almr us0109111056"><a class="stock-row" href="/aktie/alamar-biosciences/">
+        <span class="sr-name"><strong>Alamar Biosciences</strong><small>ALMR · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="alcon alcon ag alc "><a class="stock-row" href="/aktie/alcon/">
         <span class="sr-name"><strong>Alcon</strong><small>ALC · Gesundheit</small></span>
         <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s1" title="Wal-Score">46</span>
+        <span class="score-pill s1" title="Wal-Score">42</span>
       </a></li>
       <li data-q="alibaba alibaba group holding ltd. (adr) baba us01609w1027"><a class="stock-row" href="/aktie/alibaba/">
         <span class="sr-name"><strong>Alibaba</strong><small>BABA · Dienstleistungen</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">16</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">18</span>
+      </a></li>
+      <li data-q="align technology align technology inc. algn us0162551016"><a class="stock-row" href="/aktie/align-technology/">
+        <span class="sr-name"><strong>Align Technology</strong><small>ALGN · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
       </a></li>
       <li data-q="ally financial ally financial inc. ally us02005n1000"><a class="stock-row" href="/aktie/ally-financial/">
         <span class="sr-name"><strong>Ally Financial</strong><small>ALLY · Finanzen</small></span>
         <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+        <span class="score-pill s0" title="Wal-Score">19</span>
       </a></li>
       <li data-q="alphabet alphabet inc. goog · googl us02079k1079"><a class="stock-row" href="/aktie/alphabet/">
         <span class="sr-name"><strong>Alphabet</strong><small>GOOG · GOOGL · Technologie</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="David Tepper">DT</span></span>
-        <span class="score-pill s2" title="Wal-Score">52</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">53</span>
+      </a></li>
+      <li data-q="altria altria group inc. mo us02209s1033"><a class="stock-row" href="/aktie/altria/">
+        <span class="sr-name"><strong>Altria</strong><small>MO · Basiskonsum</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
       </a></li>
       <li data-q="amazon amazon.com inc. amzn us0231351067"><a class="stock-row" href="/aktie/amazon/">
         <span class="sr-name"><strong>Amazon</strong><small>AMZN · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span></span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
         <span class="score-pill s2" title="Wal-Score">73</span>
       </a></li>
       <li data-q="amd advanced micro devices inc. amd us0079031078"><a class="stock-row" href="/aktie/amd/">
         <span class="sr-name"><strong>AMD</strong><small>AMD · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">17</span>
       </a></li>
       <li data-q="american airlines american airlines group inc. aal us02376r1023"><a class="stock-row" href="/aktie/american-airlines/">
         <span class="sr-name"><strong>American Airlines</strong><small>AAL · Industrie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">12</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">26</span>
+      </a></li>
+      <li data-q="american elec pwr american elec pwr co. inc. aep us0255371017"><a class="stock-row" href="/aktie/american-elec-pwr/">
+        <span class="sr-name"><strong>American Elec PWR</strong><small>AEP · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="american express american express co. axp us0258161092"><a class="stock-row" href="/aktie/american-express/">
         <span class="sr-name"><strong>American Express</strong><small>AXP · Finanzen</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s2" title="Wal-Score">57</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">65</span>
+      </a></li>
+      <li data-q="ametek ametek inc. ame us0311001004"><a class="stock-row" href="/aktie/ametek/">
+        <span class="sr-name"><strong>Ametek</strong><small>AME · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="amgen amgen inc. amgn us0311621009"><a class="stock-row" href="/aktie/amgen/">
+        <span class="sr-name"><strong>Amgen</strong><small>AMGN · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="amphenol amphenol corp. aph us0320951017"><a class="stock-row" href="/aktie/amphenol/">
+        <span class="sr-name"><strong>Amphenol</strong><small>APH · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="analog devices analog devices inc. adi us0326541051"><a class="stock-row" href="/aktie/analog-devices/">
+        <span class="sr-name"><strong>Analog Devices</strong><small>ADI · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="anglogold ashanti anglogold ashanti plc au "><a class="stock-row" href="/aktie/anglogold-ashanti/">
+        <span class="sr-name"><strong>Anglogold Ashanti</strong><small>AU · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="anheuser busch inbev anheuser busch inbev sa nv bud us03524a1088"><a class="stock-row" href="/aktie/anheuser-busch-inbev/">
+        <span class="sr-name"><strong>Anheuser Busch Inbev</strong><small>BUD · Basiskonsum</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="antero resources antero resources corp. ar us03674x1063"><a class="stock-row" href="/aktie/antero-resources/">
+        <span class="sr-name"><strong>Antero Resources</strong><small>AR · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="apa apa corporation apa us03743q1085"><a class="stock-row" href="/aktie/apa/">
+        <span class="sr-name"><strong>Apa</strong><small>APA · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="apple apple inc. aapl us0378331005"><a class="stock-row" href="/aktie/apple/">
         <span class="sr-name"><strong>Apple</strong><small>AAPL · Technologie</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s2" title="Wal-Score">57</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">53</span>
       </a></li>
       <li data-q="applied materials applied materials inc. amat us0382221051"><a class="stock-row" href="/aktie/applied-materials/">
         <span class="sr-name"><strong>Applied Materials</strong><small>AMAT · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">39</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">40</span>
       </a></li>
       <li data-q="applovin applovin corp. app us03831w1080"><a class="stock-row" href="/aktie/applovin/">
         <span class="sr-name"><strong>AppLovin</strong><small>APP · Technologie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
       </a></li>
-      <li data-q="arm holdings arm holdings plc (adr) arm us0420682058"><a class="stock-row" href="/aktie/arm-holdings/">
-        <span class="sr-name"><strong>Arm Holdings</strong><small>ARM · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="arch cap arch cap group ltd. acgl "><a class="stock-row" href="/aktie/arch-cap/">
+        <span class="sr-name"><strong>Arch Cap</strong><small>ACGL · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="archer aviation archer aviation inc. achr us03945r1023"><a class="stock-row" href="/aktie/archer-aviation/">
+        <span class="sr-name"><strong>Archer Aviation</strong><small>ACHR · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">33</span>
+      </a></li>
+      <li data-q="arcturus therapeutics arcturus therapeutics holdings arct us03969t1097"><a class="stock-row" href="/aktie/arcturus-therapeutics/">
+        <span class="sr-name"><strong>Arcturus Therapeutics</strong><small>ARCT · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="arista networks arista networks inc. anet us0404132054"><a class="stock-row" href="/aktie/arista-networks/">
+        <span class="sr-name"><strong>Arista Networks</strong><small>ANET · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="ark active autocallable income ark active autocallable income arky us00214q7245"><a class="stock-row" href="/aktie/ark-active-autocallable-income/">
+        <span class="sr-name"><strong>Ark Active Autocallable Income</strong><small>ARKY · Sonstige</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="asml asml holding n.v. asml "><a class="stock-row" href="/aktie/asml/">
         <span class="sr-name"><strong>ASML</strong><small>ASML · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">39</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">28</span>
+      </a></li>
+      <li data-q="ati ati inc. ati us01741r1023"><a class="stock-row" href="/aktie/ati/">
+        <span class="sr-name"><strong>Ati</strong><small>ATI · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
       </a></li>
       <li data-q="aurora innovation aurora innovation inc. aur us0517741072"><a class="stock-row" href="/aktie/aurora-innovation/">
         <span class="sr-name"><strong>Aurora Innovation</strong><small>AUR · Technologie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">18</span>
       </a></li>
       <li data-q="baidu baidu inc. (adr) bidu us0567521085"><a class="stock-row" href="/aktie/baidu/">
         <span class="sr-name"><strong>Baidu</strong><small>BIDU · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">13</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">14</span>
+      </a></li>
+      <li data-q="baker hughes baker hughes company bkr us05722g1004"><a class="stock-row" href="/aktie/baker-hughes/">
+        <span class="sr-name"><strong>Baker Hughes</strong><small>BKR · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="bank of america bank of america corp. bac us0605051046"><a class="stock-row" href="/aktie/bank-of-america/">
         <span class="sr-name"><strong>Bank of America</strong><small>BAC · Finanzen</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">29</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">30</span>
       </a></li>
       <li data-q="barrick barrick mining corp. b us06849f1084"><a class="stock-row" href="/aktie/barrick/">
         <span class="sr-name"><strong>Barrick</strong><small>B · Rohstoffe &amp; Chemie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">26</span>
       </a></li>
       <li data-q="bbb foods bbb foods inc. tbbb "><a class="stock-row" href="/aktie/bbb-foods/">
         <span class="sr-name"><strong>BBB Foods</strong><small>TBBB · Basiskonsum</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">40</span>
+        <span class="score-pill s1" title="Wal-Score">36</span>
       </a></li>
       <li data-q="beam therapeutics beam therapeutics inc. beam us07373v1052"><a class="stock-row" href="/aktie/beam-therapeutics/">
         <span class="sr-name"><strong>Beam Therapeutics</strong><small>BEAM · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
-      </a></li>
-      <li data-q="belite bio belite bio inc. (adr) blte us07782b1044"><a class="stock-row" href="/aktie/belite-bio/">
-        <span class="sr-name"><strong>Belite Bio</strong><small>BLTE · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">24</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">40</span>
       </a></li>
       <li data-q="bending spoons bending spoons s.p.a. bsp "><a class="stock-row" href="/aktie/bending-spoons/">
         <span class="sr-name"><strong>Bending Spoons</strong><small>BSP · Technologie</small></span>
         <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="berkshire hathaway berkshire hathaway inc. brk/b us0846707026"><a class="stock-row" href="/aktie/berkshire-hathaway/">
+        <span class="sr-name"><strong>Berkshire Hathaway</strong><small>BRK/B · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">59</span>
       </a></li>
       <li data-q="bitdeer bitdeer technologies group btdr "><a class="stock-row" href="/aktie/bitdeer/">
         <span class="sr-name"><strong>Bitdeer</strong><small>BTDR · Finanzen</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">12</span>
+        <span class="score-pill s0" title="Wal-Score">8</span>
+      </a></li>
+      <li data-q="bitmine immersion technologies bitmine immersion technologies bmnr us09175a2069"><a class="stock-row" href="/aktie/bitmine-immersion-technologies/">
+        <span class="sr-name"><strong>Bitmine Immersion Technologies</strong><small>BMNR · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">34</span>
+      </a></li>
+      <li data-q="block block inc. xyz us8522341036"><a class="stock-row" href="/aktie/block/">
+        <span class="sr-name"><strong>Block</strong><small>XYZ · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">41</span>
       </a></li>
       <li data-q="boeing boeing co. ba us0970231058"><a class="stock-row" href="/aktie/boeing/">
         <span class="sr-name"><strong>Boeing</strong><small>BA · Industrie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">14</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">28</span>
+      </a></li>
+      <li data-q="borgwarner borgwarner inc. bwa us0997241064"><a class="stock-row" href="/aktie/borgwarner/">
+        <span class="sr-name"><strong>Borgwarner</strong><small>BWA · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="bp plc-spons bp plc-spons bp us0556221044"><a class="stock-row" href="/aktie/bp-plc-spons/">
+        <span class="sr-name"><strong>BP Plc-Spons</strong><small>BP · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="bridgebio pharma bridgebio pharma inc. bbio us10806x1028"><a class="stock-row" href="/aktie/bridgebio-pharma/">
+        <span class="sr-name"><strong>Bridgebio Pharma</strong><small>BBIO · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="british american tob-sp british american tob-sp bti us1104481072"><a class="stock-row" href="/aktie/british-american-tob-sp/">
+        <span class="sr-name"><strong>British American Tob-Sp</strong><small>BTI · Basiskonsum</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="broadcom broadcom inc. avgo us11135f1012"><a class="stock-row" href="/aktie/broadcom/">
         <span class="sr-name"><strong>Broadcom</strong><small>AVGO · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">29</span>
       </a></li>
       <li data-q="brookfield brookfield corp. bn us11271j1079"><a class="stock-row" href="/aktie/brookfield/">
         <span class="sr-name"><strong>Brookfield</strong><small>BN · Immobilien</small></span>
         <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
+        <span class="score-pill s1" title="Wal-Score">27</span>
+      </a></li>
+      <li data-q="bruker bruker corp. brkr us1167941087"><a class="stock-row" href="/aktie/bruker/">
+        <span class="sr-name"><strong>Bruker</strong><small>BRKR · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
         <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="bullish bullish blsh "><a class="stock-row" href="/aktie/bullish/">
+        <span class="sr-name"><strong>Bullish</strong><small>BLSH · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">34</span>
+      </a></li>
+      <li data-q="butterfly network butterfly network inc. bfly us1241551027"><a class="stock-row" href="/aktie/butterfly-network/">
+        <span class="sr-name"><strong>Butterfly Network</strong><small>BFLY · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="bwx technologies bwx technologies inc. bwxt us05605h1005"><a class="stock-row" href="/aktie/bwx-technologies/">
+        <span class="sr-name"><strong>BWX Technologies</strong><small>BWXT · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="cameco cameco corp. ccj us13321l1089"><a class="stock-row" href="/aktie/cameco/">
+        <span class="sr-name"><strong>Cameco</strong><small>CCJ · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="camtek ltd/israel camtek ltd/israel camt "><a class="stock-row" href="/aktie/camtek-ltd-israel/">
+        <span class="sr-name"><strong>Camtek Ltd/israel</strong><small>CAMT · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="canadian nat res ltd. med ter canadian nat res ltd. med ter cnq us1363851015"><a class="stock-row" href="/aktie/canadian-nat-res-ltd-med-ter/">
+        <span class="sr-name"><strong>Canadian Nat Res Ltd. Med Ter</strong><small>CNQ · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="canadian natl railway canadian natl railway co. cni us1363751025"><a class="stock-row" href="/aktie/canadian-natl-railway/">
+        <span class="sr-name"><strong>Canadian Natl Railway</strong><small>CNI · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">65</span>
       </a></li>
       <li data-q="capital one capital one financial corp. cof us14040h1059"><a class="stock-row" href="/aktie/capital-one/">
         <span class="sr-name"><strong>Capital One</strong><small>COF · Finanzen</small></span>
         <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">10</span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="cardinal health cardinal health inc. cah us14149y1082"><a class="stock-row" href="/aktie/cardinal-health/">
+        <span class="sr-name"><strong>Cardinal Health</strong><small>CAH · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="caredx caredx inc. cdna us14167l1035"><a class="stock-row" href="/aktie/caredx/">
+        <span class="sr-name"><strong>Caredx</strong><small>CDNA · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
       </a></li>
       <li data-q="caris life sciences caris life sciences inc. cai us1421521071"><a class="stock-row" href="/aktie/caris-life-sciences/">
         <span class="sr-name"><strong>Caris Life Sciences</strong><small>CAI · Gesundheit</small></span>
         <span class="sold">zuletzt verkauft</span>
         <span class="score-pill s0" title="Wal-Score">0</span>
       </a></li>
-      <li data-q="carvana carvana co. cvna us1468691027"><a class="stock-row" href="/aktie/carvana/">
-        <span class="sr-name"><strong>Carvana</strong><small>CVNA · Zyklischer Konsum</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="carpenter technology carpenter technology corp. crs us1442851036"><a class="stock-row" href="/aktie/carpenter-technology/">
+        <span class="sr-name"><strong>Carpenter Technology</strong><small>CRS · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="caterpillar caterpillar inc. cat us1491231015"><a class="stock-row" href="/aktie/caterpillar/">
+        <span class="sr-name"><strong>Caterpillar</strong><small>CAT · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">65</span>
       </a></li>
       <li data-q="cavco industries cavco industries inc. cvco us1495681074"><a class="stock-row" href="/aktie/cavco-industries/">
         <span class="sr-name"><strong>Cavco Industries</strong><small>CVCO · Zyklischer Konsum</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
-      </a></li>
-      <li data-q="ccc intelligent solutions ccc intelligent solutions holdings inc. ccc us12510q1004"><a class="stock-row" href="/aktie/ccc-intelligent-solutions/">
-        <span class="sr-name"><strong>CCC Intelligent Solutions</strong><small>CCC · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
       </a></li>
       <li data-q="cdw cdw corp. cdw us12514g1085"><a class="stock-row" href="/aktie/cdw/">
         <span class="sr-name"><strong>CDW</strong><small>CDW · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">14</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">28</span>
+      </a></li>
+      <li data-q="celestica celestica inc. cls us15101q2075"><a class="stock-row" href="/aktie/celestica/">
+        <span class="sr-name"><strong>Celestica</strong><small>CLS · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="centene centene corp. del cnc us15135b1017"><a class="stock-row" href="/aktie/centene/">
+        <span class="sr-name"><strong>Centene</strong><small>CNC · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="cerebras systems cerebras systems inc. cbrs us15675d1037"><a class="stock-row" href="/aktie/cerebras-systems/">
+        <span class="sr-name"><strong>Cerebras Systems</strong><small>CBRS · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">34</span>
+      </a></li>
+      <li data-q="cerus cerus corp. cers us1570851014"><a class="stock-row" href="/aktie/cerus/">
+        <span class="sr-name"><strong>Cerus</strong><small>CERS · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="champion homes champion homes inc. sky us8308301055"><a class="stock-row" href="/aktie/champion-homes/">
         <span class="sr-name"><strong>Champion Homes</strong><small>SKY · Zyklischer Konsum</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="score-pill s1" title="Wal-Score">33</span>
       </a></li>
       <li data-q="chevron chevron corp. cvx us1667641005"><a class="stock-row" href="/aktie/chevron/">
         <span class="sr-name"><strong>Chevron</strong><small>CVX · Energie</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="chord energy chord energy corporation chrd us6742152076"><a class="stock-row" href="/aktie/chord-energy/">
+        <span class="sr-name"><strong>Chord Energy</strong><small>CHRD · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="chubb chubb ltd. cb "><a class="stock-row" href="/aktie/chubb/">
         <span class="sr-name"><strong>Chubb</strong><small>CB · Finanzen</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">26</span>
+      </a></li>
+      <li data-q="ciena ciena corp. cien us1717793095"><a class="stock-row" href="/aktie/ciena/">
+        <span class="sr-name"><strong>Ciena</strong><small>CIEN · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
         <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="cigna the cigna group ci us1255231003"><a class="stock-row" href="/aktie/cigna/">
+        <span class="sr-name"><strong>Cigna</strong><small>CI · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="circle internet circle internet group inc. crcl us1725731079"><a class="stock-row" href="/aktie/circle-internet/">
+        <span class="sr-name"><strong>Circle Internet</strong><small>CRCL · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="cisco systems cisco systems inc. csco us17275r1023"><a class="stock-row" href="/aktie/cisco-systems/">
+        <span class="sr-name"><strong>Cisco Systems</strong><small>CSCO · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="citigroup citigroup inc. c us1729674242"><a class="stock-row" href="/aktie/citigroup/">
+        <span class="sr-name"><strong>Citigroup</strong><small>C · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="citizens finl citizens finl group inc. cfg us1746101054"><a class="stock-row" href="/aktie/citizens-finl/">
+        <span class="sr-name"><strong>Citizens Finl</strong><small>CFG · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="cleveland-cliffs cleveland-cliffs inc. clf us1858991011"><a class="stock-row" href="/aktie/cleveland-cliffs/">
         <span class="sr-name"><strong>Cleveland-Cliffs</strong><small>CLF · Rohstoffe &amp; Chemie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">18</span>
+      </a></li>
+      <li data-q="cloudflare cloudflare inc. net us18915m1071"><a class="stock-row" href="/aktie/cloudflare/">
+        <span class="sr-name"><strong>Cloudflare</strong><small>NET · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">27</span>
       </a></li>
       <li data-q="coca-cola coca-cola co. ko us1912161007"><a class="stock-row" href="/aktie/coca-cola/">
         <span class="sr-name"><strong>Coca-Cola</strong><small>KO · Basiskonsum</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">49</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">57</span>
       </a></li>
-      <li data-q="cogent biosciences cogent biosciences inc. cogt us19240q2012"><a class="stock-row" href="/aktie/cogent-biosciences/">
-        <span class="sr-name"><strong>Cogent Biosciences</strong><small>COGT · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">35</span>
+      <li data-q="coca-cola femsa sab de cv coca-cola femsa sab de cv kof us1912411089"><a class="stock-row" href="/aktie/coca-cola-femsa-sab-de-cv/">
+        <span class="sr-name"><strong>Coca-Cola Femsa Sab de CV</strong><small>KOF · Basiskonsum</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s0" title="Wal-Score">23</span>
+      </a></li>
+      <li data-q="coinbase global coinbase global inc. coin us19260q1076"><a class="stock-row" href="/aktie/coinbase-global/">
+        <span class="sr-name"><strong>Coinbase Global</strong><small>COIN · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="comcast comcast corp. cmcsa us20030n1019"><a class="stock-row" href="/aktie/comcast/">
+        <span class="sr-name"><strong>Comcast</strong><small>CMCSA · Kommunikation &amp; Medien</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="comfort systems usa comfort systems usa inc. fix us1999081045"><a class="stock-row" href="/aktie/comfort-systems-usa/">
+        <span class="sr-name"><strong>Comfort Systems USA</strong><small>FIX · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="compass pathways compass pathways plc cmps us20451w1018"><a class="stock-row" href="/aktie/compass-pathways/">
+        <span class="sr-name"><strong>Compass Pathways</strong><small>CMPS · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="consolidated edison consolidated edison inc. ed us2091151041"><a class="stock-row" href="/aktie/consolidated-edison/">
+        <span class="sr-name"><strong>Consolidated Edison</strong><small>ED · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="corcept therapeutics corcept therapeutics inc. cort us2183521028"><a class="stock-row" href="/aktie/corcept-therapeutics/">
+        <span class="sr-name"><strong>Corcept Therapeutics</strong><small>CORT · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="coreweave coreweave inc. crwv us21873s1087"><a class="stock-row" href="/aktie/coreweave/">
         <span class="sr-name"><strong>CoreWeave</strong><small>CRWV · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">38</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">41</span>
       </a></li>
       <li data-q="coupang coupang inc. cpng us22266t1097"><a class="stock-row" href="/aktie/coupang/">
         <span class="sr-name"><strong>Coupang</strong><small>CPNG · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">25</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s0" title="Wal-Score">22</span>
       </a></li>
       <li data-q="crh crh plc crh "><a class="stock-row" href="/aktie/crh/">
         <span class="sr-name"><strong>CRH</strong><small>CRH · Rohstoffe &amp; Chemie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">11</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
+      </a></li>
+      <li data-q="crispr therapeutics crispr therapeutics ag crsp "><a class="stock-row" href="/aktie/crispr-therapeutics/">
+        <span class="sr-name"><strong>Crispr Therapeutics</strong><small>CRSP · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="crowdstrike crowdstrike holdings inc. crwd us22788c1053"><a class="stock-row" href="/aktie/crowdstrike/">
+        <span class="sr-name"><strong>Crowdstrike</strong><small>CRWD · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
+      </a></li>
+      <li data-q="csx csx corp. csx us1264081035"><a class="stock-row" href="/aktie/csx/">
+        <span class="sr-name"><strong>CSX</strong><small>CSX · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="cvs health cvs health corp. cvs us1266501006"><a class="stock-row" href="/aktie/cvs-health/">
+        <span class="sr-name"><strong>CVS Health</strong><small>CVS · Basiskonsum</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="d.r. horton d.r. horton inc. dhi us23331a1097"><a class="stock-row" href="/aktie/d-r-horton/">
         <span class="sr-name"><strong>D.R. Horton</strong><small>DHI · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
         <span class="score-pill s0" title="Wal-Score">16</span>
       </a></li>
       <li data-q="daktronics daktronics inc. dakt us2342641097"><a class="stock-row" href="/aktie/daktronics/">
         <span class="sr-name"><strong>Daktronics</strong><small>DAKT · Sonstige</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
       </a></li>
       <li data-q="danaher danaher corp. del dhr us2358511028"><a class="stock-row" href="/aktie/danaher/">
         <span class="sr-name"><strong>Danaher</strong><small>DHR · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
+      </a></li>
+      <li data-q="datadog datadog inc. ddog us23804l1035"><a class="stock-row" href="/aktie/datadog/">
+        <span class="sr-name"><strong>Datadog</strong><small>DDOG · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
       </a></li>
       <li data-q="davita davita inc. dva us23918k1088"><a class="stock-row" href="/aktie/davita/">
         <span class="sr-name"><strong>DaVita</strong><small>DVA · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">14</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">28</span>
       </a></li>
-      <li data-q="dbv technologies dbv technologies s.a. (adr) dbvt us23306j3095"><a class="stock-row" href="/aktie/dbv-technologies/">
-        <span class="sr-name"><strong>DBV Technologies</strong><small>DBVT · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">10</span>
+      <li data-q="deckers outdoor deckers outdoor corp. deck us2435371073"><a class="stock-row" href="/aktie/deckers-outdoor/">
+        <span class="sr-name"><strong>Deckers Outdoor</strong><small>DECK · Sonstige</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
-      <li data-q="definium therapeutics definium therapeutics inc. dftx us24477v1052"><a class="stock-row" href="/aktie/definium-therapeutics/">
-        <span class="sr-name"><strong>Definium Therapeutics</strong><small>DFTX · Gesundheit</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="deere deere &amp; co. de us2441991054"><a class="stock-row" href="/aktie/deere/">
+        <span class="sr-name"><strong>Deere</strong><small>DE · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s1" title="Wal-Score">34</span>
+      </a></li>
+      <li data-q="dell technologies dell technologies inc. dell us24703l2025"><a class="stock-row" href="/aktie/dell-technologies/">
+        <span class="sr-name"><strong>Dell Technologies</strong><small>DELL · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="delta air lines delta air lines inc. dal us2473617023"><a class="stock-row" href="/aktie/delta-air-lines/">
         <span class="sr-name"><strong>Delta Air Lines</strong><small>DAL · Industrie</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">27</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="dentsply sirona dentsply sirona inc. xray us24906p1093"><a class="stock-row" href="/aktie/dentsply-sirona/">
+        <span class="sr-name"><strong>Dentsply Sirona</strong><small>XRAY · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="devon energy devon energy corp. dvn us25179m1036"><a class="stock-row" href="/aktie/devon-energy/">
+        <span class="sr-name"><strong>Devon Energy</strong><small>DVN · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="dexcom dexcom inc. dxcm us2521311074"><a class="stock-row" href="/aktie/dexcom/">
+        <span class="sr-name"><strong>Dexcom</strong><small>DXCM · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="diamondback energy diamondback energy inc. fang us25278x1090"><a class="stock-row" href="/aktie/diamondback-energy/">
+        <span class="sr-name"><strong>Diamondback Energy</strong><small>FANG · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="disney walt disney walt co. dis us2546871060"><a class="stock-row" href="/aktie/disney-walt/">
+        <span class="sr-name"><strong>Disney Walt</strong><small>DIS · Kommunikation &amp; Medien</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="dollar tree dollar tree inc. dltr us2567461080"><a class="stock-row" href="/aktie/dollar-tree/">
+        <span class="sr-name"><strong>Dollar Tree</strong><small>DLTR · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="dominion energy dominion energy inc. d us25746u1097"><a class="stock-row" href="/aktie/dominion-energy/">
+        <span class="sr-name"><strong>Dominion Energy</strong><small>D · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="doordash doordash inc. dash us25809k1051"><a class="stock-row" href="/aktie/doordash/">
+        <span class="sr-name"><strong>Doordash</strong><small>DASH · Dienstleistungen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
+      </a></li>
+      <li data-q="draftkings draftkings inc. dkng us26142v1052"><a class="stock-row" href="/aktie/draftkings/">
+        <span class="sr-name"><strong>Draftkings</strong><small>DKNG · Kommunikation &amp; Medien</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">30</span>
+      </a></li>
+      <li data-q="duke energy duke energy corp. duk us26441c2044"><a class="stock-row" href="/aktie/duke-energy/">
+        <span class="sr-name"><strong>Duke Energy</strong><small>DUK · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="ecolab ecolab inc. ecl us2788651006"><a class="stock-row" href="/aktie/ecolab/">
+        <span class="sr-name"><strong>Ecolab</strong><small>ECL · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s1" title="Wal-Score">29</span>
+      </a></li>
+      <li data-q="edison international edison international eix us2810201077"><a class="stock-row" href="/aktie/edison-international/">
+        <span class="sr-name"><strong>Edison International</strong><small>EIX · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="edwards lifesciences edwards lifesciences corp. ew us28176e1082"><a class="stock-row" href="/aktie/edwards-lifesciences/">
+        <span class="sr-name"><strong>Edwards Lifesciences</strong><small>EW · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="elbit systems elbit systems ltd. eslt "><a class="stock-row" href="/aktie/elbit-systems/">
+        <span class="sr-name"><strong>Elbit Systems</strong><small>ESLT · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="eli lilly eli lilly &amp; co. lly us5324571083"><a class="stock-row" href="/aktie/eli-lilly/">
         <span class="sr-name"><strong>Eli Lilly</strong><small>LLY · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">10</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">35</span>
+      </a></li>
+      <li data-q="emcor emcor group inc. eme us29084q1004"><a class="stock-row" href="/aktie/emcor/">
+        <span class="sr-name"><strong>Emcor</strong><small>EME · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="energy transfer energy transfer lp et us29273v1008"><a class="stock-row" href="/aktie/energy-transfer/">
         <span class="sr-name"><strong>Energy Transfer</strong><small>ET · Energie</small></span>
         <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">11</span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
       </a></li>
-      <li data-q="entegris entegris inc. entg us29362u1043"><a class="stock-row" href="/aktie/entegris/">
-        <span class="sr-name"><strong>Entegris</strong><small>ENTG · Rohstoffe &amp; Chemie</small></span>
+      <li data-q="entergy entergy corp. etr us29364g1031"><a class="stock-row" href="/aktie/entergy/">
+        <span class="sr-name"><strong>Entergy</strong><small>ETR · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="eog resources eog resources inc. eog us26875p1012"><a class="stock-row" href="/aktie/eog-resources/">
+        <span class="sr-name"><strong>Eog Resources</strong><small>EOG · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="essential utilities essential utilities inc. wtrg us29670g1022"><a class="stock-row" href="/aktie/essential-utilities/">
+        <span class="sr-name"><strong>Essential Utilities</strong><small>WTRG · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="everpure everpure inc. p us74624m1027"><a class="stock-row" href="/aktie/everpure/">
+        <span class="sr-name"><strong>Everpure</strong><small>P · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="eversource energy eversource energy es us30040w1080"><a class="stock-row" href="/aktie/eversource-energy/">
+        <span class="sr-name"><strong>Eversource Energy</strong><small>ES · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="exelon exelon corp. exc us30161n1019"><a class="stock-row" href="/aktie/exelon/">
+        <span class="sr-name"><strong>Exelon</strong><small>EXC · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="expand energy expand energy corporation exe us1651677353"><a class="stock-row" href="/aktie/expand-energy/">
+        <span class="sr-name"><strong>Expand Energy</strong><small>EXE · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="exxon mobil exxon mobil corp. xom us30231g1022"><a class="stock-row" href="/aktie/exxon-mobil/">
+        <span class="sr-name"><strong>Exxon Mobil</strong><small>XOM · Energie</small></span>
         <span class="sold">zuletzt verkauft</span>
         <span class="score-pill s0" title="Wal-Score">0</span>
       </a></li>
-      <li data-q="equinix equinix inc. eqix us29444u7000"><a class="stock-row" href="/aktie/equinix/">
-        <span class="sr-name"><strong>Equinix</strong><small>EQIX · Immobilien</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="fedex fedex corp. fdx us31428x1063"><a class="stock-row" href="/aktie/fedex/">
+        <span class="sr-name"><strong>Fedex</strong><small>FDX · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s0" title="Wal-Score">17</span>
       </a></li>
-      <li data-q="f5 f5 inc. ffiv us3156161024"><a class="stock-row" href="/aktie/f5/">
-        <span class="sr-name"><strong>F5</strong><small>FFIV · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="fedex fght fedex fght holding co. inc. fdxf us3143521058"><a class="stock-row" href="/aktie/fedex-fght/">
+        <span class="sr-name"><strong>Fedex Fght</strong><small>FDXF · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s0" title="Wal-Score">19</span>
+      </a></li>
+      <li data-q="figma figma inc. fig us3168411052"><a class="stock-row" href="/aktie/figma/">
+        <span class="sr-name"><strong>Figma</strong><small>FIG · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="first ctzns bancshares inc. d first ctzns bancshares inc. d fcnca us31946m1036"><a class="stock-row" href="/aktie/first-ctzns-bancshares-inc-d/">
+        <span class="sr-name"><strong>First Ctzns Bancshares Inc. D</strong><small>FCNCA · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="first horizon first horizon corporation fhn us3205171057"><a class="stock-row" href="/aktie/first-horizon/">
+        <span class="sr-name"><strong>First Horizon</strong><small>FHN · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="firstenergy firstenergy corp. fe us3379321074"><a class="stock-row" href="/aktie/firstenergy/">
+        <span class="sr-name"><strong>Firstenergy</strong><small>FE · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="flex flex ltd. flex "><a class="stock-row" href="/aktie/flex/">
+        <span class="sr-name"><strong>Flex</strong><small>FLEX · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="flowserve flowserve corp. fls us34354p1057"><a class="stock-row" href="/aktie/flowserve/">
+        <span class="sr-name"><strong>Flowserve</strong><small>FLS · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="fluor fluor corp. flr us3434121022"><a class="stock-row" href="/aktie/fluor/">
         <span class="sr-name"><strong>Fluor</strong><small>FLR · Industrie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">12</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">13</span>
+      </a></li>
+      <li data-q="formfactor formfactor inc. form us3463751087"><a class="stock-row" href="/aktie/formfactor/">
+        <span class="sr-name"><strong>Formfactor</strong><small>FORM · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="fortinet fortinet inc. ftnt us34959e1091"><a class="stock-row" href="/aktie/fortinet/">
+        <span class="sr-name"><strong>Fortinet</strong><small>FTNT · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="fox fox corp. foxa · fox us35137l1052"><a class="stock-row" href="/aktie/fox/">
         <span class="sr-name"><strong>Fox</strong><small>FOXA · FOX · Kommunikation &amp; Medien</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">48</span>
+        <span class="score-pill s1" title="Wal-Score">43</span>
       </a></li>
-      <li data-q="ftai aviation ftai aviation ltd. ftai "><a class="stock-row" href="/aktie/ftai-aviation/">
-        <span class="sr-name"><strong>FTAI Aviation</strong><small>FTAI · Dienstleistungen</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="freenome freenome inc. frnm us35661p1003"><a class="stock-row" href="/aktie/freenome/">
+        <span class="sr-name"><strong>Freenome</strong><small>FRNM · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="ge vernova ge vernova inc. gev us36828a1016"><a class="stock-row" href="/aktie/ge-vernova/">
+        <span class="sr-name"><strong>Ge Vernova</strong><small>GEV · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="genedx genedx holdings corp. wgs us81663l2007"><a class="stock-row" href="/aktie/genedx/">
+        <span class="sr-name"><strong>Genedx</strong><small>WGS · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">33</span>
+      </a></li>
+      <li data-q="general electric general electric ge us3696043013"><a class="stock-row" href="/aktie/general-electric/">
+        <span class="sr-name"><strong>General Electric</strong><small>GE · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="generate biomedicines generate biomedicines inc. genb us3709201004"><a class="stock-row" href="/aktie/generate-biomedicines/">
+        <span class="sr-name"><strong>Generate Biomedicines</strong><small>GENB · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="gilead sciences gilead sciences inc. gild us3755581036"><a class="stock-row" href="/aktie/gilead-sciences/">
+        <span class="sr-name"><strong>Gilead Sciences</strong><small>GILD · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="gitlab gitlab inc. gtlb us37637k1088"><a class="stock-row" href="/aktie/gitlab/">
+        <span class="sr-name"><strong>Gitlab</strong><small>GTLB · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="global payments global payments inc. gpn us37940x1028"><a class="stock-row" href="/aktie/global-payments/">
+        <span class="sr-name"><strong>Global Payments</strong><small>GPN · Dienstleistungen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="global x msci argentina etf global x msci argentina etf argt us37950e2596"><a class="stock-row" href="/aktie/global-x-msci-argentina-etf/">
         <span class="sr-name"><strong>Global X MSCI Argentina ETF</strong><small>ARGT · ETFs &amp; Fonds</small></span>
         <span class="sold">zuletzt verkauft</span>
         <span class="score-pill s0" title="Wal-Score">0</span>
       </a></li>
-      <li data-q="goodyear goodyear tire &amp; rubber co. gt us3825501014"><a class="stock-row" href="/aktie/goodyear/">
-        <span class="sr-name"><strong>Goodyear</strong><small>GT · Zyklischer Konsum</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="gsk gsk plc gsk us37733w2044"><a class="stock-row" href="/aktie/gsk/">
+        <span class="sr-name"><strong>GSK</strong><small>GSK · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
-      <li data-q="grupo financiero galicia grupo financiero galicia (adr) ggal us3999091008"><a class="stock-row" href="/aktie/grupo-financiero-galicia/">
-        <span class="sr-name"><strong>Grupo Financiero Galicia</strong><small>GGAL · Finanzen</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="guardant health guardant health inc. gh us40131m1099"><a class="stock-row" href="/aktie/guardant-health/">
+        <span class="sr-name"><strong>Guardant Health</strong><small>GH · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
+      </a></li>
+      <li data-q="halliburton halliburton co. hal us4062161017"><a class="stock-row" href="/aktie/halliburton/">
+        <span class="sr-name"><strong>Halliburton</strong><small>HAL · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="halozyme therapeutics halozyme therapeutics inc. halo us40637h1095"><a class="stock-row" href="/aktie/halozyme-therapeutics/">
+        <span class="sr-name"><strong>Halozyme Therapeutics</strong><small>HALO · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="hca healthcare hca healthcare inc. hca us40412c1018"><a class="stock-row" href="/aktie/hca-healthcare/">
+        <span class="sr-name"><strong>Hca Healthcare</strong><small>HCA · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="heico heico corp. hei · hei/a us4228061093"><a class="stock-row" href="/aktie/heico/">
+        <span class="sr-name"><strong>Heico</strong><small>HEI · HEI/A · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
       </a></li>
       <li data-q="hertz hertz global holdings inc. htz us42806j7000"><a class="stock-row" href="/aktie/hertz/">
         <span class="sr-name"><strong>Hertz</strong><small>HTZ · Zyklischer Konsum</small></span>
         <span class="sold">zuletzt verkauft</span>
         <span class="score-pill s0" title="Wal-Score">0</span>
       </a></li>
+      <li data-q="hexcel hexcel corp. hxl us4282911084"><a class="stock-row" href="/aktie/hexcel/">
+        <span class="sr-name"><strong>Hexcel</strong><small>HXL · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="hf sinclair hf sinclair corp. dino us4039491000"><a class="stock-row" href="/aktie/hf-sinclair/">
+        <span class="sr-name"><strong>HF Sinclair</strong><small>DINO · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="home depot home depot inc. hd us4370761029"><a class="stock-row" href="/aktie/home-depot/">
+        <span class="sr-name"><strong>Home Depot</strong><small>HD · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s0" title="Wal-Score">20</span>
+      </a></li>
+      <li data-q="hormel foods hormel foods corp. hrl us4404521001"><a class="stock-row" href="/aktie/hormel-foods/">
+        <span class="sr-name"><strong>Hormel Foods</strong><small>HRL · Basiskonsum</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">18</span>
+      </a></li>
       <li data-q="howard hughes howard hughes holdings inc. hhh us44267t1025"><a class="stock-row" href="/aktie/howard-hughes/">
         <span class="sr-name"><strong>Howard Hughes</strong><small>HHH · Immobilien</small></span>
         <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s1" title="Wal-Score">46</span>
+        <span class="score-pill s1" title="Wal-Score">42</span>
+      </a></li>
+      <li data-q="howmet aerospace howmet aerospace inc. hwm us4432011082"><a class="stock-row" href="/aktie/howmet-aerospace/">
+        <span class="sr-name"><strong>Howmet Aerospace</strong><small>HWM · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="hp hp inc. hpq us40434l1052"><a class="stock-row" href="/aktie/hp/">
+        <span class="sr-name"><strong>HP</strong><small>HPQ · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">11</span>
       </a></li>
       <li data-q="humana humana inc. hum us4448591028"><a class="stock-row" href="/aktie/humana/">
         <span class="sr-name"><strong>Humana</strong><small>HUM · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
       </a></li>
       <li data-q="hut 8 hut 8 corp. hut us44812j1043"><a class="stock-row" href="/aktie/hut-8/">
         <span class="sr-name"><strong>Hut 8</strong><small>HUT · Finanzen</small></span>
@@ -479,447 +1036,1002 @@
       <li data-q="hyperliquid strategies hyperliquid strategies inc. purr us44916y1064"><a class="stock-row" href="/aktie/hyperliquid-strategies/">
         <span class="sr-name"><strong>Hyperliquid Strategies</strong><small>PURR · Finanzen</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">25</span>
+        <span class="score-pill s0" title="Wal-Score">20</span>
+      </a></li>
+      <li data-q="illumina illumina inc. ilmn us4523271090"><a class="stock-row" href="/aktie/illumina/">
+        <span class="sr-name"><strong>Illumina</strong><small>ILMN · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">15</span>
       </a></li>
       <li data-q="insight enterprises insight enterprises inc. nsit us45765u1034"><a class="stock-row" href="/aktie/insight-enterprises/">
         <span class="sr-name"><strong>Insight Enterprises</strong><small>NSIT · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
       </a></li>
       <li data-q="insmed insmed inc. insm us4576693075"><a class="stock-row" href="/aktie/insmed/">
         <span class="sr-name"><strong>Insmed</strong><small>INSM · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">17</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">18</span>
+      </a></li>
+      <li data-q="intellia therapeutics intellia therapeutics inc. ntla us45826j1051"><a class="stock-row" href="/aktie/intellia-therapeutics/">
+        <span class="sr-name"><strong>Intellia Therapeutics</strong><small>NTLA · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">27</span>
+      </a></li>
+      <li data-q="interactive brokers group in interactive brokers group in ibkr us45841n1072"><a class="stock-row" href="/aktie/interactive-brokers-group-in/">
+        <span class="sr-name"><strong>Interactive Brokers Group In</strong><small>IBKR · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="intercontinental exchange intercontinental exchange inc. ice us45866f1049"><a class="stock-row" href="/aktie/intercontinental-exchange/">
         <span class="sr-name"><strong>Intercontinental Exchange</strong><small>ICE · Finanzen</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s1" title="Wal-Score">47</span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">48</span>
       </a></li>
-      <li data-q="invesco s&amp;p 500 equal weight etf invesco s&amp;p 500 equal weight etf rsp us46137v3574"><a class="stock-row" href="/aktie/invesco-s-p-500-equal-weight-etf/">
-        <span class="sr-name"><strong>Invesco S&amp;P 500 Equal Weight ETF</strong><small>RSP · ETFs &amp; Fonds</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+      <li data-q="intuitive machines intuitive machines inc. lunr us46125a1007"><a class="stock-row" href="/aktie/intuitive-machines/">
+        <span class="sr-name"><strong>Intuitive Machines</strong><small>LUNR · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
-      <li data-q="iren iren ltd. iren "><a class="stock-row" href="/aktie/iren/">
-        <span class="sr-name"><strong>IREN</strong><small>IREN · Finanzen</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="intuitive surgical intuitive surgical inc. isrg us46120e6023"><a class="stock-row" href="/aktie/intuitive-surgical/">
+        <span class="sr-name"><strong>Intuitive Surgical</strong><small>ISRG · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="ionis pharmaceuticals ionis pharmaceuticals inc. ions us4622221004"><a class="stock-row" href="/aktie/ionis-pharmaceuticals/">
+        <span class="sr-name"><strong>Ionis Pharmaceuticals</strong><small>IONS · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="iqvia iqvia holdings inc. iqv us46266c1053"><a class="stock-row" href="/aktie/iqvia/">
+        <span class="sr-name"><strong>Iqvia</strong><small>IQV · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="iridium communications iridium communications inc. irdm us46269c1027"><a class="stock-row" href="/aktie/iridium-communications/">
+        <span class="sr-name"><strong>Iridium Communications</strong><small>IRDM · Kommunikation &amp; Medien</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="ishares core msci emerging ishares core msci emerging iemg us46434g1031"><a class="stock-row" href="/aktie/ishares-core-msci-emerging/">
+        <span class="sr-name"><strong>iShares Core MSCI Emerging</strong><small>IEMG · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="ishares core s&amp;p 500 etf ishares core s&amp;p 500 etf ivv us4642872000"><a class="stock-row" href="/aktie/ishares-core-s-p-500-etf/">
+        <span class="sr-name"><strong>iShares Core S&amp;P 500 ETF</strong><small>IVV · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">17</span>
+      </a></li>
+      <li data-q="ishares mbs etf ishares mbs etf mbb us4642885887"><a class="stock-row" href="/aktie/ishares-mbs-etf/">
+        <span class="sr-name"><strong>iShares MBS ETF</strong><small>MBB · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
       </a></li>
       <li data-q="ishares msci brazil etf ishares msci brazil etf ewz us4642864007"><a class="stock-row" href="/aktie/ishares-msci-brazil-etf/">
         <span class="sr-name"><strong>iShares MSCI Brazil ETF</strong><small>EWZ · ETFs &amp; Fonds</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">17</span>
+        <span class="score-pill s0" title="Wal-Score">13</span>
+      </a></li>
+      <li data-q="ishares msci emr mrk ex chna ishares msci emr mrk ex chna emxc us46434g7640"><a class="stock-row" href="/aktie/ishares-msci-emr-mrk-ex-chna/">
+        <span class="sr-name"><strong>iShares MSCI Emr MRK Ex Chna</strong><small>EMXC · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
       </a></li>
       <li data-q="ishares msci south korea etf ishares msci south korea etf ewy us4642867729"><a class="stock-row" href="/aktie/ishares-msci-south-korea-etf/">
         <span class="sr-name"><strong>iShares MSCI South Korea ETF</strong><small>EWY · ETFs &amp; Fonds</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">22</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">23</span>
       </a></li>
-      <li data-q="jbs jbs n.v. jbs "><a class="stock-row" href="/aktie/jbs/">
-        <span class="sr-name"><strong>JBS</strong><small>JBS · Basiskonsum</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+      <li data-q="ishr ibx usd invgd cb etf-ui ishr ibx usd invgd cb etf-ui lqd us4642872422"><a class="stock-row" href="/aktie/ishr-ibx-usd-invgd-cb-etf-ui/">
+        <span class="sr-name"><strong>Ishr Ibx Usd Invgd CB ETF-Ui</strong><small>LQD · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="jabil jabil inc. jbl us4663131039"><a class="stock-row" href="/aktie/jabil/">
+        <span class="sr-name"><strong>Jabil</strong><small>JBL · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
+      </a></li>
+      <li data-q="jazz pharmaceuticals jazz pharmaceuticals plc jazz "><a class="stock-row" href="/aktie/jazz-pharmaceuticals/">
+        <span class="sr-name"><strong>Jazz Pharmaceuticals</strong><small>JAZZ · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="jefferies jefferies financial group inc. jef us47233w1099"><a class="stock-row" href="/aktie/jefferies/">
         <span class="sr-name"><strong>Jefferies</strong><small>JEF · Finanzen</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">30</span>
       </a></li>
-      <li data-q="korsana biosciences korsana biosciences inc. krsa us23255m3034"><a class="stock-row" href="/aktie/korsana-biosciences/">
-        <span class="sr-name"><strong>Korsana Biosciences</strong><small>KRSA · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+      <li data-q="joby aviation joby aviation inc. joby "><a class="stock-row" href="/aktie/joby-aviation/">
+        <span class="sr-name"><strong>Joby Aviation</strong><small>JOBY · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="johnson &amp; johnson johnson &amp; johnson jnj us4781601046"><a class="stock-row" href="/aktie/johnson-johnson/">
+        <span class="sr-name"><strong>Johnson &amp; Johnson</strong><small>JNJ · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="kennametal kennametal inc. kmt us4891701009"><a class="stock-row" href="/aktie/kennametal/">
+        <span class="sr-name"><strong>Kennametal</strong><small>KMT · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="kenvue kenvue inc.  us49177j1025"><a class="stock-row" href="/aktie/kenvue/">
+        <span class="sr-name"><strong>Kenvue</strong><small>Sonstige</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="keysight technologies keysight technologies inc. keys us49338l1035"><a class="stock-row" href="/aktie/keysight-technologies/">
+        <span class="sr-name"><strong>Keysight Technologies</strong><small>KEYS · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="kla kla corp. klac us4824801009"><a class="stock-row" href="/aktie/kla/">
+        <span class="sr-name"><strong>Kla</strong><small>KLAC · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="knight-swift transn holdings in knight-swift transn holdings in knx us4990491049"><a class="stock-row" href="/aktie/knight-swift-transn-holdings-in/">
+        <span class="sr-name"><strong>Knight-Swift Transn Holdings In</strong><small>KNX · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="kraft heinz kraft heinz co. khc us5007541064"><a class="stock-row" href="/aktie/kraft-heinz/">
         <span class="sr-name"><strong>Kraft Heinz</strong><small>KHC · Basiskonsum</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">28</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
+      </a></li>
+      <li data-q="kratos defense &amp; security solu kratos defense &amp; security solu ktos us50077b2079"><a class="stock-row" href="/aktie/kratos-defense-security-solu/">
+        <span class="sr-name"><strong>Kratos Defense &amp; Security Solu</strong><small>KTOS · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">27</span>
       </a></li>
       <li data-q="kroger kroger co. kr us5010441013"><a class="stock-row" href="/aktie/kroger/">
         <span class="sr-name"><strong>Kroger</strong><small>KR · Basiskonsum</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">12</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">13</span>
+      </a></li>
+      <li data-q="krystal biotech krystal biotech inc. krys us5011471027"><a class="stock-row" href="/aktie/krystal-biotech/">
+        <span class="sr-name"><strong>Krystal Biotech</strong><small>KRYS · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="l3harris technologies l3harris technologies inc. lhx us5024311095"><a class="stock-row" href="/aktie/l3harris-technologies/">
+        <span class="sr-name"><strong>L3harris Technologies</strong><small>LHX · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">13</span>
       </a></li>
       <li data-q="lam research lam research corp. lrcx us5128073062"><a class="stock-row" href="/aktie/lam-research/">
         <span class="sr-name"><strong>Lam Research</strong><small>LRCX · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">29</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">34</span>
       </a></li>
       <li data-q="lennar lennar corp. len · len/b us5260571048"><a class="stock-row" href="/aktie/lennar/">
         <span class="sr-name"><strong>Lennar</strong><small>LEN · LEN/B · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="liberty energy liberty energy inc. lbrt us53115l1044"><a class="stock-row" href="/aktie/liberty-energy/">
+        <span class="sr-name"><strong>Liberty Energy</strong><small>LBRT · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="liberty live liberty live holdings inc. llyva · llyvk us5309091008"><a class="stock-row" href="/aktie/liberty-live/">
         <span class="sr-name"><strong>Liberty Live</strong><small>LLYVA · LLYVK · Kommunikation &amp; Medien</small></span>
         <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">24</span>
+        <span class="score-pill s0" title="Wal-Score">19</span>
       </a></li>
-      <li data-q="linde linde plc lin "><a class="stock-row" href="/aktie/linde/">
-        <span class="sr-name"><strong>Linde</strong><small>LIN · Rohstoffe &amp; Chemie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="lincoln electric lincoln electric holdings inc. leco us5339001068"><a class="stock-row" href="/aktie/lincoln-electric/">
+        <span class="sr-name"><strong>Lincoln Electric</strong><small>LECO · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">36</span>
+      </a></li>
+      <li data-q="lockheed martin lockheed martin corp. lmt us5398301094"><a class="stock-row" href="/aktie/lockheed-martin/">
+        <span class="sr-name"><strong>Lockheed Martin</strong><small>LMT · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">12</span>
       </a></li>
       <li data-q="louisiana-pacific louisiana-pacific corp. lpx us5463471053"><a class="stock-row" href="/aktie/louisiana-pacific/">
         <span class="sr-name"><strong>Louisiana-Pacific</strong><small>LPX · Rohstoffe &amp; Chemie</small></span>
         <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+        <span class="score-pill s0" title="Wal-Score">12</span>
+      </a></li>
+      <li data-q="lyondellbasell industries lyondellbasell industries nv lyb "><a class="stock-row" href="/aktie/lyondellbasell-industries/">
+        <span class="sr-name"><strong>Lyondellbasell Industries</strong><small>LYB · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="macy's macy's inc. m us55616p1049"><a class="stock-row" href="/aktie/macy-s/">
         <span class="sr-name"><strong>Macy's</strong><small>M · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">35</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
+      </a></li>
+      <li data-q="madison square grdn sprt cor madison square grdn sprt cor msgk us55825t1034"><a class="stock-row" href="/aktie/madison-square-grdn-sprt-cor/">
+        <span class="sr-name"><strong>Madison Square Grdn Sprt Cor</strong><small>MSGK · Kommunikation &amp; Medien</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s0" title="Wal-Score">20</span>
+      </a></li>
+      <li data-q="madrigal pharmaceuticals madrigal pharmaceuticals inc. mdgl us5588681057"><a class="stock-row" href="/aktie/madrigal-pharmaceuticals/">
+        <span class="sr-name"><strong>Madrigal Pharmaceuticals</strong><small>MDGL · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="manulife financial manulife financial corp. mfc us56501r1068"><a class="stock-row" href="/aktie/manulife-financial/">
+        <span class="sr-name"><strong>Manulife Financial</strong><small>MFC · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="marathon petroleum marathon petroleum corp. mpc us56585a1025"><a class="stock-row" href="/aktie/marathon-petroleum/">
+        <span class="sr-name"><strong>Marathon Petroleum</strong><small>MPC · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="marvell technology marvell technology inc. mrvl us5738741041"><a class="stock-row" href="/aktie/marvell-technology/">
+        <span class="sr-name"><strong>Marvell Technology</strong><small>MRVL · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="mastercard mastercard inc. ma us57636q1040"><a class="stock-row" href="/aktie/mastercard/">
         <span class="sr-name"><strong>Mastercard</strong><small>MA · Dienstleistungen</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s0" title="Wal-Score">22</span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">36</span>
+      </a></li>
+      <li data-q="materion materion corp. mtrn us5766901012"><a class="stock-row" href="/aktie/materion/">
+        <span class="sr-name"><strong>Materion</strong><small>MTRN · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="mcdonald's mcdonald's corp. mcd us5801351017"><a class="stock-row" href="/aktie/mcdonald-s/">
+        <span class="sr-name"><strong>Mcdonald's</strong><small>MCD · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">18</span>
+      </a></li>
+      <li data-q="mckesson mckesson corp. mck us58155q1031"><a class="stock-row" href="/aktie/mckesson/">
+        <span class="sr-name"><strong>Mckesson</strong><small>MCK · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="medpace medpace holdings inc. medp us58506q1094"><a class="stock-row" href="/aktie/medpace/">
+        <span class="sr-name"><strong>Medpace</strong><small>MEDP · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="medtronic medtronic plc mdt "><a class="stock-row" href="/aktie/medtronic/">
+        <span class="sr-name"><strong>Medtronic</strong><small>MDT · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="mercadolibre mercadolibre inc. meli us58733r1023"><a class="stock-row" href="/aktie/mercadolibre/">
+        <span class="sr-name"><strong>MercadoLibre</strong><small>MELI · Dienstleistungen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
       </a></li>
       <li data-q="meta meta platforms inc. meta us30303m1027"><a class="stock-row" href="/aktie/meta/">
         <span class="sr-name"><strong>Meta</strong><small>META · Technologie</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">44</span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">59</span>
+      </a></li>
+      <li data-q="metlife metlife inc. met us59156r1086"><a class="stock-row" href="/aktie/metlife/">
+        <span class="sr-name"><strong>Metlife</strong><small>MET · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="microchip technology microchip technology inc. mchp us5950171042"><a class="stock-row" href="/aktie/microchip-technology/">
+        <span class="sr-name"><strong>Microchip Technology</strong><small>MCHP · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="micron micron technology inc. mu us5951121038"><a class="stock-row" href="/aktie/micron/">
         <span class="sr-name"><strong>Micron</strong><small>MU · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s2" title="Wal-Score">70</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">71</span>
       </a></li>
       <li data-q="microsoft microsoft corp. msft us5949181045"><a class="stock-row" href="/aktie/microsoft/">
         <span class="sr-name"><strong>Microsoft</strong><small>MSFT · Technologie</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s2" title="Wal-Score">59</span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">49</span>
       </a></li>
       <li data-q="mks mks inc. mksi us55306n1046"><a class="stock-row" href="/aktie/mks/">
         <span class="sr-name"><strong>MKS</strong><small>MKSI · Technologie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">35</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
       </a></li>
       <li data-q="modine manufacturing modine manufacturing co. mod us6078281002"><a class="stock-row" href="/aktie/modine-manufacturing/">
         <span class="sr-name"><strong>Modine Manufacturing</strong><small>MOD · Industrie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
       </a></li>
-      <li data-q="monte rosa therapeutics monte rosa therapeutics inc. glue us61225m1027"><a class="stock-row" href="/aktie/monte-rosa-therapeutics/">
-        <span class="sr-name"><strong>Monte Rosa Therapeutics</strong><small>GLUE · Gesundheit</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="monster beverage monster beverage corp. mnst us61174x1090"><a class="stock-row" href="/aktie/monster-beverage/">
+        <span class="sr-name"><strong>Monster Beverage</strong><small>MNST · Basiskonsum</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="moody's moody's corp. mco us6153691059"><a class="stock-row" href="/aktie/moody-s/">
         <span class="sr-name"><strong>Moody's</strong><small>MCO · Dienstleistungen</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">31</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">26</span>
       </a></li>
-      <li data-q="moonlake immunotherapeutics moonlake immunotherapeutics mltx us61559x1046"><a class="stock-row" href="/aktie/moonlake-immunotherapeutics/">
-        <span class="sr-name"><strong>Moonlake Immunotherapeutics</strong><small>MLTX · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">35</span>
+      <li data-q="moog moog inc. mog/a us6153942023"><a class="stock-row" href="/aktie/moog/">
+        <span class="sr-name"><strong>Moog</strong><small>MOG/A · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
       </a></li>
       <li data-q="mplx mplx lp mplx us55336v1008"><a class="stock-row" href="/aktie/mplx/">
         <span class="sr-name"><strong>MPLX</strong><small>MPLX · Energie</small></span>
         <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">11</span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="murphy oil murphy oil corp. mur us6267171022"><a class="stock-row" href="/aktie/murphy-oil/">
+        <span class="sr-name"><strong>Murphy Oil</strong><small>MUR · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="natera natera inc. ntra us6323071042"><a class="stock-row" href="/aktie/natera/">
         <span class="sr-name"><strong>Natera</strong><small>NTRA · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">45</span>
-      </a></li>
-      <li data-q="navitas semiconductor navitas semiconductor corp. nvts us63942x1063"><a class="stock-row" href="/aktie/navitas-semiconductor/">
-        <span class="sr-name"><strong>Navitas Semiconductor</strong><small>NVTS · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">60</span>
       </a></li>
       <li data-q="netflix netflix inc. nflx us64110l1061"><a class="stock-row" href="/aktie/netflix/">
         <span class="sr-name"><strong>Netflix</strong><small>NFLX · Kommunikation &amp; Medien</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s1" title="Wal-Score">47</span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">54</span>
+      </a></li>
+      <li data-q="neurocrine biosciences neurocrine biosciences inc. nbix us64125c1099"><a class="stock-row" href="/aktie/neurocrine-biosciences/">
+        <span class="sr-name"><strong>Neurocrine Biosciences</strong><small>NBIX · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">19</span>
       </a></li>
       <li data-q="new york times new york times co. nyt us6501111073"><a class="stock-row" href="/aktie/new-york-times/">
         <span class="sr-name"><strong>New York Times</strong><small>NYT · Kommunikation &amp; Medien</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">18</span>
       </a></li>
       <li data-q="newamsterdam pharma newamsterdam pharma co. nams "><a class="stock-row" href="/aktie/newamsterdam-pharma/">
         <span class="sr-name"><strong>NewAmsterdam Pharma</strong><small>NAMS · Gesundheit</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">40</span>
+        <span class="score-pill s1" title="Wal-Score">35</span>
       </a></li>
       <li data-q="newmont newmont corp. nem us6516391066"><a class="stock-row" href="/aktie/newmont/">
         <span class="sr-name"><strong>Newmont</strong><small>NEM · Rohstoffe &amp; Chemie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">26</span>
+      </a></li>
+      <li data-q="nisource nisource inc. ni us65473p1057"><a class="stock-row" href="/aktie/nisource/">
+        <span class="sr-name"><strong>Nisource</strong><small>NI · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="nov nov inc. nov us62955j1034"><a class="stock-row" href="/aktie/nov/">
+        <span class="sr-name"><strong>Nov</strong><small>NOV · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="nova nova ltd. nvmi "><a class="stock-row" href="/aktie/nova/">
+        <span class="sr-name"><strong>Nova</strong><small>NVMI · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">36</span>
       </a></li>
       <li data-q="nrg energy nrg energy inc. nrg us6293775085"><a class="stock-row" href="/aktie/nrg-energy/">
         <span class="sr-name"><strong>NRG Energy</strong><small>NRG · Versorger</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">14</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">16</span>
       </a></li>
       <li data-q="nucor nucor corp. nue us6703461052"><a class="stock-row" href="/aktie/nucor/">
         <span class="sr-name"><strong>Nucor</strong><small>NUE · Rohstoffe &amp; Chemie</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">10</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">12</span>
       </a></li>
-      <li data-q="nuvation bio nuvation bio inc. nuvb us67080n1019"><a class="stock-row" href="/aktie/nuvation-bio/">
-        <span class="sr-name"><strong>Nuvation Bio</strong><small>NUVB · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">11</span>
+      <li data-q="nurix therapeutics nurix therapeutics inc. nrix us67080m1036"><a class="stock-row" href="/aktie/nurix-therapeutics/">
+        <span class="sr-name"><strong>Nurix Therapeutics</strong><small>NRIX · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="nutanix nutanix inc. ntnx us67059n1081"><a class="stock-row" href="/aktie/nutanix/">
+        <span class="sr-name"><strong>Nutanix</strong><small>NTNX · Technologie</small></span>
+        <span class="sold">zuletzt verkauft</span>
+        <span class="score-pill s0" title="Wal-Score">0</span>
+      </a></li>
+      <li data-q="nvent elec nvent elec plc nvt "><a class="stock-row" href="/aktie/nvent-elec/">
+        <span class="sr-name"><strong>Nvent Elec</strong><small>NVT · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="nvidia nvidia corp. nvda us67066g1040"><a class="stock-row" href="/aktie/nvidia/">
         <span class="sr-name"><strong>Nvidia</strong><small>NVDA · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">49</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">48</span>
       </a></li>
       <li data-q="nvr nvr inc. nvr us62944t1051"><a class="stock-row" href="/aktie/nvr/">
         <span class="sr-name"><strong>NVR</strong><small>NVR · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">30</span>
+      </a></li>
+      <li data-q="nxp semiconductors n v nxp semiconductors n v nxpi "><a class="stock-row" href="/aktie/nxp-semiconductors-n-v/">
+        <span class="sr-name"><strong>NXP Semiconductors N V</strong><small>NXPI · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="occidental petroleum occidental petroleum corp. oxy us6745991058"><a class="stock-row" href="/aktie/occidental-petroleum/">
         <span class="sr-name"><strong>Occidental Petroleum</strong><small>OXY · Energie</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">34</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">41</span>
       </a></li>
-      <li data-q="olema pharmaceuticals olema pharmaceuticals inc. olma us68062p1066"><a class="stock-row" href="/aktie/olema-pharmaceuticals/">
-        <span class="sr-name"><strong>Olema Pharmaceuticals</strong><small>OLMA · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+      <li data-q="oklo oklo inc. oklo us02156v1098"><a class="stock-row" href="/aktie/oklo/">
+        <span class="sr-name"><strong>Oklo</strong><small>OKLO · Versorger</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
       </a></li>
       <li data-q="oracle oracle corp. orcl us68389x1054"><a class="stock-row" href="/aktie/oracle/">
         <span class="sr-name"><strong>Oracle</strong><small>ORCL · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">40</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">29</span>
+      </a></li>
+      <li data-q="oscar health oscar health inc. oscr us6877931096"><a class="stock-row" href="/aktie/oscar-health/">
+        <span class="sr-name"><strong>Oscar Health</strong><small>OSCR · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="ovintiv ovintiv inc. ovv us69047q1022"><a class="stock-row" href="/aktie/ovintiv/">
+        <span class="sr-name"><strong>Ovintiv</strong><small>OVV · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="paccar paccar inc. pcar us6937181088"><a class="stock-row" href="/aktie/paccar/">
+        <span class="sr-name"><strong>Paccar</strong><small>PCAR · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s0" title="Wal-Score">13</span>
+      </a></li>
+      <li data-q="pacific biosciences of califor pacific biosciences of califor pacb us69404d1081"><a class="stock-row" href="/aktie/pacific-biosciences-of-califor/">
+        <span class="sr-name"><strong>Pacific Biosciences of Califor</strong><small>PACB · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="palantir palantir technologies inc. pltr us69608a1088"><a class="stock-row" href="/aktie/palantir/">
         <span class="sr-name"><strong>Palantir</strong><small>PLTR · Technologie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">30</span>
       </a></li>
       <li data-q="palo alto networks palo alto networks inc. panw us6974351057"><a class="stock-row" href="/aktie/palo-alto-networks/">
         <span class="sr-name"><strong>Palo Alto Networks</strong><small>PANW · Technologie</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">11</span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="permian resources permian resources corp. pr us71424f1057"><a class="stock-row" href="/aktie/permian-resources/">
+        <span class="sr-name"><strong>Permian Resources</strong><small>PR · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="personalis personalis inc.  us71535d1063"><a class="stock-row" href="/aktie/personalis/">
+        <span class="sr-name"><strong>Personalis</strong><small>Sonstige</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="petroleo brasileiro s a petroleo brasileiro s a pbr us71654v4086"><a class="stock-row" href="/aktie/petroleo-brasileiro-s-a/">
+        <span class="sr-name"><strong>Petroleo Brasileiro S A</strong><small>PBR · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
       </a></li>
       <li data-q="pg&amp;e pg&amp;e corp. pcg us69331c1080"><a class="stock-row" href="/aktie/pg-e/">
         <span class="sr-name"><strong>PG&amp;E</strong><small>PCG · Versorger</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="popular popular inc. bpop us7331747003"><a class="stock-row" href="/aktie/popular/">
+        <span class="sr-name"><strong>Popular</strong><small>BPOP · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="portland general electric portland general electric co. por us7365088472"><a class="stock-row" href="/aktie/portland-general-electric/">
+        <span class="sr-name"><strong>Portland General Electric</strong><small>POR · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="ppl ppl corp. ppl us69351t1060"><a class="stock-row" href="/aktie/ppl/">
+        <span class="sr-name"><strong>PPL</strong><small>PPL · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="prime medicine prime medicine inc. prme us74168j1016"><a class="stock-row" href="/aktie/prime-medicine/">
+        <span class="sr-name"><strong>Prime Medicine</strong><small>PRME · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="protagonist therapeutics protagonist therapeutics inc. ptgx us74366e1029"><a class="stock-row" href="/aktie/protagonist-therapeutics/">
         <span class="sr-name"><strong>Protagonist Therapeutics</strong><small>PTGX · Gesundheit</small></span>
         <span class="sold">zuletzt verkauft</span>
         <span class="score-pill s0" title="Wal-Score">0</span>
       </a></li>
-      <li data-q="purecycle technologies purecycle technologies inc. pct us74623v1035"><a class="stock-row" href="/aktie/purecycle-technologies/">
-        <span class="sr-name"><strong>Purecycle Technologies</strong><small>PCT · Rohstoffe &amp; Chemie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
-      </a></li>
-      <li data-q="qnity electronics qnity electronics inc. q us74743l1008"><a class="stock-row" href="/aktie/qnity-electronics/">
-        <span class="sr-name"><strong>Qnity Electronics</strong><small>Q · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="qorvo qorvo inc.  us74736k1016"><a class="stock-row" href="/aktie/qorvo/">
+        <span class="sr-name"><strong>Qorvo</strong><small>Sonstige</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
       </a></li>
       <li data-q="qualcomm qualcomm inc. qcom us7475251036"><a class="stock-row" href="/aktie/qualcomm/">
         <span class="sr-name"><strong>Qualcomm</strong><small>QCOM · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">20</span>
       </a></li>
-      <li data-q="rambus rambus inc. del rmbs us7509171069"><a class="stock-row" href="/aktie/rambus/">
-        <span class="sr-name"><strong>Rambus</strong><small>RMBS · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="rbc bearings rbc bearings inc. rbc us75524b1044"><a class="stock-row" href="/aktie/rbc-bearings/">
+        <span class="sr-name"><strong>RBC Bearings</strong><small>RBC · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="recursion pharmaceuticals recursion pharmaceuticals inc. rxrx us75629v1044"><a class="stock-row" href="/aktie/recursion-pharmaceuticals/">
+        <span class="sr-name"><strong>Recursion Pharmaceuticals</strong><small>RXRX · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">39</span>
       </a></li>
       <li data-q="reddit reddit inc. rddt us75734b1008"><a class="stock-row" href="/aktie/reddit/">
         <span class="sr-name"><strong>Reddit</strong><small>RDDT · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">19</span>
       </a></li>
-      <li data-q="relay therapeutics relay therapeutics inc. rlay us75943r1023"><a class="stock-row" href="/aktie/relay-therapeutics/">
-        <span class="sr-name"><strong>Relay Therapeutics</strong><small>RLAY · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+      <li data-q="regeneron regeneron pharmaceuticals inc. regn us75886f1075"><a class="stock-row" href="/aktie/regeneron/">
+        <span class="sr-name"><strong>Regeneron</strong><small>REGN · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="reinsurance group of america reinsurance group of america rga us7593516047"><a class="stock-row" href="/aktie/reinsurance-group-of-america/">
+        <span class="sr-name"><strong>Reinsurance Group of America</strong><small>RGA · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="renaissancere renaissancere holdings ltd. rnr "><a class="stock-row" href="/aktie/renaissancere/">
+        <span class="sr-name"><strong>Renaissancere</strong><small>RNR · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="repligen repligen corp. rgen us7599161095"><a class="stock-row" href="/aktie/repligen/">
         <span class="sr-name"><strong>Repligen</strong><small>RGEN · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="restaurant brands international restaurant brands international inc. qsr us76131d1037"><a class="stock-row" href="/aktie/restaurant-brands-international/">
         <span class="sr-name"><strong>Restaurant Brands International</strong><small>QSR · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s1" title="Wal-Score">28</span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">29</span>
       </a></li>
       <li data-q="revolution medicines revolution medicines inc. rvmd us76155x1000"><a class="stock-row" href="/aktie/revolution-medicines/">
         <span class="sr-name"><strong>Revolution Medicines</strong><small>RVMD · Gesundheit</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">40</span>
+        <span class="score-pill s1" title="Wal-Score">36</span>
+      </a></li>
+      <li data-q="revvity revvity inc. rvty us7140461093"><a class="stock-row" href="/aktie/revvity/">
+        <span class="sr-name"><strong>Revvity</strong><small>RVTY · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="rhythm pharmaceuticals rhythm pharmaceuticals inc. rytm us76243j1051"><a class="stock-row" href="/aktie/rhythm-pharmaceuticals/">
         <span class="sr-name"><strong>Rhythm Pharmaceuticals</strong><small>RYTM · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
       </a></li>
-      <li data-q="riot platforms riot platforms inc. riot us7672921050"><a class="stock-row" href="/aktie/riot-platforms/">
-        <span class="sr-name"><strong>Riot Platforms</strong><small>RIOT · Finanzen</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+      <li data-q="robinhood markets robinhood markets inc. hood us7707001027"><a class="stock-row" href="/aktie/robinhood-markets/">
+        <span class="sr-name"><strong>Robinhood Markets</strong><small>HOOD · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">13</span>
       </a></li>
-      <li data-q="rocket rocket cos. inc. rkt us77311w1018"><a class="stock-row" href="/aktie/rocket/">
-        <span class="sr-name"><strong>Rocket</strong><small>RKT · Finanzen</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+      <li data-q="roblox roblox corp. rblx us7710491033"><a class="stock-row" href="/aktie/roblox/">
+        <span class="sr-name"><strong>Roblox</strong><small>RBLX · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
+      </a></li>
+      <li data-q="rocket lab rocket lab corp. rklb us7731211089"><a class="stock-row" href="/aktie/rocket-lab/">
+        <span class="sr-name"><strong>Rocket Lab</strong><small>RKLB · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">22</span>
       </a></li>
       <li data-q="roku roku inc. roku us77543r1023"><a class="stock-row" href="/aktie/roku/">
         <span class="sr-name"><strong>Roku</strong><small>ROKU · Kommunikation &amp; Medien</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">24</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="royalty pharma royalty pharma plc rprx "><a class="stock-row" href="/aktie/royalty-pharma/">
+        <span class="sr-name"><strong>Royalty Pharma</strong><small>RPRX · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="rubrik rubrik inc. rbrk us7811541090"><a class="stock-row" href="/aktie/rubrik/">
+        <span class="sr-name"><strong>Rubrik</strong><small>RBRK · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
       </a></li>
       <li data-q="s&amp;p global s&amp;p global inc. spgi us78409v1044"><a class="stock-row" href="/aktie/s-p-global/">
         <span class="sr-name"><strong>S&amp;P Global</strong><small>SPGI · Dienstleistungen</small></span>
         <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s1" title="Wal-Score">34</span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
       </a></li>
       <li data-q="sandisk sandisk corp. sndk us80004c2008"><a class="stock-row" href="/aktie/sandisk/">
         <span class="sr-name"><strong>Sandisk</strong><small>SNDK · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">19</span>
+      </a></li>
+      <li data-q="schrodinger inc/united states schrodinger inc/united states sdgr us80810d1037"><a class="stock-row" href="/aktie/schrodinger-inc-united-states/">
+        <span class="sr-name"><strong>Schrodinger Inc/united States</strong><small>SDGR · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">40</span>
       </a></li>
       <li data-q="sea limited sea ltd. (adr) se us81141r1005"><a class="stock-row" href="/aktie/sea-limited/">
         <span class="sr-name"><strong>Sea Limited</strong><small>SE · Dienstleistungen</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">44</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">43</span>
       </a></li>
       <li data-q="seagate seagate technology holdings plc stx "><a class="stock-row" href="/aktie/seagate/">
         <span class="sr-name"><strong>Seagate</strong><small>STX · Technologie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s2" title="Wal-Score">53</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">42</span>
       </a></li>
       <li data-q="seaport entertainment seaport entertainment group seg us8122152007"><a class="stock-row" href="/aktie/seaport-entertainment/">
         <span class="sr-name"><strong>Seaport Entertainment</strong><small>SEG · Kommunikation &amp; Medien</small></span>
         <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s0" title="Wal-Score">24</span>
+        <span class="score-pill s0" title="Wal-Score">20</span>
+      </a></li>
+      <li data-q="securitize securitize corp. secz us81517b1017"><a class="stock-row" href="/aktie/securitize/">
+        <span class="sr-name"><strong>Securitize</strong><small>SECZ · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="servicenow servicenow inc. now us81762p1021"><a class="stock-row" href="/aktie/servicenow/">
+        <span class="sr-name"><strong>Servicenow</strong><small>NOW · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="sharkninja sharkninja inc. sn "><a class="stock-row" href="/aktie/sharkninja/">
+        <span class="sr-name"><strong>Sharkninja</strong><small>SN · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="shell shell plc shel us7802593050"><a class="stock-row" href="/aktie/shell/">
+        <span class="sr-name"><strong>Shell</strong><small>SHEL · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">33</span>
+      </a></li>
+      <li data-q="shopify shopify inc. shop us82509l1070"><a class="stock-row" href="/aktie/shopify/">
+        <span class="sr-name"><strong>Shopify</strong><small>SHOP · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">12</span>
+      </a></li>
+      <li data-q="sibanye stillwater sibanye stillwater ltd. sbsw us82575p1075"><a class="stock-row" href="/aktie/sibanye-stillwater/">
+        <span class="sr-name"><strong>Sibanye Stillwater</strong><small>SBSW · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="sirius xm sirius xm holdings inc. siri us8299331004"><a class="stock-row" href="/aktie/sirius-xm/">
         <span class="sr-name"><strong>Sirius XM</strong><small>SIRI · Kommunikation &amp; Medien</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s1" title="Wal-Score">25</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">33</span>
       </a></li>
-      <li data-q="skeena resources skeena resources ltd. ske us83056p7151"><a class="stock-row" href="/aktie/skeena-resources/">
-        <span class="sr-name"><strong>Skeena Resources</strong><small>SKE · Rohstoffe &amp; Chemie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">23</span>
+      <li data-q="slb slb limited slb us8068571087"><a class="stock-row" href="/aktie/slb/">
+        <span class="sr-name"><strong>SLB</strong><small>SLB · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
-      <li data-q="solstice advanced materials solstice advanced materials inc. sols us83443q1031"><a class="stock-row" href="/aktie/solstice-advanced-materials/">
-        <span class="sr-name"><strong>Solstice Advanced Materials</strong><small>SOLS · Rohstoffe &amp; Chemie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="sm energy sm energy company sm us78454l1008"><a class="stock-row" href="/aktie/sm-energy/">
+        <span class="sr-name"><strong>SM Energy</strong><small>SM · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="snowflake snowflake inc. snow us8334451098"><a class="stock-row" href="/aktie/snowflake/">
+        <span class="sr-name"><strong>Snowflake</strong><small>SNOW · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">12</span>
+      </a></li>
+      <li data-q="sofi technologies sofi technologies inc. sofi us83406f1021"><a class="stock-row" href="/aktie/sofi-technologies/">
+        <span class="sr-name"><strong>Sofi Technologies</strong><small>SOFI · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="solventum solventum corp. solv us83444m1018"><a class="stock-row" href="/aktie/solventum/">
+        <span class="sr-name"><strong>Solventum</strong><small>SOLV · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="somnigroup international somnigroup international inc. sgi us88023u1016"><a class="stock-row" href="/aktie/somnigroup-international/">
         <span class="sr-name"><strong>Somnigroup International</strong><small>SGI · Zyklischer Konsum</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">38</span>
+        <span class="score-pill s0" title="Wal-Score">22</span>
       </a></li>
-      <li data-q="southern copper southern copper corp. scco us84265v1052"><a class="stock-row" href="/aktie/southern-copper/">
-        <span class="sr-name"><strong>Southern Copper</strong><small>SCCO · Rohstoffe &amp; Chemie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="southwest airlines southwest airlines co. luv us8447411088"><a class="stock-row" href="/aktie/southwest-airlines/">
+        <span class="sr-name"><strong>Southwest Airlines</strong><small>LUV · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="spacex spacex (space exploration technologies corp.) spcx us84615q1031"><a class="stock-row" href="/aktie/spacex/">
         <span class="sr-name"><strong>SpaceX</strong><small>SPCX · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s2" title="Wal-Score">62</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">56</span>
+      </a></li>
+      <li data-q="spdr s&amp;p 500 etf spdr s&amp;p 500 etf trust spy us78462f1030"><a class="stock-row" href="/aktie/spdr-s-p-500-etf/">
+        <span class="sr-name"><strong>SPDR S&amp;P 500 ETF</strong><small>SPY · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="spotify technology spotify technology sa spot "><a class="stock-row" href="/aktie/spotify-technology/">
+        <span class="sr-name"><strong>Spotify Technology</strong><small>SPOT · Kommunikation &amp; Medien</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
+      </a></li>
+      <li data-q="steel dynamics steel dynamics inc. stld us8581191009"><a class="stock-row" href="/aktie/steel-dynamics/">
+        <span class="sr-name"><strong>Steel Dynamics</strong><small>STLD · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="stmicroelectronics stmicroelectronics n.v. stm us8610121027"><a class="stock-row" href="/aktie/stmicroelectronics/">
         <span class="sr-name"><strong>STMicroelectronics</strong><small>STM · Technologie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s0" title="Wal-Score">15</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">29</span>
+      </a></li>
+      <li data-q="suncor energy suncor energy inc. su us8672241077"><a class="stock-row" href="/aktie/suncor-energy/">
+        <span class="sr-name"><strong>Suncor Energy</strong><small>SU · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="symbotic symbotic inc. sym us87151x1019"><a class="stock-row" href="/aktie/symbotic/">
+        <span class="sr-name"><strong>Symbotic</strong><small>SYM · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">12</span>
+      </a></li>
+      <li data-q="synaptics synaptics inc. syna us87157d1090"><a class="stock-row" href="/aktie/synaptics/">
+        <span class="sr-name"><strong>Synaptics</strong><small>SYNA · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="synopsys synopsys inc. snps us8716071076"><a class="stock-row" href="/aktie/synopsys/">
+        <span class="sr-name"><strong>Synopsys</strong><small>SNPS · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">12</span>
+      </a></li>
+      <li data-q="t-mobile us t-mobile us inc. tmus us8725901040"><a class="stock-row" href="/aktie/t-mobile-us/">
+        <span class="sr-name"><strong>T-Mobile US</strong><small>TMUS · Kommunikation &amp; Medien</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="talen energy talen energy corp. tln us87422q1094"><a class="stock-row" href="/aktie/talen-energy/">
+        <span class="sr-name"><strong>Talen Energy</strong><small>TLN · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="tapestry tapestry inc. tpr us8760301072"><a class="stock-row" href="/aktie/tapestry/">
+        <span class="sr-name"><strong>Tapestry</strong><small>TPR · Sonstige</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="td synnex td synnex corp. snx us87162w1009"><a class="stock-row" href="/aktie/td-synnex/">
         <span class="sr-name"><strong>TD Synnex</strong><small>SNX · Zyklischer Konsum</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">36</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
+      </a></li>
+      <li data-q="te connectivity te connectivity plc tel "><a class="stock-row" href="/aktie/te-connectivity/">
+        <span class="sr-name"><strong>Te Connectivity</strong><small>TEL · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="technipfmc technipfmc plc fti "><a class="stock-row" href="/aktie/technipfmc/">
+        <span class="sr-name"><strong>Technipfmc</strong><small>FTI · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="teledyne technologies teledyne technologies inc. tdy us8793601050"><a class="stock-row" href="/aktie/teledyne-technologies/">
+        <span class="sr-name"><strong>Teledyne Technologies</strong><small>TDY · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">24</span>
+      </a></li>
+      <li data-q="tempus ai tempus ai inc. tem us88023b1035"><a class="stock-row" href="/aktie/tempus-ai/">
+        <span class="sr-name"><strong>Tempus AI</strong><small>TEM · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">16</span>
+      </a></li>
+      <li data-q="tenaris s a tenaris s a ts us88031m1099"><a class="stock-row" href="/aktie/tenaris-s-a/">
+        <span class="sr-name"><strong>Tenaris S A</strong><small>TS · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="tenet healthcare tenet healthcare corp. thc us88033g4073"><a class="stock-row" href="/aktie/tenet-healthcare/">
+        <span class="sr-name"><strong>Tenet Healthcare</strong><small>THC · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="teradyne teradyne inc. ter us8807701029"><a class="stock-row" href="/aktie/teradyne/">
+        <span class="sr-name"><strong>Teradyne</strong><small>TER · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">34</span>
+      </a></li>
+      <li data-q="tesla tesla inc. tsla us88160r1014"><a class="stock-row" href="/aktie/tesla/">
+        <span class="sr-name"><strong>Tesla</strong><small>TSLA · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">52</span>
       </a></li>
       <li data-q="teva teva pharmaceutical industries ltd. teva us8816242098"><a class="stock-row" href="/aktie/teva/">
         <span class="sr-name"><strong>Teva</strong><small>TEVA · Gesundheit</small></span>
         <span class="sold">zuletzt verkauft</span>
         <span class="score-pill s0" title="Wal-Score">0</span>
       </a></li>
+      <li data-q="teva teva pharmaceutical industries ltd. teva "><a class="stock-row" href="/aktie/teva-teva/">
+        <span class="sr-name"><strong>Teva</strong><small>TEVA · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
+      </a></li>
+      <li data-q="tg therapeutics tg therapeutics inc. tgtx us88322q1085"><a class="stock-row" href="/aktie/tg-therapeutics/">
+        <span class="sr-name"><strong>TG Therapeutics</strong><small>TGTX · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
       <li data-q="thermo fisher thermo fisher scientific inc. tmo us8835561023"><a class="stock-row" href="/aktie/thermo-fisher/">
         <span class="sr-name"><strong>Thermo Fisher</strong><small>TMO · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">19</span>
+      </a></li>
+      <li data-q="timken timken co. tkr us8873891043"><a class="stock-row" href="/aktie/timken/">
+        <span class="sr-name"><strong>Timken</strong><small>TKR · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="toast toast inc. tost us8887871080"><a class="stock-row" href="/aktie/toast/">
+        <span class="sr-name"><strong>Toast</strong><small>TOST · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
+      </a></li>
+      <li data-q="transocean transocean ltd. rig "><a class="stock-row" href="/aktie/transocean/">
+        <span class="sr-name"><strong>Transocean</strong><small>RIG · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="trimble trimble inc. trmb us8962391004"><a class="stock-row" href="/aktie/trimble/">
+        <span class="sr-name"><strong>Trimble</strong><small>TRMB · Technologie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="truist financial truist financial corp. tfc us89832q1094"><a class="stock-row" href="/aktie/truist-financial/">
+        <span class="sr-name"><strong>Truist Financial</strong><small>TFC · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
       <li data-q="tsmc taiwan semiconductor manufacturing (tsmc) tsm us8740391003"><a class="stock-row" href="/aktie/tsmc/">
         <span class="sr-name"><strong>TSMC</strong><small>TSM · Technologie</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">42</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Stanley Druckenmiller">SD</span><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">58</span>
       </a></li>
       <li data-q="ttm technologies ttm technologies inc. ttmi us87305r1095"><a class="stock-row" href="/aktie/ttm-technologies/">
         <span class="sr-name"><strong>TTM Technologies</strong><small>TTMI · Technologie</small></span>
         <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="twist bioscience twist bioscience corp. twst us90184d1000"><a class="stock-row" href="/aktie/twist-bioscience/">
+        <span class="sr-name"><strong>Twist Bioscience</strong><small>TWST · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">33</span>
       </a></li>
       <li data-q="uber uber technologies inc. uber us90353t1007"><a class="stock-row" href="/aktie/uber/">
         <span class="sr-name"><strong>Uber</strong><small>UBER · Dienstleistungen</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span></span>
-        <span class="score-pill s2" title="Wal-Score">53</span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s2" title="Wal-Score">57</span>
+      </a></li>
+      <li data-q="union pacific union pacific corp. unp us9078181081"><a class="stock-row" href="/aktie/union-pacific/">
+        <span class="sr-name"><strong>Union Pacific</strong><small>UNP · Industrie</small></span>
+        <span class="sold">zuletzt verkauft</span>
+        <span class="score-pill s0" title="Wal-Score">0</span>
       </a></li>
       <li data-q="united airlines united airlines holdings inc. ual us9100471096"><a class="stock-row" href="/aktie/united-airlines/">
         <span class="sr-name"><strong>United Airlines</strong><small>UAL · Industrie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="united rentals united rentals inc. uri us9113631090"><a class="stock-row" href="/aktie/united-rentals/">
+        <span class="sr-name"><strong>United Rentals</strong><small>URI · Dienstleistungen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="united therapeutics united therapeutics corp. del uthr us91307c1027"><a class="stock-row" href="/aktie/united-therapeutics/">
+        <span class="sr-name"><strong>United Therapeutics</strong><small>UTHR · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="unity software unity software inc. u us91332u1016"><a class="stock-row" href="/aktie/unity-software/">
         <span class="sr-name"><strong>Unity Software</strong><small>U · Technologie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">44</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">46</span>
       </a></li>
-      <li data-q="uwm holdings uwm holdings corp. uwmc us91823b1098"><a class="stock-row" href="/aktie/uwm-holdings/">
-        <span class="sr-name"><strong>UWM Holdings</strong><small>UWMC · Finanzen</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="universal hlth services universal hlth services inc. uhs us9139031002"><a class="stock-row" href="/aktie/universal-hlth-services/">
+        <span class="sr-name"><strong>Universal Hlth Services</strong><small>UHS · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="valaris valaris ltd. valwf "><a class="stock-row" href="/aktie/valaris/">
+        <span class="sr-name"><strong>Valaris</strong><small>VALWF · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="vale sa-sp vale sa-sp vale us91912e1055"><a class="stock-row" href="/aktie/vale-sa-sp/">
+        <span class="sr-name"><strong>Vale Sa-Sp</strong><small>VALE · Rohstoffe &amp; Chemie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="valero energy valero energy corp. vlo us91913y1001"><a class="stock-row" href="/aktie/valero-energy/">
+        <span class="sr-name"><strong>Valero Energy</strong><small>VLO · Energie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="vanguard ftse emerging marke vanguard ftse emerging marke vwo us9220428588"><a class="stock-row" href="/aktie/vanguard-ftse-emerging-marke/">
+        <span class="sr-name"><strong>Vanguard FTSE Emerging Marke</strong><small>VWO · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">33</span>
+      </a></li>
+      <li data-q="vanguard s&amp;p 500 etf vanguard s&amp;p 500 etf voo us9229083632"><a class="stock-row" href="/aktie/vanguard-s-p-500-etf/">
+        <span class="sr-name"><strong>Vanguard S&amp;P 500 ETF</strong><small>VOO · ETFs &amp; Fonds</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="veracyte veracyte inc. vcyt us92337f1075"><a class="stock-row" href="/aktie/veracyte/">
+        <span class="sr-name"><strong>Veracyte</strong><small>VCYT · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">26</span>
+      </a></li>
+      <li data-q="veralto veralto corp. vlto us92338c1036"><a class="stock-row" href="/aktie/veralto/">
+        <span class="sr-name"><strong>Veralto</strong><small>VLTO · Technologie</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">30</span>
       </a></li>
       <li data-q="verisign verisign inc. vrsn us92343e1029"><a class="stock-row" href="/aktie/verisign/">
         <span class="sr-name"><strong>VeriSign</strong><small>VRSN · Technologie</small></span>
-        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span></span>
-        <span class="score-pill s0" title="Wal-Score">11</span>
+        <span class="mini-avatars"><span title="Berkshire Hathaway">BH</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">25</span>
+      </a></li>
+      <li data-q="verizon communications verizon communications inc. vz us92343v1044"><a class="stock-row" href="/aktie/verizon-communications/">
+        <span class="sr-name"><strong>Verizon Communications</strong><small>VZ · Kommunikation &amp; Medien</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="viatris viatris inc. vtrs us92556v1061"><a class="stock-row" href="/aktie/viatris/">
+        <span class="sr-name"><strong>Viatris</strong><small>VTRS · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="visa visa inc. v us92826c8394"><a class="stock-row" href="/aktie/visa/">
         <span class="sr-name"><strong>Visa</strong><small>V · Dienstleistungen</small></span>
-        <span class="mini-avatars"><span title="Bill Ackman">BA</span></span>
-        <span class="score-pill s0" title="Wal-Score">22</span>
-      </a></li>
-      <li data-q="vista energy s.a.b. de cv vista energy s.a.b. de cv vist us92837l1098"><a class="stock-row" href="/aktie/vista-energy-s-a-b-de-cv/">
-        <span class="sr-name"><strong>Vista Energy S.a.b. de CV</strong><small>VIST · Energie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bill Ackman">BA</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">36</span>
       </a></li>
       <li data-q="vistra vistra corp. vst us92840m1027"><a class="stock-row" href="/aktie/vistra/">
         <span class="sr-name"><strong>Vistra</strong><small>VST · Versorger</small></span>
-        <span class="mini-avatars"><span title="David Tepper">DT</span></span>
-        <span class="score-pill s0" title="Wal-Score">19</span>
+        <span class="mini-avatars"><span title="David Tepper">DT</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">20</span>
       </a></li>
-      <li data-q="wabtec westinghouse air brake technologies (wabtec) wab us9297401088"><a class="stock-row" href="/aktie/wabtec/">
-        <span class="sr-name"><strong>Wabtec</strong><small>WAB · Industrie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="walmart walmart inc. wmt us9311421039"><a class="stock-row" href="/aktie/walmart/">
+        <span class="sr-name"><strong>Walmart</strong><small>WMT · Zyklischer Konsum</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">37</span>
       </a></li>
-      <li data-q="wave life sciences wave life sciences inc. wve us94352a1043"><a class="stock-row" href="/aktie/wave-life-sciences/">
-        <span class="sr-name"><strong>Wave Life Sciences</strong><small>WVE · Gesundheit</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">35</span>
+      <li data-q="waste connections waste connections inc. wcn us94106b1017"><a class="stock-row" href="/aktie/waste-connections/">
+        <span class="sr-name"><strong>Waste Connections</strong><small>WCN · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">20</span>
       </a></li>
-      <li data-q="wave life sciences wave life sciences ltd. wve "><a class="stock-row" href="/aktie/wave-life-sciences-wve/">
-        <span class="sr-name"><strong>Wave Life Sciences</strong><small>WVE · Gesundheit</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="waste management waste management inc. wm us94106l1098"><a class="stock-row" href="/aktie/waste-management/">
+        <span class="sr-name"><strong>Waste Management</strong><small>WM · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
+      </a></li>
+      <li data-q="wells fargo wells fargo &amp; co. wfc us9497461015"><a class="stock-row" href="/aktie/wells-fargo/">
+        <span class="sr-name"><strong>Wells Fargo</strong><small>WFC · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">7</span>
+      </a></li>
+      <li data-q="west pharmaceutical svsc west pharmaceutical svsc inc. wst us9553061055"><a class="stock-row" href="/aktie/west-pharmaceutical-svsc/">
+        <span class="sr-name"><strong>West Pharmaceutical Svsc</strong><small>WST · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bill Gates">BG</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
+      </a></li>
+      <li data-q="western alliance bancorp western alliance bancorp wal us9576381092"><a class="stock-row" href="/aktie/western-alliance-bancorp/">
+        <span class="sr-name"><strong>Western Alliance Bancorp</strong><small>WAL · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="western digital western digital corp. wdc us9581021055"><a class="stock-row" href="/aktie/western-digital/">
         <span class="sr-name"><strong>Western Digital</strong><small>WDC · Technologie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">37</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">38</span>
       </a></li>
       <li data-q="whirlpool whirlpool corp. whr us9633201069"><a class="stock-row" href="/aktie/whirlpool/">
         <span class="sr-name"><strong>Whirlpool</strong><small>WHR · Zyklischer Konsum</small></span>
@@ -928,18 +2040,38 @@
       </a></li>
       <li data-q="woodward woodward inc. wwd us9807451037"><a class="stock-row" href="/aktie/woodward/">
         <span class="sr-name"><strong>Woodward</strong><small>WWD · Technologie</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
       </a></li>
-      <li data-q="xenon pharmaceuticals xenon pharmaceuticals inc. xene us98420n1054"><a class="stock-row" href="/aktie/xenon-pharmaceuticals/">
-        <span class="sr-name"><strong>Xenon Pharmaceuticals</strong><small>XENE · Gesundheit</small></span>
-        <span class="sold">zuletzt verkauft</span>
-        <span class="score-pill s0" title="Wal-Score">0</span>
+      <li data-q="x-energy x-energy inc. xe us98386p1021"><a class="stock-row" href="/aktie/x-energy/">
+        <span class="sr-name"><strong>X-Energy</strong><small>XE · Industrie</small></span>
+        <span class="mini-avatars"><span title="Cathie Wood">CW</span></span>
+        <span class="score-pill s1" title="Wal-Score">32</span>
+      </a></li>
+      <li data-q="xcel energy xcel energy inc. xel us98389b1008"><a class="stock-row" href="/aktie/xcel-energy/">
+        <span class="sr-name"><strong>Xcel Energy</strong><small>XEL · Versorger</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
       <li data-q="ypf ypf s.a. (adr) ypf us9842451000"><a class="stock-row" href="/aktie/ypf/">
         <span class="sr-name"><strong>YPF</strong><small>YPF · Energie</small></span>
-        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span></span>
-        <span class="score-pill s1" title="Wal-Score">45</span>
+        <span class="mini-avatars"><span title="Stanley Druckenmiller">SD</span><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">46</span>
+      </a></li>
+      <li data-q="zebra technologies corporati zebra technologies corporati zbra us9892071054"><a class="stock-row" href="/aktie/zebra-technologies-corporati/">
+        <span class="sr-name"><strong>Zebra Technologies Corporati</strong><small>ZBRA · Industrie</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="zions bancorporation natl as zions bancorporation natl as zion us9897011071"><a class="stock-row" href="/aktie/zions-bancorporation-natl-as/">
+        <span class="sr-name"><strong>Zions Bancorporation Natl As</strong><small>ZION · Finanzen</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s0" title="Wal-Score">6</span>
+      </a></li>
+      <li data-q="zoetis zoetis inc. zts us98978v1035"><a class="stock-row" href="/aktie/zoetis/">
+        <span class="sr-name"><strong>Zoetis</strong><small>ZTS · Gesundheit</small></span>
+        <span class="mini-avatars"><span title="Bridgewater Associates">BW</span></span>
+        <span class="score-pill s1" title="Wal-Score">31</span>
       </a></li>
     </ul>
     <p class="note" id="no-hit" hidden>Keine Treffer. Deep Scope kennt nur Aktien, die mindestens einer der beobachteten Investoren hält oder zuletzt verkauft hat.</p>
@@ -1002,6 +2134,7 @@
   var p = new URLSearchParams(location.search).get('q'); if (p) { q.value = p; run(); }
 })();
 </script>
+<script src="/menu.js" defer></script>
 <script src="/pin.js" defer></script>
 </body>
 </html>

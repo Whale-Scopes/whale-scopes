@@ -22,6 +22,7 @@
   ]
 }
 </script>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
@@ -31,7 +32,8 @@
       <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke-width="2.2" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="3.5"/><path d="M16 1v6M16 25v6M1 16h6M25 16h6"/></svg>
       WHALE SCOPES
     </a>
-    <nav class="tools-nav" aria-label="Tools">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="tools-menu" aria-label="Tools öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></button>
+    <nav class="tools-nav" id="tools-menu" aria-label="Tools">
       <a class="tool-link" href="/deep-scope/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Deep Scope</span></a>
       <a class="tool-link" href="/wal-radar/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l5-5"/></svg><span>Wal-Radar</span></a>
     </nav>
@@ -69,6 +71,9 @@
   <h2>Urheberrecht</h2>
   <p>Texte, Gestaltung und Aufbereitung dieser Website sind urheberrechtlich geschützt. Die zugrunde liegenden Meldungen sind amtliche Veröffentlichungen der jeweiligen US-Behörden. Die verwendeten Schriftarten (Inter Tight, JetBrains Mono) stehen unter der SIL Open Font License.</p>
 
+  <h2>Bildnachweise</h2>
+  <p>Die Porträts von Donald Trump, Nancy Pelosi, Ro Khanna, Dwight Evans, Warren Davidson und Donald Norcross sind offizielle Fotos des Weißen Hauses bzw. des US-Repräsentantenhauses. Als Werke der US-Bundesregierung sind sie in den USA gemeinfrei (via Wikimedia Commons). Die Abbildung bedeutet keine Unterstützung von Whale Scopes durch die gezeigten Personen.</p>
+
   <h2>Verbraucherstreitbeilegung</h2>
   <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 </main>
@@ -98,6 +103,7 @@
     </div>
   </div>
 </footer>
+<script src="/menu.js" defer></script>
 <script src="pin.js" defer></script>
 </body>
 </html>

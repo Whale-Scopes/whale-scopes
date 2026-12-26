@@ -6,56 +6,64 @@
       "name": "Berkshire Hathaway",
       "sub": "Greg Abel (CEO) · aufgebaut von Warren Buffett",
       "initials": "BH",
-      "threshold": 1000000000
+      "threshold": 1000000000,
+      "photo": "/img/people/berkshire.jpg"
     },
     {
       "id": "ackman",
       "name": "Bill Ackman",
       "sub": "Pershing Square",
       "initials": "BA",
-      "threshold": 500000000
+      "threshold": 500000000,
+      "photo": "/img/people/ackman.jpg"
     },
     {
       "id": "tepper",
       "name": "David Tepper",
       "sub": "Appaloosa Management",
       "initials": "DT",
-      "threshold": 300000000
+      "threshold": 300000000,
+      "photo": "/img/people/tepper.jpg"
     },
     {
       "id": "druckenmiller",
       "name": "Stanley Druckenmiller",
       "sub": "Duquesne Family Office",
       "initials": "SD",
-      "threshold": 100000000
+      "threshold": 100000000,
+      "photo": "/img/people/druckenmiller.jpg"
     },
     {
       "id": "burry",
       "name": "Michael Burry",
       "sub": "Früher Scion Asset Management",
       "initials": "MB",
-      "threshold": 100000000
+      "threshold": 100000000,
+      "photo": "/img/people/burry.jpg"
     },
     {
       "id": "ark",
       "name": "Cathie Wood",
       "sub": "ARK Invest",
       "initials": "CW",
-      "threshold": 100000000
+      "threshold": 100000000,
+      "photo": "/img/people/ark.jpg"
     },
     {
       "id": "gates",
       "name": "Bill Gates",
       "sub": "Gates Foundation Trust (Stiftungsvermögen)",
       "initials": "BG",
-      "threshold": 50000000
+      "threshold": 50000000,
+      "photo": "/img/people/gates.jpg"
     },
     {
       "id": "bridgewater",
       "name": "Bridgewater Associates",
       "sub": "Gegründet von Ray Dalio",
       "initials": "BW",
-      "threshold": 100000000
+      "threshold": 100000000,
+      "photo": "/img/people/bridgewater.jpg"
     }
   ],
   "trades": [

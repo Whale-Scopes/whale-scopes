@@ -13,7 +13,8 @@
       "options": false,
       "excludeIssuers": [
         "BERKSHIRE HATHAWAY"
-      ]
+      ],
+      "photo": "/img/people/berkshire.jpg"
     },
     {
       "id": "ackman",
@@ -28,7 +29,8 @@
       "options": false,
       "excludeIssuers": [
         "PERSHING SQUARE"
-      ]
+      ],
+      "photo": "/img/people/ackman.jpg"
     },
     {
       "id": "tepper",
@@ -40,7 +42,8 @@
         "1656456"
       ],
       "options": false,
-      "excludeIssuers": []
+      "excludeIssuers": [],
+      "photo": "/img/people/tepper.jpg"
     },
     {
       "id": "druckenmiller",
@@ -52,7 +55,8 @@
         "1536411"
       ],
       "options": false,
-      "excludeIssuers": []
+      "excludeIssuers": [],
+      "photo": "/img/people/druckenmiller.jpg"
     },
     {
       "id": "burry",
@@ -64,7 +68,8 @@
         "1649339"
       ],
       "options": true,
-      "excludeIssuers": []
+      "excludeIssuers": [],
+      "photo": "/img/people/burry.jpg"
     },
     {
       "id": "ark",
@@ -75,7 +80,8 @@
       "ciks": [
         "1697748"
       ],
-      "options": false
+      "options": false,
+      "photo": "/img/people/ark.jpg"
     },
     {
       "id": "gates",
@@ -86,7 +92,8 @@
       "ciks": [
         "1166559"
       ],
-      "options": false
+      "options": false,
+      "photo": "/img/people/gates.jpg"
     },
     {
       "id": "bridgewater",
@@ -97,7 +104,8 @@
       "ciks": [
         "1350694"
       ],
-      "options": false
+      "options": false,
+      "photo": "/img/people/bridgewater.jpg"
     }
   ]
 }

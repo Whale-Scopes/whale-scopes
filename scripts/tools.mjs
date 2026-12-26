@@ -14,6 +14,10 @@ const MIN_FLOW = 5e6;        // … und mindestens 5 Mio. $
    1. Rechnen
    ==================================================================== */
 const qIndex = d => { const [y, m] = String(d).split('-').map(Number); return y * 4 + Math.floor((m - 1) / 3); };
+const escA = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const av = (p, extra = '', tag = 'div') => p.photo
+  ? `<${tag} class="avatar photo${extra ? ' ' + extra : ''}" aria-hidden="true"><img src="${escA(p.photo)}" alt="" width="52" height="52" loading="lazy" decoding="async"></${tag}>`
+  : `<${tag} class="avatar${extra ? ' ' + extra : ''}" aria-hidden="true">${escA(p.initials)}</${tag}>`;
 export const qLabel = d => { const [y, m] = String(d).split('-').map(Number); return `Q${Math.floor((m - 1) / 3) + 1} ${y}`; };
 
 export function analyze({ portfolios, securities, config, politicians }) {
@@ -28,7 +32,7 @@ export function analyze({ portfolios, securities, config, politicians }) {
     const lag = qIndex(newest) - qIndex(s.period);
     const shares = s.positions.filter(p => !p.pc);
     return {
-      id: s.id, name: c.name, sub: c.sub, initials: c.initials, options: !!c.options,
+      id: s.id, name: c.name, sub: c.sub, initials: c.initials, photo: c.photo, options: !!c.options,
       period: s.period, prevPeriod: s.prevPeriod, filed: s.filed, source: s.source,
       status: lag === 0 ? 'current' : lag === 1 ? 'pending' : 'stale',
       total: shares.reduce((a, p) => a + p.v, 0), prevTotal: shares.reduce((a, p) => a + p.pv, 0),
@@ -304,7 +308,7 @@ function stockPage(WS, m, st, brokers, related) {
         <div class="weight-text"><strong>${pct(w)}</strong> ${r.s > 0 ? 'des gemeldeten Depots' : 'des Depots (vor dem Verkauf)'}${r.s > 0 && r.prevWeight ? ` <small>· vorher ${pct(r.prevWeight)}</small>` : ''}</div></div>` : '';
     return `
     <article class="card reveal${r.stale ? ' stale' : ''}" style="--delay:${(i % 3) * 90}ms">
-      <div class="who"><div class="avatar" aria-hidden="true">${esc(r.inv.initials)}</div>
+      <div class="who">${av(r.inv)}
         <div><h3 class="name">${esc(r.inv.name)}</h3><div class="sub">${esc(r.inv.sub)}</div></div></div>
       <div class="row"><span class="label ${cls}">${label}</span>${r.stale ? '<span class="threshold">Veraltete Meldung</span>' : ''}</div>
       <div><div class="amount">${money(value)}</div><div class="amount-note">${r.s > 0 ? (r.kind === 'shares' ? 'Positionswert laut Meldung' : 'Nominalwert laut Meldung') : 'Wert vor dem Verkauf'}</div></div>${weightHtml}
@@ -544,7 +548,7 @@ function radarPage(WS, m) {
 
   const convRow = (x, i) => `
       <li class="conv-row reveal" style="--delay:${(i % 5) * 60}ms">
-        <span class="avatar sm" aria-hidden="true">${esc(x.r.inv.initials)}</span>
+        ${av(x.r.inv, 'sm', 'span')}
         <span class="conv-main"><strong>${link(x.st)}</strong><small>${esc(x.r.inv.name)} · ${{ new: 'Neue Position', add: 'Aufgestockt', reduce: 'Reduziert', exit: 'Komplett verkauft', hold: 'Unverändert' }[x.r.status]}</small></span>
         <span class="conv-num ${x.delta > 0 ? 'buy' : 'sell'}"><strong>${pp(x.delta)}</strong><small>${x.r.s > 0 ? 'jetzt ' + pct(x.r.weight) : 'vorher ' + pct(x.r.prevWeight)}</small></span>
       </li>`;

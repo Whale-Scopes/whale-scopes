@@ -528,7 +528,7 @@ async function main() {
   }
 
   const content = {
-    investors: investors.map(({ id, name, sub, initials, threshold }) => ({ id, name, sub, initials, threshold })),
+    investors: investors.map(({ id, name, sub, initials, threshold, photo }) => ({ id, name, sub, initials, threshold, ...(photo ? { photo } : {}) })),
     trades: [...cards.values()]
   };
   // Nur speichern, wenn sich an den Daten wirklich etwas geändert hat. Sonst bleibt die Datei

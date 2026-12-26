@@ -67,8 +67,8 @@ const WSCards = {
         <div class="gate-kicker">POLITIKER-TRADES</div>
         <div class="gate-title" style="margin-top:10px">Was kaufen Politiker?</div>
       </div>
-      <div class="gate-avatars" aria-hidden="true"><span>DT</span><span>NP</span><span>RK</span></div>
-      <div class="gate-text">Trump, Pelosi und Khanna – ihre größten gemeldeten Käufe, auf einer eigenen Seite.</div>
+      <div class="gate-avatars" aria-hidden="true"><span>DT</span><span>NP</span><span>RK</span><span>+3</span></div>
+      <div class="gate-text">Trump, Pelosi, Khanna & Co. – ihre größten gemeldeten Käufe, auf einer eigenen Seite.</div>
       <div class="gate-cta">Zu den Politikern
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
     </a>`;

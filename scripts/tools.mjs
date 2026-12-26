@@ -94,7 +94,8 @@ export function analyze({ portfolios, securities, config, politicians }) {
     st.holders = holders;
     st.combined = holders.reduce((a, r) => a + r.v, 0);
     st.live = live;
-    st.indexable = live.length > 0;
+    // nur Aktien mit nennenswertem Wal-Engagement bekommen eine Seite in der Suche (keine dünnen Seiten)
+    st.indexable = live.length > 0 && (st.combined >= 25e6 || holders.length >= 2 || live.some(r => Math.abs(r.flow) >= 25e6));
     st.lastmod = [...live.map(r => r.inv.filed)].sort().pop() || st.rows.map(r => r.inv.filed).sort().pop();
     st.rows.sort((a, b) => (a.stale - b.stale) || ((b.s > 0) - (a.s > 0)) || (b.v - a.v) || (b.pv - a.pv));
   }

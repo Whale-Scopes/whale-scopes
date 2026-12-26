@@ -291,9 +291,9 @@
       "asOf": "2026-09-30",
       "source": "https://www.sec.gov/Archives/edgar/data/1350694/000135069426000004/",
       "ticker": "SPY",
-      "company": "SS Spdr S & p 500 ETF Trust-Us",
+      "company": "SPDR S&P 500 ETF Trust",
       "isin": "US78462F1030",
-      "slug": "ss-spdr-s-p-500-etf-trust-us",
+      "slug": "spdr-s-p-500-etf",
       "addedAt": "2026-12-26T10:20:55.544Z",
       "auto": true
     }

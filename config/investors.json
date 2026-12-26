@@ -82,7 +82,7 @@
       "name": "Bill Gates",
       "sub": "Gates Foundation Trust (Stiftungsvermögen)",
       "initials": "BG",
-      "threshold": 500000000,
+      "threshold": 50000000,
       "ciks": [
         "1166559"
       ],
@@ -93,7 +93,7 @@
       "name": "Bridgewater Associates",
       "sub": "Gegründet von Ray Dalio",
       "initials": "BW",
-      "threshold": 300000000,
+      "threshold": 100000000,
       "ciks": [
         "1350694"
       ],

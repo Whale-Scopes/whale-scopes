@@ -242,6 +242,8 @@ export function cleanName(s) {
     if (t === s) break;
     s = t;
   }
+  s = s.replace(/\bS\s*&\s*P\b/gi, 'S&P').replace(/\bIshares\b/g, 'iShares').replace(/\bSpdr\b/g, 'SPDR')
+    .replace(/\b(Msci|Ftse|Etf|Reit|Adr)\b/g, m => m.toUpperCase()).replace(/\bTr\b$/, 'Trust');
   return s.replace(/-(plc|inc|ltd)$/i, (m, x) => ' ' + (x.toLowerCase() === 'plc' ? 'plc' : x.charAt(0).toUpperCase() + x.slice(1).toLowerCase() + '.'));
 }
 
